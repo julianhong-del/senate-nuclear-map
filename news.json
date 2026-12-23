@@ -1,14 +1,320 @@
 {
-"generated": "2026-12-22T11:58+00:00",
+"generated": "2026-12-23T11:57+00:00",
 "days": 14,
 "items": [
+{
+"title": "BWXT to 'nearly quadruple' TRISO capacity at Virginia plant",
+"link": "https://www.world-nuclear-news.org/articles/bwxt-to-quadruple-triso-capacity-at-virginia-plant",
+"source": "World Nuclear News",
+"date": "2026-12-23T11:31:33+00:00",
+"topic": "Reactors & projects",
+"summary": "BWX Technologies said it is investing in expanding its TRISO fuel manufacturing capabilities in Lynchburg, Virginia, to support growing customer demand.",
+"person_id": ""
+},
+{
+"title": "Taiwan’s Taipower Submits Formal Plan To Restart Kuosheng Reactors - NucNet",
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQUl0Tzg0NkNud1JTaHBiaWV3enpJNlg1QVJmQlI2QmRKTHdXaVJ5eUM2enJlTjJUd29PQm9aVTFBcmNRXzczbDhJbFE4VlNuZHQ5TWJOQ05WZm9PYTlHeDR0UDBwZ0VFNklWRm9QTVpOaHhmdDBsai1qNzFsclQxTUV6NVRBbjJaRkljSVcybnN5MEhuZUs0czBtNmRTcXFhV3ktWUowTQ?oc=5",
+"source": "NucNet",
+"date": "2026-12-23T11:06:46+00:00",
+"topic": "Reactors & projects",
+"summary": "Taiwan’s Taipower Submits Formal Plan To Restart Kuosheng Reactors NucNet",
+"person_id": ""
+},
+{
+"title": "Plant uprates expected to add 1,049 MW to US grid",
+"link": "https://www.world-nuclear-news.org/articles/plant-uprates-expected-to-add-1049-mw-to-us-grid",
+"source": "World Nuclear News",
+"date": "2026-12-23T10:30:39+00:00",
+"topic": "Reactors & projects",
+"summary": "US nuclear power plant operators plan to add about 1,049 MW of nuclear capacity additions through planned uprates by 2034, according to reports filed with the Energy Information Administration.",
+"person_id": ""
+},
+{
+"title": "Dutch state acquires majority stake in EPZ",
+"link": "https://www.world-nuclear-news.org/articles/dutch-state-acquires-majority-stake-in-epz",
+"source": "World Nuclear News",
+"date": "2026-12-23T09:59:34+00:00",
+"topic": "Reactors & projects",
+"summary": "The Dutch government has finalised its acquisition of 70% of the shares of EPZ, the operator of the Borssele nuclear power plant in the Netherlands. The shares have been transferred to NEO NL.",
+"person_id": ""
+},
+{
+"title": "Agen to take over White House communications post alongside incoming press secretary Waltz - KATU",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNblJJRGRWellaYUhuMGptM1ZLUlNLbkVMa0NhZ2IzcVpNR1dTWk9QRU1XY1p6QnY0RVlIZ0RjckVWUFlSdjY0NHBYSUdpWFNmVlhsdDFOM1NhVXJvYW04OVo2OWt2SUI4d1NjNjVIbHpQNFFyRVgzbEFDaDBuWDZVZVhyS2tCTEV5bUNIR3FvenhzbVdoeW9yOThnaG43ODVKV1BlcFFFd1BwaWZLUmx4UC1ZNGdyWFZwdXNPMHFkcmVFVjg?oc=5",
+"source": "KATU",
+"date": "2026-12-23T09:00:00+00:00",
+"topic": "DOE & policy",
+"summary": "Agen to take over White House communications post alongside incoming press secretary Waltz KATU",
+"person_id": ""
+},
+{
+"title": "ITER vacuum vessel exempted from fission-based regulation - American Nuclear Society -- ANS",
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTm5oeGVqWnF0VFdQenpuTTdEa2E3OWpva1AzZExHcUNpd3dtanFjZjBZVUw5MGdRaWM2aC1MTTF4SGo5aHBPblRmTDlhMnc3ZkM4Rko3c0JVTmJFdjNUNGFhb1k2TDhCaVk4ZG1OZFV5SnhWT1gtUDV3SmprQ1lWZGRnU2g4WUxnT3VCSmJpRjVVRXg3V3BPM1kxRQ?oc=5",
+"source": "American Nuclear Society -- ANS",
+"date": "2026-12-23T07:00:10+00:00",
+"topic": "NRC & licensing",
+"summary": "ITER vacuum vessel exempted from fission-based regulation American Nuclear Society -- ANS",
+"person_id": ""
+},
+{
+"title": "Korea Hydro & Nuclear Power Begins Bidding for Czech Nuclear Plant Equipment - 조선일보",
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONmY2RHlMbUNvaUw3UGpKM0NIcGQyU2tEOXFGSHVPVkhsYUpJYW5NOXR0RExGNkQ5eWNfUlpYdVFXdzB2cVBRY3c0MV9fbXBHQ0Zidms2ZVg0dnR3d3dmM1N5Q3VBYTJzMmJRVlUzTDZ6RkJXSF9tTWR4dUpjUWR3TG4tTlNfNmxoRUc5NnpR?oc=5",
+"source": "조선일보",
+"date": "2026-12-23T06:16:16+00:00",
+"topic": "Reactors & projects",
+"summary": "Korea Hydro & Nuclear Power Begins Bidding for Czech Nuclear Plant Equipment 조선일보",
+"person_id": ""
+},
+{
+"title": "Aalo Atomics achieves criticality on July 4 - American Nuclear Society -- ANS",
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZEdxQm85dW0yM3Z4UVF3US1WTVRIU2ZlSldXNzkzYmVKWlNTdV9CMkZob3dTeG40bXQwcFB5dmh1VkI4SE9SWHZMRWhRak1rd1U3TEgtRWNoWXlndGhkUEZUOHlodHRyaF9jSHdHaFhjYjFuekMzSk4xbzV4UExlNENfdk1IOTRnNGc?oc=5",
+"source": "American Nuclear Society -- ANS",
+"date": "2026-12-23T04:04:58+00:00",
+"topic": "DOE & policy",
+"summary": "Aalo Atomics achieves criticality on July 4 American Nuclear Society -- ANS",
+"person_id": ""
+},
+{
+"title": "Senate approves permitting bill with nuclear energy amendments—what’s next? -- ANS / Nuclear Newswire - American Nuclear Society -- ANS",
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ2ItREx5X2JZNl9zZ2F2T3JBYXZhSXdMeFp2cjRjOV9pZWtsUlZGTEx1VE53Zm81Q1k2ZHh4WXZuV3QwdThveE1kbElTNXlaNUFCV3gzUFgtdVc2MVNrWHlqbGNyV1l5OV9mQjVVMW9MUVl5dDFPNndFZ3g3V0lDYW8teWwwdU9yR2pjS09DUkVCbWpIQjJLcTRsOUJRa3F1VUh6RWIzZEVMN0hZS1BBeQ?oc=5",
+"source": "American Nuclear Society -- ANS",
+"date": "2026-12-23T02:09:31+00:00",
+"topic": "DOE & policy",
+"summary": "Senate approves permitting bill with nuclear energy amendments—what’s next? -- ANS / Nuclear Newswire American Nuclear Society -- ANS",
+"person_id": ""
+},
+{
+"title": "Heinrich’s 2026 in Review: Delivering Re... - Senator Martin Heinrich (.gov)",
+"link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQV1RDOENGMTBxeDNiSTc2OG9Pa2ZLVXBIUVlVQ2ljd2ptZldRb2J5MURSdkItUGYzS3BhbDVKY3VCMVEwcGQzZkJ5NDJub05WWDlvM0NEQ2lReTZNbldlMHVFNVc0UzdTS04xWlNicVNnXzJGMGlrMVg1bTRYMVhEZGVjUnJLbkp0RXF2V25LSkxMSHBEV3BCZzdIRXkzaVVVWHJ3LXlWQUY4YXZ6M0FvZ2pJSEdxOVYtNG9hcWdTS3FBM3BPeDUyV1NOSWpiUHdDV20tOFJ1RXNJVXZHTTIwVno4alZXS21tX2R5M283SjZCdGN6NlJFUU9lZ3VWTzZ0SmVUdGIzMFhscU85b1ZiRDg0dldXSDVxQjA1b0ZWeHp1UmpNQ2IxWmNrenRXdHN0UTVz?oc=5",
+"source": "Senator Martin Heinrich (.gov)",
+"date": "2026-12-23T01:21:14+00:00",
+"topic": "Senators in the news",
+"summary": "Heinrich’s 2026 in Review: Delivering Re... Senator Martin Heinrich (.gov)",
+"person_id": "sen-heinrich-nm"
+},
+{
+"title": "Agen to take over White House communications post alongside incoming press secretary Waltz - WRGB",
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVlp1UF8tdWFGM2k5T0lrVVBYS2dLQmdzc05VX0sxMGJPb2pVcExjMndGOFAzUWFRTWdqc2pobk1fY09KUUY3S3IyZkNrOHBxTVBNNHlnaWljQlhaaHpubDh2WTlVRDFQMnZkcXgwb1BHSU5lY3g1Wlh2bDZtdU5SMTZnX1ZCcktORFlNbmpZc29hUDI1bmhNU1ZVSDNNdEZ6UmZBekQtazIwZ0Ywano5TDF0MGxHZ1RHbEg2SV80WXluMVNNcFJ5Wmg5OA?oc=5",
+"source": "WRGB",
+"date": "2026-12-23T00:41:57+00:00",
+"topic": "DOE & policy",
+"summary": "Agen to take over White House communications post alongside incoming press secretary Waltz WRGB",
+"person_id": ""
+},
+{
+"title": "Centrus Energy (LEU) Down 3.1%, Now Undervalued? - GuruFocus",
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRFlRZW1CMGV6SmpzeVZtUW9TUDlGX2k4XzhXSHBvWE5vZzdVZ290SUpfcml1RDhYU2tUZElFQmcwTDZXTk1CVUtTV1diVUdyUXpRQi0zZ0xCRzkxUU9tVnNzbDZMSy1nNG5TVVJyOHRyQl9WaTAtNjhIRDdUbGdpN2lDOUJJbk11?oc=5",
+"source": "GuruFocus",
+"date": "2026-12-23T00:24:37+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "Centrus Energy (LEU) Down 3.1%, Now Undervalued? GuruFocus",
+"person_id": ""
+},
+{
+"title": "DOE proposes removing, replacing ALARA - American Nuclear Society -- ANS",
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWDhqWm8zNDEtVEdRTU9YRFdoS0lSeFJuY1g5ekRjRHFBbE9aVHpQTzZPcDdXTkJhQjNzNnJGZWFZRlBjMWhsdzI5bUNEM19zWmdGNndHMkRXTTlUSVBvMDdSZVhFQTdVTS0tM2E1ZVJBckprS2VZX3pqZXVxZ0lTekRR?oc=5",
+"source": "American Nuclear Society -- ANS",
+"date": "2026-12-22T22:52:23+00:00",
+"topic": "DOE & policy",
+"summary": "DOE proposes removing, replacing ALARA American Nuclear Society -- ANS",
+"person_id": ""
+},
+{
+"title": "X-energy, Vistra and Amazon Partner on 960-MW Pennsylvania SMR Project for PJM Grid to Aid Growing AI Boom - EnergyTech",
+"link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUEg0X2R2S3ExR2UtbGZtVWk4N1Q4c0N1RjFrUV9RR01zeTY1Z0hDME5JT2FfTWdlWnRkdEZxamtnUGw5SVhWR0I2RTBIdnZsNDVkYTB0TE1jLXlzR2cxUXlpYmJ2SWVDUU5ncnF2amF1RmNfSElhZmVYNTBvV0NEMkR4dU5YV1VJdWlJVDI4UHFLVEh6UkNOZ0Vld1hhdEthV1duSFhxYWhLUnl2YlBBaDU3RHBTbTB4UDRNVlRvTWJ5VXRHR1ItMnlVcDBvaGNITWlIYmZfMDRDazJCdTI4ZE0yY3g2ZEFUQlV6c2ZVUlVwSXB4WGc?oc=5",
+"source": "EnergyTech",
+"date": "2026-12-22T21:50:56+00:00",
+"topic": "Reactors & projects",
+"summary": "X-energy, Vistra and Amazon Partner on 960-MW Pennsylvania SMR Project for PJM Grid to Aid Growing AI Boom EnergyTech",
+"person_id": ""
+},
+{
+"title": "Agen to take over White House communications post alongside incoming press secretary Waltz - WKRC",
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOemkyYTBvMUV5cXc1eXd3UG5yMzlCZmkyLWE2Yl9wanBvZGhaZUk4ZzJ6TlUtZmNRbW9FQkVMX19RX3hCMUFNUHVzUEZsQ1JIRFVWTnNaUDViaXFFeWJRb0VpTnkwY1k1VENJLVhfaTA0Q25BcmtrMm1WYU9taTNTemtjYkdNNnAyckg2eE5fY0R2RzhxcTlTWExYNUlQSTdBQkxXa0FfdVMzbEVETHdkUTY4c1AyYk85YkdDZEpiQS1UUmMxR3BkaHVnazd5X3lrSUE?oc=5",
+"source": "WKRC",
+"date": "2026-12-22T21:21:26+00:00",
+"topic": "DOE & policy",
+"summary": "Agen to take over White House communications post alongside incoming press secretary Waltz WKRC",
+"person_id": ""
+},
+{
+"title": "Holtec prepares project for a nuclear power plant exceeding 680 MW in Uzbekistan — OilPrice - UA.NEWS",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSEZkeXdGeEVhSnVVak5rT2pMa0JPa0hESnFzeks4N2hlQW53QnByNVBLUzVFcHNwX0NVSFpxa0ZKZDhsTEtKM2E4elVzRm1PNGpocmdLT25nd0YzNjZ6dWE2QWRqcjhFek5SVFhNWVFSRGNDeGJCc09ESFpGSTBpbjhGM2dxc3lteHJBMHFka3oyYmhsWXFWa2FfNmdPN2RoeWMtTnhoZnE?oc=5",
+"source": "UA.NEWS",
+"date": "2026-12-22T19:33:24+00:00",
+"topic": "Reactors & projects",
+"summary": "Holtec prepares project for a nuclear power plant exceeding 680 MW in Uzbekistan — OilPrice UA.NEWS",
+"person_id": ""
+},
+{
+"title": "Capito Highlights Successful Tenure as EPW Chair - Senator Shelley Moore Capito (.gov)",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObFNycjVCWElWUzB2MlVQaEtuaXN2WUFKRU5IZDFKU1NncmdPam9EckhtN3dVQXo3aXBxcTdVSW81ck8tc0FlZm00Z0ZNak52M0RFT1lmdnE0YUxjZ2hLTVFHZldPbi15VDEwSExZZFAtSWNETk40d19FUVVrcmVieEZYcnJ6R0dLV0JkWUcyYktLMDJ4eFBCVmFRWnI2Zlk?oc=5",
+"source": "Senator Shelley Moore Capito (.gov)",
+"date": "2026-12-22T19:25:46+00:00",
+"topic": "Senators in the news",
+"summary": "Capito Highlights Successful Tenure as EPW Chair Senator Shelley Moore Capito (.gov)",
+"person_id": "sen-capito-wv"
+},
+{
+"title": "How Trump and AI Data Centers Are Boosting Nuclear Power - EnergyNow.com",
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbHlPNnRFRUJ1Qnh5azFRSVRfdmx2YjNXakw0UUFQTTJhM2VLMTlRcERENlRycTFVRWgzNTNZUlpvRklJWFBvSW1BZU5XeUtzTG8zLU5wTWJHOHk1NndIYWJwWjZpWWoxYVBWdFZCVnZVUWR3Q3M4NlI2cTB0Z2N4T2Z6aWIwck03Y09RZmlwYmg?oc=5",
+"source": "EnergyNow.com",
+"date": "2026-12-22T18:56:36+00:00",
+"topic": "DOE & policy",
+"summary": "How Trump and AI Data Centers Are Boosting Nuclear Power EnergyNow.com",
+"person_id": ""
+},
+{
+"title": "Industry and INL collaborate to test new varieties of TRISO fuel - American Nuclear Society -- ANS",
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd3J5N3NUa3dyWk0zM0s3aFYzWkpnSEdTNXpNUEVDa0xJcndfeU01ZElHYTBVSjQ1QnJWMUlOamJ5bEZQQm41Tl95a0hqcm0wVERsUFIweUhGdzUtWDUtdjNSMkM5SE1wRXlOVzltMlZhV19fdDYwMUF2dnN4U3BEbXhqUmpyNE1TSVg0N0kzUWdHMVlMUEhZd1VxZlc0bE1kejVEb0tR?oc=5",
+"source": "American Nuclear Society -- ANS",
+"date": "2026-12-22T18:27:26+00:00",
+"topic": "DOE & policy",
+"summary": "Industry and INL collaborate to test new varieties of TRISO fuel American Nuclear Society -- ANS",
+"person_id": ""
+},
+{
+"title": "Amazon and Partners Propose 12 Small Reactors at Beaver Valley - Gadget Review",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMnZVLXkweHBQcl9yNGRDeVN5bldrajZHcTc3ZFNlUVZjbnEwUE1PMFdXV0w2NTBrRTFSY2NKRGtXeTJRbzFNYjlfeXk3MXgxSmdSTjR6QWVSYnhTSFVjN2Q3bXV5dDhKRkJRQV9neG1oVFBBTlRaT3RZSktOVVZrNFI5djlFWXpaa2FYa0tNdzU1czU3OFE?oc=5",
+"source": "Gadget Review",
+"date": "2026-12-22T18:06:52+00:00",
+"topic": "Reactors & projects",
+"summary": "Amazon and Partners Propose 12 Small Reactors at Beaver Valley Gadget Review",
+"person_id": ""
+},
+{
+"title": "Rosatom Says Türkiye's Nuclear Plant Is \"Strictly on Schedule.\" Leaked Files Show Otherwise - UNITED24 Media",
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY3NTc3NrTjVDZTRCRy0waUx5aWlHQ1FSZk84ejhhcWM0WjY5UjhUanlCLVFiTVdzalVzcHBESjJVdVVSejd4ZkdWTlVJa0xGWXhkX19mVDhESjdHUG1tYm4xdjlJVkJuMDFBd3ctNl9UbGZuWTIxd2lLdzN1YUZYXzhQQmt2VjJaMjFOOTZWZlBNMFE5TGNoTi10RnRnRzdOMkZYYlk3cFA3a3BiZ0J1bm5mQnNQQ3RLeWhIUXRRZVhfZ28?oc=5",
+"source": "UNITED24 Media",
+"date": "2026-12-22T17:24:05+00:00",
+"topic": "Fuel supply & markets",
+"summary": "Rosatom Says Türkiye's Nuclear Plant Is \"Strictly on Schedule.\" Leaked Files Show Otherwise UNITED24 Media",
+"person_id": ""
+},
+{
+"title": "MARVEL microreactor goes critical - American Nuclear Society -- ANS",
+"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5djhzOC1Qd3dVZGRqYmJIQ0lqdkdnVUVEN3gzNFN3eFAweHo5bEpMQWUyZ1I3NWU0M00zSWpZak5UczFUbnptdEFGVlI5RkNWY3lGcGlCZW0xNjFBOEF6aHU3NVhhQWI1NjZBVnlBNlhNd1dSR0Jtbnh6RVU?oc=5",
+"source": "American Nuclear Society -- ANS",
+"date": "2026-12-22T17:13:13+00:00",
+"topic": "Reactors & projects",
+"summary": "MARVEL microreactor goes critical American Nuclear Society -- ANS",
+"person_id": ""
+},
+{
+"title": "ORNL researchers use machine learning to analyze MSR fuel component - American Nuclear Society -- ANS",
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV3dUb3dCMUxjcWxfaG10Y3d1MnJ6TkVXamVUVFp0dk01ODBmX0xnaXYtTDBGc1dEeUZHTVVIRGxwS0h1YUZXV3lKV0MtNERBc1B3a0ZiQWNQckVla3hLTUU5Z2gzZUdWSDlta01nVTR4RXlnU1Znd0l2MkxRYjF4NGlqTFpEUXVWcW5NckkyOHlaMEpyRjloS1pjbEZ3MWkxVmxfTlAxVEp3Zw?oc=5",
+"source": "American Nuclear Society -- ANS",
+"date": "2026-12-22T16:41:00+00:00",
+"topic": "DOE & policy",
+"summary": "ORNL researchers use machine learning to analyze MSR fuel component American Nuclear Society -- ANS",
+"person_id": ""
+},
+{
+"title": "Oklo’s Isotope Test Reactor achieves criticality - American Nuclear Society -- ANS",
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa0NCc3llSXI1X3NjUlllckFBd2htbTR4dGU5N25QVHVNSmpQNEIzRVN0c2g3N2VnNU9RR2k5Y1FuRjktS0NDU3NLMk5aU21kLU1Zd0h4SXNya1NTZWZkVWdPbFlRQ3JPVGZ1cHhPU21YajA4TlUtVUNldjZya1N5b0FMdTV6N2FKbzlFRVY5QQ?oc=5",
+"source": "American Nuclear Society -- ANS",
+"date": "2026-12-22T15:45:27+00:00",
+"topic": "Reactors & projects",
+"summary": "Oklo’s Isotope Test Reactor achieves criticality American Nuclear Society -- ANS",
+"person_id": ""
+},
+{
+"title": "Nukem and UzAtom form joint venture",
+"link": "https://www.world-nuclear-news.org/articles/nukem-and-uzatom-form-joint-venture",
+"source": "World Nuclear News",
+"date": "2026-12-22T15:35:32+00:00",
+"topic": "Reactors & projects",
+"summary": "Germany's Nukem Technologies Engineering Services GmbH has established a joint venture with UzAtom - Uzbekistan's nuclear development agency - primarily to act as the owner-engineer during the construction of an integrated nuclear power plant in the Central Asian country.",
+"person_id": ""
+},
+{
+"title": "A year for the books - American Nuclear Society -- ANS",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xZHVzNm1mSXhGbGdpVkNQeU8tSUhWQXdwOXIxaGowcGZGOUo1SkJodTNKLXJhNGdZMFVLOEstejByWjhpb3lwQUFCeHNJMXZ2NEdiODBDbEFXeWl3UnEyeW5wS1piUWU3eGhr?oc=5",
+"source": "American Nuclear Society -- ANS",
+"date": "2026-12-22T15:32:24+00:00",
+"topic": "DOE & policy",
+"summary": "A year for the books American Nuclear Society -- ANS",
+"person_id": ""
+},
+{
+"title": "Pre-licence milestones for Orano's US enrichment project",
+"link": "https://www.world-nuclear-news.org/articles/pre-licence-milestones-for-oranos-us-enrichment-project",
+"source": "World Nuclear News",
+"date": "2026-12-22T15:31:14+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "Orano has taken final ownership of the land in Tennessee where the Project IKE uranium enrichment facility is to be built - and the US nuclear regulator has made its preliminary recommendation that the plant should be licensed.",
+"person_id": ""
+},
+{
+"title": "Czech measures meet EU state aid rules, European Commission concludes",
+"link": "https://www.world-nuclear-news.org/articles/czech-measures-meet-eu-state-aid-rules-commission-concludes",
+"source": "World Nuclear News",
+"date": "2026-12-22T14:38:53+00:00",
+"topic": "Reactors & projects",
+"summary": "Following a year-long investigation, the European Commission has approved, under EU State aid rules, a Czech support package for the construction and operation of two new reactors at the Dukovany nuclear power plant site.",
+"person_id": ""
+},
+{
+"title": "A closer look at the initial NLIC selections—Part 2 - American Nuclear Society -- ANS",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUlp5V3VnanZPQ21uTHE2M1A1VllsOTc2MVFhRWc0dnlfM2stZ1Fpb3pwUFJPbFVORGZ4dmNoNEVWaXp2YzVvRzVsbEdhd2F2eFloYS1wbXVEU3BHeFI1Q2ZDZzg3M1VMcEpwUUpnaGstUTI0UFhIRHRRWE5tQjBNZDVMT1N2eXFKOEI1cGctOEVZbTA?oc=5",
+"source": "American Nuclear Society -- ANS",
+"date": "2026-12-22T13:30:41+00:00",
+"topic": "DOE & policy",
+"summary": "A closer look at the initial NLIC selections—Part 2 American Nuclear Society -- ANS",
+"person_id": ""
+},
 {
 "title": "El Dabaa Nuclear Plant: US$30bn Egypt Project Advances Towards 2029 Operations - Construction Review",
 "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdTN0Sko3T2U0TmY1STROUmNodnk4a2YtUk9RRmIzbjczUnY2MzFRNnhpMUJjRTd1anQ0bC0xLTY5b1ozMWZoa1ZlVERFRmlvUGF4aU80ckpmaC1Ib3lReGtNM0VzSjdHSGZQZU41Z1Z3ZmlDQnFxNDBVbWVSSUhDVDY2MVdXbXBFRUZ4Unl0QldsbVkyLS1ORU9EOWFFOU84YS1nY0NnYnFMNm8tZ3ZiOGhHQzg?oc=5",
 "source": "Construction Review",
-"date": "2026-12-22T11:26:49+00:00",
+"date": "2026-12-22T12:41:14+00:00",
 "topic": "Reactors & projects",
 "summary": "El Dabaa Nuclear Plant: US$30bn Egypt Project Advances Towards 2029 Operations Construction Review",
+"person_id": ""
+},
+{
+"title": "Conferencia de resultados del 3T 2026 de Centrus Energy (LEU): cartera de pedidos de 7.000 millones de dólares, previsiones reafirmadas - TradingKey",
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xVnhicFA3b19GbmFaRTBhOVF6S3N6Tl92dnlTaVlSUUdIU1JJR3NJSzF6LUdZb2VUcHhfdkg3SzV4Y0pqazByWG9yTVRPUG1xZmFGUTFYZThJS1hzNzk5NTJmdVpmTzA?oc=5",
+"source": "TradingKey",
+"date": "2026-12-22T12:32:34+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "Conferencia de resultados del 3T 2026 de Centrus Energy (LEU): cartera de pedidos de 7.000 millones de dólares, previsiones reafirmadas TradingKey",
+"person_id": ""
+},
+{
+"title": "Cameco – Trading Activity and Integrated Nuclear Fuel Supply - kalkine.ca",
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWENmVDg5WWJFODk5eUJTaUdESG12bXVrX0w3eFV3Y3VhSVZBM3RENFlOUHhUajRZaXFqVHJCTU1ZclN2RHNMb21DLWVUSERBMi1HbVB0a2ZOdENkSUEwNVZ0b3hoLUhfd3E3akNCazVBVkZZM3dEdHU4dzZBTi15bmlWS00yUDZ6clNyYmEtQXZhRjg?oc=5",
+"source": "kalkine.ca",
+"date": "2026-12-22T12:10:00+00:00",
+"topic": "Fuel supply & markets",
+"summary": "Cameco – Trading Activity and Integrated Nuclear Fuel Supply kalkine.ca",
+"person_id": ""
+},
+{
+"title": "Peab to help develop SEALER reactor buildings",
+"link": "https://www.world-nuclear-news.org/articles/peab-to-help-develop-sealer-reactor-buildings",
+"source": "World Nuclear News",
+"date": "2026-12-22T12:05:38+00:00",
+"topic": "Reactors & projects",
+"summary": "Swedish lead-cooled small modular reactor technology developer Blykalla and construction firm Peab have signed a memorandum of understanding to explore a long-term collaboration on the construction and deployment of Blykalla's SEALER reactor.",
+"person_id": ""
+},
+{
+"title": "Germany and Japan to oversee construction of Uzbekistan’s first nuclear plant - Kursiv Media Узбекистан",
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWjNsekZfaWw1dDQzUkZta3VlX20wdTlrSUUyU1d6d2VoZVo1OHdsVUg0MVBhWC1zQ3dkRW1nSGVZMllMMTFZcWJSSjFFU3piYTk0TEYzdzBxLXEyZzYycUlGUDlEbVF6N1kzT2pKbTBLTDhkQVNxN1NWbDlRc2xrWWVXZw?oc=5",
+"source": "Kursiv Media Узбекистан",
+"date": "2026-12-22T10:55:36+00:00",
+"topic": "Reactors & projects",
+"summary": "Germany and Japan to oversee construction of Uzbekistan’s first nuclear plant Kursiv Media Узбекистан",
+"person_id": ""
+},
+{
+"title": "Akkuyu units mark construction landmarks",
+"link": "https://www.world-nuclear-news.org/articles/akkuyu-units-mark-construction-landmarks",
+"source": "World Nuclear News",
+"date": "2026-12-22T10:42:21+00:00",
+"topic": "Reactors & projects",
+"summary": "Concreting of the inner walls of the third unit at Turkey's Akkuyu nuclear power plant has been completed. At unit 2 the passive core flooding system is in place. Meanwhile, preparations continue for the start-up of the first unit.",
 "person_id": ""
 },
 {
@@ -21,21 +327,21 @@
 "person_id": ""
 },
 {
-"title": "Germany’s Nukem Forms JV For Key Role In Uzbekistan ‘Integrated’ Nuclear Plant Project - NucNet",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZTY3dE5CZkpSSk9tZE5GTUZ5bWpBU25vcTFnbFZvV0xfbnZySExfZjJWNmQyTmtxMUlkT0M2dnd4MWRmczFaYlRZZkZwajhCaEljaHNhRHBpVTZrUm5nTkhxZWRHOGZjTjV5czhQNElxb0hBdXFmdm9Mc3k3aXRGREVaM2FzS0MzVFhjdi1ENjNUejF5ZmZZTll4WEN2Qzh4Q0szSjdDWWlkZzZhZ001X3NjbmVtRzN4cFZjVDVmRQ?oc=5",
-"source": "NucNet",
-"date": "2026-12-22T09:34:50+00:00",
-"topic": "Reactors & projects",
-"summary": "Germany’s Nukem Forms JV For Key Role In Uzbekistan ‘Integrated’ Nuclear Plant Project NucNet",
+"title": "Energy Department Whittles Down Nuclear Fuel Campus Short List - Bloomberg Government News",
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcEhubVZMTThnT3pEbFhBVkU5S29McE9yUnAwdDMzc1M1Q3lfNDIyQjluTmZaNXRGVmcxSlVBdGtGN1pxVW92LU5SV3VNdHpZWlE2VXZ6b0tFTVBrMUF6U012WUg5Z1NCLUlRZlpKY2VzVVZON3ZJNzN0WU5YQjd0RTdUODJkNXJ6LU5KcG5Tb1d3a3dmX2ttWm1mbzYyX0ZfSEl1VUU1VEE3LTlDeDdyS0JGRmxXclhXWFk4d21jZ1pXYXgwU3JOSU12TEpGZmI2anFrVHpn?oc=5",
+"source": "Bloomberg Government News",
+"date": "2026-12-22T10:30:00+00:00",
+"topic": "DOE & policy",
+"summary": "Energy Department Whittles Down Nuclear Fuel Campus Short List Bloomberg Government News",
 "person_id": ""
 },
 {
-"title": "Inovro Expands Its Email Data Conversion Software Portfolio - openPR.com",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUkQyaWFNUzdZRVZLUGJUMTAtcU5GUTZtQVhwRUk1TkMtU1VlTWROeno4Z0JfNXc5N3ZldG56RlY2UlhRM3RLeGJLOGFwdE9nSFNPWV9qeFlsOTlON3o4V0hsRU1yalBvYzVheE9vbzhWemFGdjBGVEhPcVBQY2Jod2RVWFpCeTZfaWdLdXF6eTR0N2NzLTZrOGFiTQ?oc=5",
-"source": "openPR.com",
-"date": "2026-12-22T09:00:17+00:00",
-"topic": "Fuel supply & markets",
-"summary": "Inovro Expands Its Email Data Conversion Software Portfolio openPR.com",
+"title": "Germany’s Nukem Forms JV For Key Role In Uzbekistan ‘Integrated’ Nuclear Plant Project - NucNet",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZTY3dE5CZkpSSk9tZE5GTUZ5bWpBU25vcTFnbFZvV0xfbnZySExfZjJWNmQyTmtxMUlkT0M2dnd4MWRmczFaYlRZZkZwajhCaEljaHNhRHBpVTZrUm5nTkhxZWRHOGZjTjV5czhQNElxb0hBdXFmdm9Mc3k3aXRGREVaM2FzS0MzVFhjdi1ENjNUejF5ZmZZTll4WEN2Qzh4Q0szSjdDWWlkZzZhZ001X3NjbmVtRzN4cFZjVDVmRQ?oc=5",
+"source": "NucNet",
+"date": "2026-12-22T09:59:17+00:00",
+"topic": "Reactors & projects",
+"summary": "Germany’s Nukem Forms JV For Key Role In Uzbekistan ‘Integrated’ Nuclear Plant Project NucNet",
 "person_id": ""
 },
 {
@@ -49,11 +355,20 @@
 },
 {
 "title": "Argentina Invites Bids for a 200 to 400 MWe Small Modular Reactor - energynews.pro",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONTFfYUhoZG5DVW1pdjlZNVhNal90cHAyalNWeFBscmRxZU1Jd0VaZnUtVVVaYVM0NkVhVDVydWRvd2RBNWdXem50ZnowX0I0UDJCemxiNmQzR3habGJ5WTF3dVEtNVdWMUNyd0RiUVVoZ3FMU3ZuT01qODg2RTdYNTg1ZDVnTWloTkhwNGNQVDRyUENvdVE?oc=5",
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTXc1UzB4MVZNZVdnMUlkaWQ3aGY2N2VKNTBfNzZuNkFRcXluV2l4eXNhR3FLUWMtOENiTWY2UGotaXdDMUdFbnNrc3ZYaWI5cms0WTM4Qk92aHctbGNTaDNRQy05a0lva28yTEtzTEtRVU5iaWx1OUZuR0tKS19lMjlxc0JvWUNXSnVvSDhtdWgtQQ?oc=5",
 "source": "energynews.pro",
 "date": "2026-12-22T07:47:00+00:00",
 "topic": "Reactors & projects",
 "summary": "Argentina Invites Bids for a 200 to 400 MWe Small Modular Reactor energynews.pro",
+"person_id": ""
+},
+{
+"title": "RFPs: Nuclear Reactor Safety Training and Workforce Development Program (US) - fundsforNGOs",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMlNMVUV0cGNQcDI0NThsclkxTG83NWhlZzVGQzZlS1ZmUGVNWTlYRHg5WEhyQWpTNFpRZVRpZy1GajljZTE1WnMwQWh4cmJ4U29YeDFzejRnaXRNMHBkZFhUTnRRb0xYbzR2Q3oxTzB5dUoxSjhaNE5IYmxvSVBoM0VwX1UzbE9oSHlrelV5Z3hORktXTjNKRHR1bzlkcExWa0tCOVNSWWlCMFhqLUJWMFEzcjRPcVnSAbwBQVVfeXFMTS1TNlhzYlMxdGh4UFhNLTBXdzd3RjJOVUo0ZlBidk01bE82WXZpb2NGSUoxMjJVZTZVTmdTbmRjYnJseDRoYld2WlUxUTd5SHBKMy0wa2xTbGszV0QtVGluTkhSYmktS0V3YTJTZFhZQnlxV3dVRk45RDlyRmZMdTI0ZEFFY2FzZFdaLXoxQUpWTXRBeEE2ejFNRkp6Z3B2QkR1cHRQWnY2TlNDMG5vWUc0dWNvVWJUbEVjMFQ?oc=5",
+"source": "fundsforNGOs",
+"date": "2026-12-22T07:18:17+00:00",
+"topic": "Reactors & projects",
+"summary": "RFPs: Nuclear Reactor Safety Training and Workforce Development Program (US) fundsforNGOs",
 "person_id": ""
 },
 {
@@ -112,7 +427,7 @@
 },
 {
 "title": "Millions in infrastructure could be needed if nuclear project approved - The Center Square",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVTdyTkRKSHViTG1KODU3QmhzQlZqRWR0UEJqWVlhdFZQVENBSHc1dXNIeXRUR0FEWlNrTGYwa3pDWHNQOTJBMmJyMHBUWHl3VjFabDNPVTd2b3QtUE5QdU02YUdmWkFBNVZnNTVubEw4ZWdNaVV3Mk5fZ09KVUZ1Z0RWU2twOGhUZ1htR0VqbE9QcDBlQ3fSAZsBQVVfeXFMUG5lVkVwcXRTYkY3azBtd2NIZUhaSXU1VnlEMWlyZ2NqdWJBMkwzeTN1VVNGWkhsZmtpMFQ2NExlX2FiRGNLNGhKdXlLQmJqMW0yaGd3WlRWajF6U3h6T0xWWmNDTHRJVDhUZHZzSXQzSHQzQmczVC1VZmtRd0J3SEFzeHk3VHlJSzRpdlJMX2N2ZEs4aDFDQnJHbWc?oc=5",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVTdyTkRKSHViTG1KODU3QmhzQlZqRWR0UEJqWVlhdFZQVENBSHc1dXNIeXRUR0FEWlNrTGYwa3pDWHNQOTJBMmJyMHBUWHl3VjFabDNPVTd2b3QtUE5QdU02YUdmWkFBNVZnNTVubEw4ZWdNaVV3Mk5fZ09KVUZ1Z0RWU2twOGhUZ1htR0VqbE9QcDBlQ3c?oc=5",
 "source": "The Center Square",
 "date": "2026-12-21T23:00:00+00:00",
 "topic": "DOE & policy",
@@ -129,6 +444,51 @@
 "person_id": ""
 },
 {
+"title": "SRS Clears Key Milestone Toward Producing HALEU for Next-Generation Reactors - Department of Energy (.gov)",
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSXVoeGdTTG9tU0VjMF9YSFlHMkt1dzI1aFBTRV9HRkEwWk5tZ2RBVHVhU0pncF9DVS0yYkQ5YkNPVGVmTmI2Q0ZyZWN3OWV3NmFaLU9yeW9VTHd1RmZPYnh1X1pUZ3ViM3hKaG4tOTlYOWRnUV9CNTZpR3Q4UHdVYjNwSUhNUDJFODdzbThBLUFtNG1MbzlSa0VWdkhCWjZSM3YzQzY0dXlwZjd1?oc=5",
+"source": "Department of Energy (.gov)",
+"date": "2026-12-21T22:15:13+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "SRS Clears Key Milestone Toward Producing HALEU for Next-Generation Reactors Department of Energy (.gov)",
+"person_id": ""
+},
+{
+"title": "Walsh Sees Nuclear Fuel Life Cycle Taking Shape in Oak Ridge - Department of Energy (.gov)",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbDRrVGdBVG1CSElHYTY1aGRJaW5RWGdrSTBBQl9YOU5WZF9DdW9ndzBjblVRa3l5ZzdpRWhvTnRRaWI3OHBadVBrcnhScW9MMjRaT2JHN1ZhcFY1SklIZVJ2U05fdDNLa3RDeDV3WUc3TWt5cGV3dFh0Rkx4V0hTTC1qX3Y3VUxtMFdTQUdxMjFUVENLWlZkcQ?oc=5",
+"source": "Department of Energy (.gov)",
+"date": "2026-12-21T22:15:13+00:00",
+"topic": "DOE & policy",
+"summary": "Walsh Sees Nuclear Fuel Life Cycle Taking Shape in Oak Ridge Department of Energy (.gov)",
+"person_id": ""
+},
+{
+"title": "Assistant Secretary Walsh Advances President Trump’s U.S.-Japan Energy and Nuclear Cleanup Cooperation - Department of Energy (.gov)",
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZjU4bXg4VVNLbnJYS2FZMTFYVnZxNTRjNGFwWXdlTmRGMHpYWlY3Q29HYy1qOWJwN1NWN2kyQm9TVHQxR2psSjVjdFBFbG85azRiOEdjV1dETG1vejZvSHBnVFc4MUVEaDI0QTZTeWpPRVByWVEzSTMtbGMwdHBnaWYzRnJ0QlNLRWtyQ1RkTVhabUJOWlg5cmozZE0xa0J6RjliVzNycm9mcEFlN1dtZXBRaDNXSEVYcWVWZHR1SQ?oc=5",
+"source": "Department of Energy (.gov)",
+"date": "2026-12-21T22:15:13+00:00",
+"topic": "DOE & policy",
+"summary": "Assistant Secretary Walsh Advances President Trump’s U.S.-Japan Energy and Nuclear Cleanup Cooperation Department of Energy (.gov)",
+"person_id": ""
+},
+{
+"title": "Idaho’s Receipt of University Reactor Fuel Helps Build Research, Educational Missions - Department of Energy (.gov)",
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMktBZDZzWGVlNVhwV1RGUklrRzRKMUFyeDJBVXd6VVZvMHNReURzbjRnczBGbTBoSzRDcDlaeUtzeXNZbERPNlRHY3lTZzZBakZfMzFqakZyMG5EUXZ4Wng1TlBvNUtrcHYxT01Sb2NzT2ZIR0QxajM1WUN2bXp5bkRodVBtUUROR0s3b0lpYm9vc2x5dzZNNlZfMXpZSU1YNkVkYS00dHZDdWR1Z3JJV0V1elZLZWc?oc=5",
+"source": "Department of Energy (.gov)",
+"date": "2026-12-21T22:15:13+00:00",
+"topic": "DOE & policy",
+"summary": "Idaho’s Receipt of University Reactor Fuel Helps Build Research, Educational Missions Department of Energy (.gov)",
+"person_id": ""
+},
+{
+"title": "Portsmouth Converts 4,500 Legacy DUF6 Cylinders, a 20% Inventory Reduction - Department of Energy (.gov)",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPemVlMGdZQWw2d0ZHT2dwcXV2X0xxY3hSYU8zdDZHZ1pVZWl0WHVheC1qOWl0NDJPRHgyQW5SaDV3dFpoejBRRU1YWXBsSjdkSk11TkhrUGZ5ZTBjZXQxamdKVnNBRElrMkRkU18zNlF1YXJwYW1sUVVYZjhBYkhmVlo1bElXbHZyNU5HOF9QaG50MFhjeUFxX1R1Z19ZbEZsaHRoc3phSHU?oc=5",
+"source": "Department of Energy (.gov)",
+"date": "2026-12-21T22:15:13+00:00",
+"topic": "DOE & policy",
+"summary": "Portsmouth Converts 4,500 Legacy DUF6 Cylinders, a 20% Inventory Reduction Department of Energy (.gov)",
+"person_id": ""
+},
+{
 "title": "Making Regulatory Flexibility Work in Practice - The Breakthrough Institute",
 "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZTRTX3hsb2doWWJJdjNIei05QzRjenpGVktFUi1xODhob0t5U1BxbHNsbXpzMWhwdEhEUHlkTmtzZHJQVU1lbG5lRUhyczhCdThjd0IxenJXU3lJcXhFcmRiT1pTQUI5aUt3QVM5bnFLNzdoblBBUm1IZ2hUU0FUYWVXN2E3Um5kLVBiLWNtU3czOHBkemc2SENtMnZSVzlfbF8tUzFweGEyWFk?oc=5",
 "source": "The Breakthrough Institute",
@@ -138,30 +498,12 @@
 "person_id": ""
 },
 {
-"title": "Deep borehole disposal claimed safe by waste container contractor - cnhinews.com",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbUZDbXhad0ExQVV2OGhMNnkyOWNmTTRGOE02S2JVcG1wNER0TjhMaDRYSmdPMERQV2JJU3M1S1dKWWFjOWNFRkhvbHptY0s2Z1hFQmdLNWVISUN0VlR4di1SQjd1cW9wTE12RFNMaXE3T0VveGVxZW91R0daMzVoLXJMSTNHTkU5anl2bWk0Y3otQQ?oc=5",
-"source": "cnhinews.com",
-"date": "2026-12-21T18:36:42+00:00",
-"topic": "DOE & policy",
-"summary": "Deep borehole disposal claimed safe by waste container contractor cnhinews.com",
-"person_id": ""
-},
-{
 "title": "U.S. Fires Up Another Microreactor - Tomorrow's World Today",
 "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkNvNnpQcmhfTGJWMVhSZEt0eHZmWkxJcVNsVmlwclZEZGlRcy1RT1RocHNuNjZUbjFRcXFUbmtNUWdTV1ROUzdnSWtlMkE0MUk5bWhybVZxV3pKa1RlQTZwWjhpdFV1X2R5NnJ5OVlROG1hOVhqV3I4RXE1UWUyNGJ2cw?oc=5",
 "source": "Tomorrow's World Today",
 "date": "2026-12-21T16:47:52+00:00",
 "topic": "Reactors & projects",
 "summary": "U.S. Fires Up Another Microreactor Tomorrow's World Today",
-"person_id": ""
-},
-{
-"title": "Oklo and Lightbridge expand MOU to cover fuel recycling, testing - American Nuclear Society -- ANS",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3J4cmtWcUxUQXNOYlc3ak5iNTFfRGt4QTQ3NExvRE83ZzFTN3JFNEFFSW5jQ2E0eFgtdXM2Rlh6cnNCX2h1MkVlNGpkZEF4RlJBckFDczZsVm1FZnc2dEhZUFptbzhWbF8yZDZzdEQ3TkVTdEZwczlKTlc1Y3FaeUFYMWYyazlFUU4wQy1Nalp1Y25RYjVoQV8yOEtOWW4yNkVaMA?oc=5",
-"source": "American Nuclear Society -- ANS",
-"date": "2026-12-21T16:25:20+00:00",
-"topic": "Reactors & projects",
-"summary": "Oklo and Lightbridge expand MOU to cover fuel recycling, testing American Nuclear Society -- ANS",
 "person_id": ""
 },
 {
@@ -189,6 +531,15 @@
 "date": "2026-12-21T15:46:13+00:00",
 "topic": "DOE & policy",
 "summary": "The US Department of Energy's MARVEL microreactor, a new test bed designed to accelerate advanced nuclear technologies, is the first new US research reactor to be started up at Idaho National Laboratory in five decades.",
+"person_id": ""
+},
+{
+"title": "Oklo and Lightbridge expand MOU to cover fuel recycling, testing - American Nuclear Society -- ANS",
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdG9sWWRPcnZzbG9xOW9TUHFMbFF0NVYycElXYTkwMlFaNm43QWZMUW53NjNLZHBWNDR0aGhNZ3ViaDlPR096d0NmSWFaQm5ieXVQS05jcEtHVWFlc1hmeGlOc291NF9kQUItSUdfVUZsZ25NWnFYZmd6em9meUtIWEUwQTJMMm1jNHZtQkNlUThKUHQ1WUZnOE9QUFdXaDdVdmRQZU5wampIMVpERURVQW1pOA?oc=5",
+"source": "American Nuclear Society -- ANS",
+"date": "2026-12-21T15:41:47+00:00",
+"topic": "Reactors & projects",
+"summary": "Oklo and Lightbridge expand MOU to cover fuel recycling, testing American Nuclear Society -- ANS",
 "person_id": ""
 },
 {
@@ -228,21 +579,21 @@
 "person_id": ""
 },
 {
-"title": "EPC Signing for Poland's First Nuclear Plant Could Slip to 2027 - Energy Intelligence",
-"link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tRTFueGpIMlQ2a2Y4RVdncUx0bnZ4a2dkYkIwdGIxdllYOUdMZGZLc0tfWVVwYkdRVlFVMkw5cUNyN2E1ZFluVlRHN3lzOG1zX19yNVF1dGlhREFqVmtaM2l6NkFDVXB0cmV3b2ZuQjBaZw?oc=5",
-"source": "Energy Intelligence",
-"date": "2026-12-21T14:44:26+00:00",
-"topic": "Reactors & projects",
-"summary": "EPC Signing for Poland's First Nuclear Plant Could Slip to 2027 Energy Intelligence",
-"person_id": ""
-},
-{
 "title": "Orano’s McClean Lake uranium mine approved for extension, despite Métis objections - Saskatoon StarPhoenix",
 "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYXprazhQOGctbzQwd0x0aVQ4U2dWOHRySzRVaDVILS1lQTJLcC1mS3V5U3RvYS1tUXZ4NGRaMEV2SHlUendOX1BQUU1taHM0Um40cnVkRGMzeG1GWmdlR1NMdVBHRi1sZkRjdUY5Nl9nRlJtTTVzSko0XzFqMW9FNjI5ei0tRTVCbVdXMjFkZkdXWUVVc0VzVFlnaW1DMktJeFZSbjJTQ1BNUmI2?oc=5",
 "source": "Saskatoon StarPhoenix",
 "date": "2026-12-21T14:42:04+00:00",
 "topic": "Enrichment & HALEU",
 "summary": "Orano’s McClean Lake uranium mine approved for extension, despite Métis objections Saskatoon StarPhoenix",
+"person_id": ""
+},
+{
+"title": "Amazon, Vistra and X-Energy Team Up on 960-MW Small Modular Reactor Plan in Pennsylvania - BigGo Finance",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJYkJ1RlBLOXF1UXgyWDhmM1FsbXc1cnlFSUg5Mm12ZFRYT01tZUdyY0Q2RHJpVnRkX0dPc0x5VUo3eksyVWhfN3VTRVlyMG5YMGFfbkluWk9fVi13RGZqNEVLTGY4TkVzU1BjZVFMZlpZenRuMWc?oc=5",
+"source": "BigGo Finance",
+"date": "2026-12-21T13:55:00+00:00",
+"topic": "Reactors & projects",
+"summary": "Amazon, Vistra and X-Energy Team Up on 960-MW Small Modular Reactor Plan in Pennsylvania BigGo Finance",
 "person_id": ""
 },
 {
@@ -291,6 +642,15 @@
 "person_id": ""
 },
 {
+"title": "BWX Technologies Just Gained 15% in a Month on New Nuclear Contracts. Did November Mark the Bottom? - TIKR.com",
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOelJybXhmNS1uV3l0Q093X2YwNk1kT003cDRHV05ScnI4ejhSckRrbHFuQmh0WlRkZ3UxZGl2dlg0SER1QmVkd0ZFdXRHNmp5NEZnQVZtMkFhMVdlMVZlTDNZdVhzRUtpQ2xlRFdUTHdYU3czRy1Yb2FVQzNYSFFfSFgwLXVvVXVSZ042cVZHZjdVVmNhY3hoeXpqVjh5eTRkM3EzTDhJaGI5WnhiQTREQkNCQ0NEVFBBVHJfNEVjWFE?oc=5",
+"source": "TIKR.com",
+"date": "2026-12-21T12:37:42+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "BWX Technologies Just Gained 15% in a Month on New Nuclear Contracts. Did November Mark the Bottom? TIKR.com",
+"person_id": ""
+},
+{
 "title": "Proposals invited for SMR project in Argentina",
 "link": "https://www.world-nuclear-news.org/articles/proposals-invited-for-smr-project-in-argentina",
 "source": "World Nuclear News",
@@ -309,6 +669,15 @@
 "person_id": ""
 },
 {
+"title": "Cats Cannot Photosynthesize Photosynthesis Is How Plants Algae And Some Bacteria Use Light Energy To Turn CO And Water Into Chemical Energy So #FavMovieClip #OddlySatisfying #CaughtOnCamera - NewsBreak: Local News & Alerts",
+"link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQTlQ2UDdtSTQ5Y1ZRN1RDamZSbGxtYVZxUWZndTB6VG4yZ09OSzhGNnFsSDRlNzRSZ3hZeHRnQnpDVC1LTkhyLUhLU1lrUU4zbkgzTzBWTEJnRTlYbl9HZm5uWU8ycGxCUmhLNm1OOXlLeWhfczB4OXhtMFFOQWtqRWlqTUxfVF82TXkyWDRJNjRlUXFSa1lDdER1aEJLMDd5NkV0VEhMaGVET3pBYk9PN1lBQXVEbTRKNEd3R3ZDNGF0S3ZQNHR2bWVWU3J3WUpuV0oyMV95VXBsSFgyRUhBOHRUeUIwVFZEbG5aUllwaUdWT1RxUGd2NXY1bEhuVURJOWxkeC1VZzdzLTdLSTdZZkl1YlE4eTFjSDFMVWFpSUhTOF9taWd2aW55bEFXS296bGlrUlJVM25qYy1tbUpNQzloTTVpTzRIcjdxNmRBMHJGQkcxV3pRTGxoaGdIalZHWElQdVU5bw?oc=5",
+"source": "NewsBreak: Local News & Alerts",
+"date": "2026-12-21T09:48:32+00:00",
+"topic": "Senators in the news",
+"summary": "Cats Cannot Photosynthesize Photosynthesis Is How Plants Algae And Some Bacteria Use Light Energy To Turn CO And Water Into Chemical Energy So #FavMovieClip #OddlySatisfying #CaughtOnCamera NewsBreak: Local News & Alerts",
+"person_id": "sen-kennedy-la"
+},
+{
 "title": "Iran says uranium enrichment 'reversible' if EU keeps promises - Yeni Safak English",
 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYTJZTFpqQVp6dC05dlI3SHpuYXdwT1NaUnlFMWpLMURpNEp6cVNvLUYxeW9jbW1mN3dTcVd6WUphWG4wektVMHpsQWNGdGtLZGY0QUJ0UzM4MUF3WUVFWmNJYnhsY25pTFMtMzN0bVNjSEFlTU54MXVDR0FVOVR6R2JnU2xnT2tNWVhodmNYYzJ4Z3hxdDcxcGlfTGx1Y1lQ?oc=5",
 "source": "Yeni Safak English",
@@ -324,24 +693,6 @@
 "date": "2026-12-21T06:58:06+00:00",
 "topic": "Enrichment & HALEU",
 "summary": "Canada's Nuclear Regulator Gives Orano Two-Year McClean Lake Licence Ahead of Mine Expansion Bid ESG News",
-"person_id": ""
-},
-{
-"title": "NRC publishes report on tritium release at Shine facility - American Nuclear Society -- ANS",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLXJVNVRJS1JCRk5JRkE4OEpHX0hKdjZkSG43Qk1DRVlCcDBVWmFteGcxVjlEZndVdlpJRkdzM3JiVTEwbVpKWGVkcTNiOHNVQ1pEOGVYS29oMlpuZzVTUXphUmNhNkdXSlhBMTZwOWpsTUIzVEU3WGlDeDlEd0VSY2JXM3ZIWEw5RkpnT3ZSOXYyQ2pTOWVjSEtpM0M?oc=5",
-"source": "American Nuclear Society -- ANS",
-"date": "2026-12-21T05:18:16+00:00",
-"topic": "NRC & licensing",
-"summary": "NRC publishes report on tritium release at Shine facility American Nuclear Society -- ANS",
-"person_id": ""
-},
-{
-"title": "Cameco Reports Record Uranium Prices! Are These Uranium Stocks Set to Take Off? Oklo, Uranium Energy and Standard Uranium in Focus - Stockhouse",
-"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWE5wZFUxTWJvdmdxb1lXM0xwZXZkTVViSHhVSmxXWGdURGZTWmJSQTVPS2txekdCdUR1TlRoRG5WY01tYjkxc0lVc1pud1g1UlpoNzhnNTNUOE1Fd0J3TlpEYllHWlVnQVhLVUpVUWU0dk5udFJRZ2xRc2l4MWRmNzVsRlh0bDNGTnRsNlJleDBjbDhNUTlNc29DV2NFSE93dXJGT1kwV1gxdllCRU1oR2xyaVM4ejdaOWpfeDFkczl1bFhRTGVmdnRnVlU?oc=5",
-"source": "Stockhouse",
-"date": "2026-12-21T04:52:31+00:00",
-"topic": "Fuel supply & markets",
-"summary": "Cameco Reports Record Uranium Prices! Are These Uranium Stocks Set to Take Off? Oklo, Uranium Energy and Standard Uranium in Focus Stockhouse",
 "person_id": ""
 },
 {
@@ -363,12 +714,12 @@
 "person_id": ""
 },
 {
-"title": "Nuclear Power's AI Data Center Promise Hasn't Saved (NYSE: SMR), (NYSE: OKLO), (NYSE: CCJ), (NASDAQ: CEG), Or (NYSEARCA: URA) From Double-Digit Losses In 2026 - Foreign Policy Journal",
-"link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOMlgwR0tlMVd2Nk9ZX0oyRURhdTRSelFMeGtfb25nazJkTXp5VnBCS2s5ZnY4c0Y0TVh6bnp1cG5xeXZua29oNGRsdVNYdUtldHpzVF9Ia3BQTHlDeWE1eWxKQ19CRy1kRDNkcnZQYnNUUGFOLUFnNUhEMlY1WGVsTEYwQ0NfVXZaRXVaWGFFODl5SWJaT1FpUW52UTdlQ01VWnlvbTVTVm1hYkpzWjQwSENiYXFxYmJJV085aExXQ0pZYXBab1hsU1FYRjZDMVFqMzIzeW9iVVJEUF9Ha3FpWDE5cmVsNjJHa0dGNVl4cmhiYjFnZjVveS1IN2xtTk80Q3RUcXlueDZrNFFLR0RyQjZtbFg?oc=5",
-"source": "Foreign Policy Journal",
-"date": "2026-12-21T01:42:00+00:00",
-"topic": "Reactors & projects",
-"summary": "Nuclear Power's AI Data Center Promise Hasn't Saved (NYSE: SMR), (NYSE: OKLO), (NYSE: CCJ), (NASDAQ: CEG), Or (NYSEARCA: URA) From Double-Digit Losses In 2026 Foreign Policy Journal",
+"title": "New Hanford Advisory Board members announced - Tri-Cities Area Journal of Business",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYmxUckVlaUpGaG13WTJCLXdYeEEtdnN2Y3FnOEpUUko0bnpCMUZFb0ZlU3Z4dF8zMzVZZHZCQ0pCYXVZX3NCQlp5YXFab0VnUFVaelQ0QlZ2azJrY2cwd0ZHTTd6eXFURHloeGI1cFNTaFFmZzVQZ0o5TmJOOHVHeDlUNGNDVC1LX3dIdkFNVkxjV2dkLVE?oc=5",
+"source": "Tri-Cities Area Journal of Business",
+"date": "2026-12-21T02:00:00+00:00",
+"topic": "DOE & policy",
+"summary": "New Hanford Advisory Board members announced Tri-Cities Area Journal of Business",
 "person_id": ""
 },
 {
@@ -426,30 +777,12 @@
 "person_id": "sen-kennedy-la"
 },
 {
-"title": "Should You Invest $1,000 in BWX Technologies Right Now? - cnhinews.com",
-"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWHBuYk04VG1Qcm52MElncGs1Yng4OVdGUklydnJyTDBWNzB1V2RwcFpJUlZFa0Vadzh4amlsYVAtcVpTakJocE5Rd09qU1dvOHVCaGhTU0pGd01jMlU4U2V3N05vcFVwYURhSElIX3RWS2xqQjZhTmRTYi1MTHJ5ZDVCcUxfUQ?oc=5",
-"source": "cnhinews.com",
-"date": "2026-12-20T12:07:02+00:00",
-"topic": "DOE & policy",
-"summary": "Should You Invest $1,000 in BWX Technologies Right Now? cnhinews.com",
-"person_id": ""
-},
-{
 "title": "Should You Invest $1,000 in BWX Technologies Right Now? - Nasdaq",
 "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTVRwNU81ektTaUh2d0d1SUZJdFJjcEFKcXc5N1I2Yl9QRkdnWklpNTJuMkU5RFcteXc3cDNKdXdsWjlPNlE0cGdocENKbTBPSnlCTHNLdURsZkdQQkFXS1hjWVA5bzRkV3l3TFoxRlZxU1E5UUFiRWs0Zl9FWjV6UkFGVWg3elg1?oc=5",
 "source": "Nasdaq",
 "date": "2026-12-20T12:07:00+00:00",
 "topic": "DOE & policy",
 "summary": "Should You Invest $1,000 in BWX Technologies Right Now? Nasdaq",
-"person_id": ""
-},
-{
-"title": "U.S. company Holtec explores construction of 680 MW nuclear power plant in Uzbekistan - Daryo",
-"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPU1VhSVhnbEhKU2F3bUJDNUpMUkZFM0h0Zl80Ykh2MWNlbUtueXVONXV3c0xaSGxwcjdlYlNvZ2tPbTRJbVNYQUJlTUFuQzZfeExvaFpMOUxuZlFmR1ExMmxHY3JKbFJNMWpYUmVwM00zaURkSHdoZjdiY1dqNFBrTnZfMEZKMHFWeUx5S0RyMjBIX3g5RlNzT0pEdHNDQkhZSW11SHVpNmp1SVZscXZKU0hXU3FmZTQ?oc=5",
-"source": "Daryo",
-"date": "2026-12-20T07:30:37+00:00",
-"topic": "Reactors & projects",
-"summary": "U.S. company Holtec explores construction of 680 MW nuclear power plant in Uzbekistan Daryo",
 "person_id": ""
 },
 {
@@ -507,21 +840,12 @@
 "person_id": ""
 },
 {
-"title": "Cleanup and Reuse at Oak Ridge, Paducah, and Portsmouth Powering EM’s Most Ambitious Vision Yet - Department of Energy (.gov)",
-"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS0RNTnZhTmdCb0tvVHhIVXZ1YjNyUTJPX24wQWFvcXUwS3ZXeXNWanhUckhLU21vUE9IZ3pPYUFHbnVxelFUbDBmNy1jSXlkSHBpOG5YLS1RWHlja0Vyc2JtTlRBcFVCZVl3UkVMZmF6c3VaaHBFOXVRMGFDdW0zSFprRGhELXg3Vk1oWmFzWWFYakhkamYxQWx1b1U5RmdTTlhBYzhndUZsUEhjdWJVclpWMURTUVJqX1BPeg?oc=5",
+"title": "SRS Supports NNSA in Landmark Venezuelan Fuel Receipt Mission - Department of Energy (.gov)",
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONXN2eE9HSFhudEpuOElwU05uZEEtSjREdnVKUlpkZDczQV9iWDdFYnhaa19GSC1QMHBIZ0I2Q1lyTTczeGxHa3paLUxieGRoYUZtV1RLemtkaFM1a3dkX0ZtWmhiQWxVdTNqT0hqSEdxMHV0U2ZtRHNtRG1HZDhNX1lfUm10dkx0YVJld3NmV2NIdDFQdTR4Zg?oc=5",
 "source": "Department of Energy (.gov)",
 "date": "2026-12-19T15:08:34+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "Cleanup and Reuse at Oak Ridge, Paducah, and Portsmouth Powering EM’s Most Ambitious Vision Yet Department of Energy (.gov)",
-"person_id": ""
-},
-{
-"title": "MARVEL microreactor reaches criticality at US lab after 50 years - Interesting Engineering",
-"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWTFIbWNRekhXNGlDeW1iek83d3UxOGVqRTFrRXJsMndTMU5raTRDektTT0U5UWxIWDdBZmF3YUxTVnBOaWJLem1fOV96UDk3b0tsbHZ6Zi1YUW5DRmRDYjBTRWltNzNxeTdwY0UxdnE4b2VmVVZyWVhKZkN6dzczSmd0Mzd6UkFDNWc?oc=5",
-"source": "Interesting Engineering",
-"date": "2026-12-19T14:21:00+00:00",
-"topic": "Reactors & projects",
-"summary": "MARVEL microreactor reaches criticality at US lab after 50 years Interesting Engineering",
+"topic": "DOE & policy",
+"summary": "SRS Supports NNSA in Landmark Venezuelan Fuel Receipt Mission Department of Energy (.gov)",
 "person_id": ""
 },
 {
@@ -567,6 +891,24 @@
 "date": "2026-12-19T07:09:27+00:00",
 "topic": "Fuel supply & markets",
 "summary": "Can the US challenge Russia’s nuclear dominance in Central Asia? Latest news from Azerbaijan",
+"person_id": ""
+},
+{
+"title": "General environmental cleanup in preparation for the 80th anniversary of the National Resistance Day. - Vietnam.vn",
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOamtMZ2VnSDFjQ3pnb3RYM0NPRVZUX3pzVF9PZFlPRG5LcVllN0xwY2Zra2VJMnpxWlFza2VvS0hIWkh1S1YzcnVOZ09jalJSZVEzeGNaMEZaZ0p0QUNEaU9nZF9SRHgzOTVfMi1qZHpZM0VaREh0MmhZWnFJbW9XUk9iTk1GTDJ0Y3kxbGZBeFdYTUNWUXN4ZFdydjJ1SlRMSUE4WQ?oc=5",
+"source": "Vietnam.vn",
+"date": "2026-12-19T06:23:24+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "General environmental cleanup in preparation for the 80th anniversary of the National Resistance Day. Vietnam.vn",
+"person_id": ""
+},
+{
+"title": "Lee Urges Faster Talks on Nuclear Subs, Uranium Enrichment... Trump Again Presses on Trade Deficit, Defense Costs - 아시아경제",
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLSmltMjhwSlZCUk52bzA3M1FxeVJWOTU0clRzaGs3TlR0SnpPb19Ua2dQOXFyN3FscmxqckVWb24wSmVfZ25uUTE0ek9YQWowZHlCQVZBdk1JN2VpRzZfVHNQMUo?oc=5",
+"source": "아시아경제",
+"date": "2026-12-19T04:40:29+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "Lee Urges Faster Talks on Nuclear Subs, Uranium Enrichment... Trump Again Presses on Trade Deficit, Defense Costs 아시아경제",
 "person_id": ""
 },
 {
@@ -633,12 +975,12 @@
 "person_id": ""
 },
 {
-"title": "Reduce, Reuse, Recycle - The Breakthrough Institute",
-"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT2VjTlJtRGxESlN0aFRzeGZFVEtKMHNhNkZBY0N3eXNZb3JVUnpBVXNXV0hIV2k5QXFvRFpNQzVSbjJzWGtMd3p4dHJoYW1pdEltYXpYakRtQlNBSEpsN2dSelVDeWtMbkZKY204Rm5OUE9BWkgydHNJc1FPdDZFOVROcGQ3V3k3?oc=5",
-"source": "The Breakthrough Institute",
-"date": "2026-12-18T22:47:00+00:00",
+"title": "US nuclear regulator staff asked to 'accelerate licensing timelines', documents show - The National",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOHpyZnRucXhleHpvWk4zSTJiczRtX09hYW51TUV1RDdhVjJIMHlJaTJ6dUpEeUI0QVhPX2xtN0tSZkplcXlfd256SW1qVjE3STRZNFlkSVdTWEt6LVpoYjByMUhOUHVOWHMtaVp1VFlITTQxdFFFV2NMcHV6cENjN1hHdkNaUHZyQW1rQTc3ODEtc2RQeHJfekptU3g?oc=5",
+"source": "The National",
+"date": "2026-12-18T22:32:05+00:00",
 "topic": "NRC & licensing",
-"summary": "Reduce, Reuse, Recycle The Breakthrough Institute",
+"summary": "US nuclear regulator staff asked to 'accelerate licensing timelines', documents show The National",
 "person_id": ""
 },
 {
@@ -672,7 +1014,7 @@
 "title": "Paducah nuclear site included in federal reorganization focused on cleanup, redevelopment - KBSI Fox 23 Cape Girardeau News | Paducah News",
 "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZVV0VUZWMDZhRVpEaFBfUjV0c2Z4OUJtM2ZLcEtuN21xSlpZeUdpbFJzdnh3NlkxQU01V3lGemxydDI2MGlTWnlvU082eV9mZXJZWThnbVRDRGQ3RnphNVl0bEJXS211OU9RckxtMDJsZGRkOGFtdThzc2JfeGV2T05RS3NXN2FWYUpoaFVFdGI2LVJEQnJXakJmbFB0VkItcU5hbnZOR0p5NTRFVThTY3lXQlpLYWhG?oc=5",
 "source": "KBSI Fox 23 Cape Girardeau News | Paducah News",
-"date": "2026-12-18T22:06:55+00:00",
+"date": "2026-12-18T21:39:29+00:00",
 "topic": "Enrichment & HALEU",
 "summary": "Paducah nuclear site included in federal reorganization focused on cleanup, redevelopment KBSI Fox 23 Cape Girardeau News | Paducah News",
 "person_id": ""
@@ -705,15 +1047,6 @@
 "person_id": ""
 },
 {
-"title": "MARVEL microreactor goes critical - American Nuclear Society",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5djhzOC1Qd3dVZGRqYmJIQ0lqdkdnVUVEN3gzNFN3eFAweHo5bEpMQWUyZ1I3NWU0M00zSWpZak5UczFUbnptdEFGVlI5RkNWY3lGcGlCZW0xNjFBOEF6aHU3NVhhQWI1NjZBVnlBNlhNd1dSR0Jtbnh6RVU?oc=5",
-"source": "American Nuclear Society",
-"date": "2026-12-18T19:16:23+00:00",
-"topic": "Reactors & projects",
-"summary": "MARVEL microreactor goes critical American Nuclear Society",
-"person_id": ""
-},
-{
 "title": "Opinion/op-ed: Senator Capito’s leadership delivers a victory for West Virginia and America - WV News",
 "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPM1RCWTN5bnBwUjA5a1lFTDV5RDhPYzFqYlRKa2tXQWRYUl9TVVVNUUFJQVlVMVloN1NGTmpXTFFlV1BYelk3WFpLc3ZyUzJ2RmkxUTEzbDNtcFk2ZGRZakZicFg0SHl4NUY4UHdscWRIZk0xeDRyWXJmREhMclVYTzZiSFNkWmNMbWlzUUhaMW1EZXFvVWpyVVMweW9XY1oyem9DVG5KTlk2TFZ0ZVdheGt6WFRrMWJNbHdxRTZBV1kyWjI3RGJsYWdrLTZBLWk2bnBFWnVsRDNfQnlGUzJrQXpZQkhXUmFBY1c0Qy1DTDk1M3hFQ0REeTZGSWJNZG40VjV5TnN2bGM5VjAwSWFleHZB?oc=5",
 "source": "WV News",
@@ -723,22 +1056,13 @@
 "person_id": "sen-capito-wv"
 },
 {
-"title": "HR Administrative Management and Digitalization Officer – Orano – La Hague - energynews.pro",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZDAwN2NjaXRPT0tuY0JoUzZyMFZrQ0RUQUE2cHlYZm9neGRDcTU3TEFyX2w5X0hCN01GMjJQUlV4NjJSbzBjbm1kYXVZMWI5Qkp5T0xibzctTWh3bHBFdmxFellKWnM2eDRFSVNOVU5Yd29jYjc4WUdpOV8zanRocnUtX2pybmdZYmpXLUFLdk05OXVPaUtuWkFETl9zaEE?oc=5",
-"source": "energynews.pro",
-"date": "2026-12-18T16:36:49+00:00",
+"title": "Paducah Future for Site Reuse - Department of Energy (.gov)",
+"link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PaWN6Y2ZLZG5aY1g2TlFHNWNXVjkyWlluSVNXd3Z0M3JZTnRfRUpTWG5EQTFXSHZEeS1hU2w2N1B1N2g5eWVwX3pkcnRmNnctUWhzZ2UtbWhvUFEzSXozRHJwWQ?oc=5",
+"source": "Department of Energy (.gov)",
+"date": "2026-12-18T16:03:50+00:00",
 "topic": "Enrichment & HALEU",
-"summary": "HR Administrative Management and Digitalization Officer – Orano – La Hague energynews.pro",
+"summary": "Paducah Future for Site Reuse Department of Energy (.gov)",
 "person_id": ""
-},
-{
-"title": "MDN’s Energy Stories of Interest: Fri, Dec 18, 2026 - Marcellus Drilling News",
-"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkZSNXJzX3dkUHJiTWM1enhXMld1Mk55SDU4bVE4aEJ2Z3ZDZ25OLWl4djEwQ3kxR09PQUVsczNIMlB0QUhtSlB1YmJSMjZzNXAzRmF1QWxsVXVIQUlaS3A4cmdnN2p4dzBvS0dxc1AyUUd4MmtDdU9WZ2M1N2c1OU1wV0J2dDh0cWZzc1V5UQ?oc=5",
-"source": "Marcellus Drilling News",
-"date": "2026-12-18T16:06:19+00:00",
-"topic": "Senators in the news",
-"summary": "MDN’s Energy Stories of Interest: Fri, Dec 18, 2026 Marcellus Drilling News",
-"person_id": "sen-heinrich-nm"
 },
 {
 "title": "Taipower applies to restart second nuclear power plant",
@@ -840,15 +1164,6 @@
 "person_id": ""
 },
 {
-"title": "Cameco (TSX:CCO) Secures First US Laser Enrichment Licence In Nearly 15 Years - Webull",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IVmJRVEFhWVJfS0lwR0NtcnMwam1ybUdaVnZpRVVYVlhhbWpaN09kLURKNC1LUGtIZUQ3UjBrZkM0bHBwRGxxZGJJRE5SakVZUTRaLVQyOGw?oc=5",
-"source": "Webull",
-"date": "2026-12-18T11:32:38+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "Cameco (TSX:CCO) Secures First US Laser Enrichment Licence In Nearly 15 Years Webull",
-"person_id": ""
-},
-{
 "title": "Installation of Bailong 2 containment starts",
 "link": "https://www.world-nuclear-news.org/articles/installation-of-bailong-2-containment-starts",
 "source": "World Nuclear News",
@@ -868,7 +1183,7 @@
 },
 {
 "title": "Oklo and Lightbridge expand their nuclear fuel agreement through 2029 - energynews.pro",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV0RrbmxlQU05VHdXNjlldnJvSlNDWEw4ajlBbzJOTVJta1hZYm5BQ0Y5dVMxaWNQVDBKTk11QTVMUnVPQlZwN0FJM080cVlHTm4xdUQ3ay10dE5KeGRHVElrUXlMaERZTWl0RjRzQ2F6bGxVa1ZSdGZULXM3clF0THpFUC1EWURnelVWYVRfTnZxTEcwOTJ5NTFLTQ?oc=5",
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMU5aZHBzZFpvWjdkWkRZOVdDTkFyenptc19PY2xHaFJqZmI3NFhLbVk0Nk93azJTUUp2X056Snd1ZWRUbTBLTjZXcHhiQ2xBWXRSb25ucUJrSTFLOG9LYXBkU2VkeUxnR2o5dGJKclN4X2NQb2NDZ0FGYWI3Z0gzM0VhUGxNdnJSYTI2ZFRPVkFnd0E2YmZB?oc=5",
 "source": "energynews.pro",
 "date": "2026-12-18T09:46:43+00:00",
 "topic": "Reactors & projects",
@@ -894,24 +1209,6 @@
 "person_id": ""
 },
 {
-"title": "Centrus Energy Corp. Stock (LEU) - Quote NYSE - www.marketscreener.com",
-"link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKcXdOWEl6bjhsN2lNd0lrQTNKd3Z1X3AtN1RycW1QTWpyZ2ZfYUZqVS1tS2pGNThmMmVza1BpWnRRbFB5SU1aVHNiTVBLVHBoV0N4NGd5RjB4Yy1oLXVyYjZTbS1Yd3c5bHRQQkJaOTF6WDFpdFhMSHpvWF8?oc=5",
-"source": "www.marketscreener.com",
-"date": "2026-12-18T08:00:00+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "Centrus Energy Corp. Stock (LEU) - Quote NYSE www.marketscreener.com",
-"person_id": ""
-},
-{
-"title": "Centrus Energy (LEU) Stock Price, News & Analysis $LEU - MarketBeat",
-"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzc1VEOHpQNHdiRmJCbWlubmwwMVU0clF0MVVYTnRHUC1KUmNOaUVVdWo5RzRmakZqOFhDYUlIR1lhUVhKSUxQZWpDUXlkbmNXMUZRS3Zn?oc=5",
-"source": "MarketBeat",
-"date": "2026-12-18T08:00:00+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "Centrus Energy (LEU) Stock Price, News & Analysis $LEU MarketBeat",
-"person_id": ""
-},
-{
 "title": "NNE - Nano Nuclear Energy Inc. | News - OTC Markets",
 "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOeFhUV3NrcW51R3VSdTRlak5rZXpyeXRoenN2c291U2htekZxQWprRVpGQmN5TXh3U0lydXBuQ3RRT0ktZkdELWp1eEVxNzExdF92ZWtmS2piTTFlSHROclpPbUxEbTN3QlU4OE5JLS1Cckw1aGZIdUlWQTJDUjBpSUVFTVFVeFc3dWhHWnAtYnZ5VXhobjZpWnlCd3NXbDdTb2RpX2tBU1A1UWhYa2R5UmstQUVheVBEQTlnSkFkbDRGOG51ODlPMjd2UlZRNWU1ekRTbzJYRGdEa0JWUTJXVS1nNWdwa2dWVUdmZ3RwYVJCdFZJZkdtMDNsNjNVZG5PRHVjd2hR?oc=5",
 "source": "OTC Markets",
@@ -921,39 +1218,12 @@
 "person_id": ""
 },
 {
-"title": "LEU - Centrus Energy Corp. | News - OTC Markets",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbmVLYUhkd3NxN05PdkFjY2EzZE0teTc4WTh2Y1dDbi01bkdWbjUzaXExQXR3QXhLVUwxcjJRYXpEVkkzRFJIc0l3V0NxXzBxVWtCbVhkXzBLY1ZGOGZtNW1mVEtZSVVMQk9Udi02VnpzQkV0N3VYRW0yRXpVNVlKNUNmMUpiNzFkZkNNV01MVnc3eFlhUFdXZEYzRFpfZHFLRVdBM3Fqd1pKY2ZPS21tUmF3Q011Z1lVQ1BYU3ZWbnY4cEx6bEE?oc=5",
-"source": "OTC Markets",
-"date": "2026-12-18T08:00:00+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "LEU - Centrus Energy Corp. | News OTC Markets",
-"person_id": ""
-},
-{
-"title": "Valar Atomics Receives U.S. Department of Energy Approval to Independently Operate Nuclear Reactor to Power NVIDIA Systems - TechRitual",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YRnBUTHY4YkNoZV8wS1lRTER0Mm5mb2lPZHdTV21QMHVOZ2VoMjZic0NGdGtKOUgwdkJweHhXaWk5aG9hNjlkRzBvOUxPcElQZS1Rc0dIM1doMWxoeTNhVVRFWVNuSnFwMk94SjB6MFprOTV1OVdn?oc=5",
-"source": "TechRitual",
-"date": "2026-12-18T08:00:00+00:00",
-"topic": "DOE & policy",
-"summary": "Valar Atomics Receives U.S. Department of Energy Approval to Independently Operate Nuclear Reactor to Power NVIDIA Systems TechRitual",
-"person_id": ""
-},
-{
 "title": "First criticality for Kaleidos microreactor - Nuclear Engineering International",
 "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPanFTYzhfMDk5d1NzTXQ1dW1MT1N4Q3FxQjVQZm1BemZMUXdFQXI0blNQWW5sRTZaRGdkQUhDcUxlMzFjT20zWHZNcE5zbW5UWW1VQkxWdWNNTGdWOGltOEJoRnY3dVlLdkUwamVfb09iSXp6aGxINUxncmRBd0VQejF2OA?oc=5",
 "source": "Nuclear Engineering International",
 "date": "2026-12-18T08:00:00+00:00",
 "topic": "Reactors & projects",
 "summary": "First criticality for Kaleidos microreactor Nuclear Engineering International",
-"person_id": ""
-},
-{
-"title": "OKLO Stock Clocks Best Day In More Than A Month On Expanded Collaboration With Lightbridge: Retail Flags ‘Bull Trap’ Concerns - TradingView",
-"link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPV1V0T3dPQTcxNXFibGpTN01wckpfZEFQTUdoQlEtRjQ3WWttTjdTRWNlaldhcllTUXNXZmlvRGlFX3FLWnZ3ZlhLS2ZpamNpTHNZclFrNjJMN3VtQlJ6Um9MQkJST3BhU0YzUWs3VEhOSS1kRHJvRDctMVhmSU9tWmNaZXhsM1hSZzV3cm1jcW1SMkZvZFhBRUg3SlhFUnFNY0hpNHIxamc3Ri1kTjdZQ3gzcTRkNHlEUjJ0RnNsQlROcVNEWXI2QVN1QUp3OGZQZEVCeFdpOWI4TTV3TjgxNDRpMWpKb0l0aHFWM2NnZEVvRmFITnpHVjlKUHViZXMzS3pSMXZYNFZXVmFIQm9tRw?oc=5",
-"source": "TradingView",
-"date": "2026-12-18T07:26:00+00:00",
-"topic": "Reactors & projects",
-"summary": "OKLO Stock Clocks Best Day In More Than A Month On Expanded Collaboration With Lightbridge: Retail Flags ‘Bull Trap’ Concerns TradingView",
 "person_id": ""
 },
 {
@@ -984,30 +1254,12 @@
 "person_id": ""
 },
 {
-"title": "Nolte: J.K. Rowling’s Publishing Empire Reports Record Revenue - Breitbart",
-"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOXlZWmk0bEx5LUdaMTJ5T05BcVRUdXZwbFJoM2I2SlFaWHh1OVVaRDliUGExQ0l1b1VOZjRxbnFXdVBKaXRFMnZ0ZUJBdEo1S0lrNkdrM2tubzJEeDFuWmRkeE53VnJ6YlRDOHRsOVNkWlNNMXdtWnhJR1JoWlZBb0tyck5mUHg1Yk5JUlF0LVVjZFgzWVpGWjkybTVxa0VaMURGMVk0TG04VFhoYllQOA?oc=5",
-"source": "Breitbart",
-"date": "2026-12-18T00:48:55+00:00",
-"topic": "Senators in the news",
-"summary": "Nolte: J.K. Rowling’s Publishing Empire Reports Record Revenue Breitbart",
-"person_id": "sen-kennedy-la"
-},
-{
-"title": "Oklo, Lightbridge Expand Nuclear Fuel Deal Through 2029 - Hoodline",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeUNTRldHSG5oVFlHT191aElCYWZQZU1jYzVBUnZ6QnpKU19IMWN5bGVIWnA4TGxqWGJheExfaDMyeGwyWnhJZG1hVGRsQUNVQVo2OGNWSERvTVViUmwtVWtPN2Z4cllPaDBkUi1BdU40TFotb3JTeHd6Z1hMUDZTWTc4c3ozbTVITlFHMWMzRlppaHFxM1ZHYWdnT0kySi1mOXc?oc=5",
-"source": "Hoodline",
-"date": "2026-12-18T00:26:54+00:00",
-"topic": "Reactors & projects",
-"summary": "Oklo, Lightbridge Expand Nuclear Fuel Deal Through 2029 Hoodline",
-"person_id": ""
-},
-{
-"title": "Standard Nuclear Fuels Radiant’s Kaleidos Microreactor to Criticality - Business Wire",
-"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOejVLNlFlSllLb21seUtnZUFHU29rMXhGdEc0dUhUUkpPSms3Z2E1akJpcnVRelpycUgwUjhiZzZlbDBlbUpRSnZYTXlRQWR0eHZScGl6NlRpdzVhZmtneUxqRjBZTnNhcXBibUdYS0xhYm9pNG5zT0txTXp1eTdmSXF1MnA3dlpwQThHUlFIOWJyYXlSeGNxWll3WVNBdUM5dVBYNkJ3ZFVfU1ZtMElNbS0zcEU1ZVpyX0h6WUhHNWxGcDA?oc=5",
-"source": "Business Wire",
-"date": "2026-12-17T23:59:00+00:00",
-"topic": "Reactors & projects",
-"summary": "Standard Nuclear Fuels Radiant’s Kaleidos Microreactor to Criticality Business Wire",
+"title": "Castor, Fedorchak Introduce Bipartisan FUEL Act to Remove Barriers to American Energy - U.S. Representative Kathy Castor (.gov)",
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kd3VtTk9uUW1SQnRpWG9PbTRqVjZBd0lJd1ExMEpDdHVFVDhYMzVGUVpJS0ZBRkpYMUF3ZU1LanIzRkdOTXEtSW84YU04eXlsNmg4bmtNejB3cm1KV01fajJhTXBMbXdpbjVnUnh0Uzd4WDVfRHc?oc=5",
+"source": "U.S. Representative Kathy Castor (.gov)",
+"date": "2026-12-18T00:50:09+00:00",
+"topic": "DOE & policy",
+"summary": "Castor, Fedorchak Introduce Bipartisan FUEL Act to Remove Barriers to American Energy U.S. Representative Kathy Castor (.gov)",
 "person_id": ""
 },
 {
@@ -1026,15 +1278,6 @@
 "date": "2026-12-17T22:49:23+00:00",
 "topic": "NRC & licensing",
 "summary": "Canada’s AtkinsRealis Seeks U.S. Approval for Nuclear Tech to Power AI Boom EnergyNow",
-"person_id": ""
-},
-{
-"title": "Monitor looks at incoming crop of senators and their nuclear views - ExchangeMonitor",
-"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ21QSklXeGVVaEZWU3NNUWpDSHFpcHVVSFMzYmkzQi1vZGFabFN4cUdqQVJWNEV1VURpUm5RN0ZnVDRtWk53Wm1jTmVtZjNGZWJkNWZnM2hiVHpmUmJvTUd1NWhla1lXN2VvREtEYVdCTkJtcFRMRVJaWE5BZ0llN3dwUVpoeUFfdlRwZnE3eWpxVHctWW9GQjA0c2swd3FHajFNRkQ5RFR2UC1yMDA5Ql8xbw?oc=5",
-"source": "ExchangeMonitor",
-"date": "2026-12-17T22:30:22+00:00",
-"topic": "DOE & policy",
-"summary": "Monitor looks at incoming crop of senators and their nuclear views ExchangeMonitor",
 "person_id": ""
 },
 {
@@ -1065,6 +1308,15 @@
 "person_id": ""
 },
 {
+"title": "Fedorchak and Castor introduce bill to change Energy Department loan guarantee rules - Valley News Live",
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaTJKTWVkaElIdG1keHhqaXFBX3hScVk4LXpHSVdjNmpRVklJcmNrbmJlVG0wakhCcWRRT0xfNkR0cVhUUFRyajJqQ3pjNlZmenlFbm9GQ1VUM3d6UXJrRmE3c1VoNnRmNzdSVHVETEVGbm5JdVFjd0xST0hJZk1nWWcwbDh3UE5MWjIwZE0zVDRLRmZtbmtPZE4tNUtFZTdjMGhGZWhkbzRkMHVhRUM2ZVFUbWRCc0pibzJWb9IB0AFBVV95cUxOdmRDNHBRWXhSWjViUXRCWnZwU0FhMFpZX3ZvMzcyU1VoMk52ZXgxY1JsSDdsSXZaMlJMWDBtS2xGWFpxOU9BVHJaOWk3QlQ5MzdLWWJIRG42bnpQX2F0OG1ucXNleGlUcnlVNnhXS01NSTdMVUsxM3ZUWXRMNml1a0JDYzRranJjT3FRYkxkRjZoQkFTeEd4bHppUkJfMWJLTHhVUGhqOG9MRjV6VkFkN0JucUZ3X3U1c1FRazc1WFNSQ1o2MFNZQkllbk11TnQy?oc=5",
+"source": "Valley News Live",
+"date": "2026-12-17T20:57:00+00:00",
+"topic": "DOE & policy",
+"summary": "Fedorchak and Castor introduce bill to change Energy Department loan guarantee rules Valley News Live",
+"person_id": ""
+},
+{
 "title": "More than a dozen local governments are interested in Nuclear campus in Oklahoma - Oklahoma Energy Today",
 "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSUN6UGh3R1NlcFYwTmxTSWVuVk5pclBIanhlb20ycXowdnJlYkpJbzNZVU54dHlrclVPOUhjc2NrLUxSNW1kbkxidUdlQ0VZaDF0Vi1JQklqWHc5RUhyOVhET3k3OC1MU2VDUkw4TVNLbU1FRFlLLXNTZWdTa29WT3UtOTBYSl8td2JSLVhkdlc4M2RSLTBDWmI3Sjd4Nnc4cXVzb1hWOEs4d0M3QkxtaF84SzNidw?oc=5",
 "source": "Oklahoma Energy Today",
@@ -1074,13 +1326,22 @@
 "person_id": ""
 },
 {
-"title": "Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-Powered AI - POWER Magazine",
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ2tzRE1Yd1llYXlKY2RVUUdkSmo3WUNsZEdOcmlPeEVpRXRoejFrTkE1SVlwMVA1cXExeU10dGlCQlFXV2tGMVdyYXdaRlhoSFR3UVhaaG5qS1AyX1RVcGVXTFFsZlJraTBobU1waTIwOHZQX3BrZXdxSDhabjJ4SU04TWh6VExXNE12VDBCaU9qdnNBTVNtbnFfaTRaOGhhVWktR19EOEc1ZmJmd2NKMnhsS2VIa0NkUVZSd2hBMFhMeWZaZEREUQ?oc=5",
-"source": "POWER Magazine",
-"date": "2026-12-17T20:28:05+00:00",
-"topic": "DOE & policy",
-"summary": "Valar Atomics Secures DOE Clearance for Unrestricted Reactor Operations, Demonstrates Nuclear-Powered AI POWER Magazine",
+"title": "The Nuclear Startup Betting Lasers Can Make Uranium Enrichment Cheaper - NewsBreak: Local News & Alerts",
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQc2tXa2NuTTFVc25SbWR1SEJYaU9GQ0YwQTVxT3NrRTN0YzBOTFNkek1CWUtzVzRrZHJuUWdPTkplWHpUS1E2QVNVQnp1OFFTdXFodHFhcHBCZXVqcXdIM0ttalBqY0UxcHhTNlVpanJSVzZnSnhILWc3eHh3NzU0ems3RmtFS0RxVTJTV04tenpLZnhkS3VBUVhWUWtBZk1RSThzeGVvNENoeU1XSUJ0WWVYMzZBdUNmYTdnV21vN0hQelV1NVd4Ng?oc=5",
+"source": "NewsBreak: Local News & Alerts",
+"date": "2026-12-17T20:15:58+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "The Nuclear Startup Betting Lasers Can Make Uranium Enrichment Cheaper NewsBreak: Local News & Alerts",
 "person_id": ""
+},
+{
+"title": "Sen. Kennedy to Lutnick: \"You're Really Hurting The President, And I Think You're Hurting Your Country\" - RealClearPolitics",
+"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbXFXLVhHSi1STXZwOWJJaGdSX05kaUxzUklaa0FOWkEtYV93N09oLXpfOW1kTS10RnU1RzZGNWt4LUJSVnl3NmRfeUFTWmVEYnd5MXRRSEkwdklMVG5KSEIzWGlSalpaUnFFVjRIUDZyVUhZZGJPUkdvcWlwT1czSFA1RldtaVpMRDA4Q2poSVhjSGFrQWtQX1ZXa0FKdkNRQ0ZpOEtZbHM0SGZuOEVCaEg2RHRZOTZSMndTRVZ0Q2NWejI0eW5TWmJIZE8wMXQyU3JFa3RUOHJoRW5jZnNhc2NEUHI0X3M?oc=5",
+"source": "RealClearPolitics",
+"date": "2026-12-17T20:12:24+00:00",
+"topic": "Senators in the news",
+"summary": "Sen. Kennedy to Lutnick: \"You're Really Hurting The President, And I Think You're Hurting Your Country\" RealClearPolitics",
+"person_id": "sen-kennedy-la"
 },
 {
 "title": "Urenco USA Expands U.S. Uranium Enrichment Capacity by 350,000 SWU in 2026 - SightLine | U308",
@@ -1182,6 +1443,15 @@
 "person_id": ""
 },
 {
+"title": "Sen. Kennedy: ‘So President Biden Ate Your Homework?’ - Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaE1FRmF6TDV0bFZGSlB5TGd6UEJHdEVWNDMzV3V5ZUdlZU9vSFN0TWJnVU5LSXRJMFRJWFNPVktfRV9Za3NDY1liRTdUNC1MS0tpdGQ2UXlYSlJMa2xkaVFCenZ5bkFwZ3FiSDBQMjQzaWYtUDFyY3NiWW92QkZFUnpKYUQ?oc=5",
+"source": "Yahoo Finance",
+"date": "2026-12-17T15:35:00+00:00",
+"topic": "Senators in the news",
+"summary": "Sen. Kennedy: ‘So President Biden Ate Your Homework?’ Yahoo Finance",
+"person_id": "sen-kennedy-la"
+},
+{
 "title": "Commerce Sec. Lutnick to Sen. Kennedy: This department was not starstruck by Jensen Huang - CNBC",
 "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaDhQTm1jbm1ibzdpaFV3RWcyU2hTZ0laR1J0VXQyQng1OVBMbWxBNmdzRFZ3eEl4ZVRJZmJPd0J4NTRjTjBYbkJ0TTZ1SEJaMzZRTzh5SnZ4Y0YtZF9adG5YLWJYX1czZU9mTTRYNldIQmxqblRmTFVlM1RCdm4xWU9rVnR6RHpRYUcyblVXRHJiSEExZ1dGVzhpSS1BaGxKQjlQZ2dCeE1saVNzcTBBU012cWdvdmxZbERFOGkwYXh1dzRocXhN?oc=5",
 "source": "CNBC",
@@ -1200,30 +1470,12 @@
 "person_id": ""
 },
 {
-"title": "Sen. Kennedy Blasts Commerce Secy. Lutnick Over AI Chips Export Controls Enforcement - NewsBreak: Local News & Alerts",
-"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZzFOQ285Z0dOa1BfU04xVWlFRGlXWVF4VHR5eHFnaEVvYmRWNV9LVGlxR2xPWTRHald1ZkhVYnUwdVU3dU1FcVJ5N1lMYW1Lakg3d3ZfTVlVTTdsNkh2WU9YVTJHYnR2MXJ6aERxS2VMQTFOZUtzOGE0ZDRvd2UzRmJ6ZFR4TlN1dGFKTVotaHdEajhhVTFzdGFMV0ZmZHdTcjVBTzVqdEF1TEYzdlcwYWlFWlp6aURLRjE1eWRjQThKSHFCcFUxa1E5N3pOU2FGRE5CZ2hn?oc=5",
-"source": "NewsBreak: Local News & Alerts",
-"date": "2026-12-17T15:14:07+00:00",
-"topic": "Senators in the news",
-"summary": "Sen. Kennedy Blasts Commerce Secy. Lutnick Over AI Chips Export Controls Enforcement NewsBreak: Local News & Alerts",
-"person_id": "sen-kennedy-la"
-},
-{
 "title": "Duane Arnold Nuclear Restart Clears Environmental Review - Environment+Energy Leader",
 "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTGViczFOVUNaY2R4U0lUSnZQMzJ4Zld2ZUVOTlNya09ZQV9mVGdqMjVGUFhRTDFCT2h3TF9NTTdyejgzZWhHYkQyU0pHWHFDTnpuaGkxV2lXNVFfZjJYTHVvSFZLQmdCRTRDRS1hcm9VbE5fbHhvdEJJOGU4U3cwN0R4RWNINUJmb3NlSGFSV0FKaWpTQXFYSFBPYmFual9OTE5HR1BDMFgtdzQw?oc=5",
 "source": "Environment+Energy Leader",
 "date": "2026-12-17T15:00:00+00:00",
 "topic": "Reactors & projects",
 "summary": "Duane Arnold Nuclear Restart Clears Environmental Review Environment+Energy Leader",
-"person_id": ""
-},
-{
-"title": "Oklo to Explore Uranium Supply Deal With Lightbridge Through 2029 - TradingView",
-"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVzMyUmU0Q095ZGlrcG5mcEtRV0NiQzlzb0tTaExTd1RiVFpuOUJ1cG5DSFhIdnd1UUVjNTJseHo4WTd6RmhUeHpXYzhBYU1SV2lWYXhOQ1h0NHBmQXBEQTV5ZlJ0RXJ4aEs2TjZFYzZfRVU3UkF1N284LTZxN0tDSm95aUpwSGZ6QjlsbHZPemxla0tYX3FKSkI3ckVyQ21HbzQtN2RFSmdyMVc2c1laU2s4U1VBVmZYMExKbW9iYXFzUQ?oc=5",
-"source": "TradingView",
-"date": "2026-12-17T14:55:12+00:00",
-"topic": "Reactors & projects",
-"summary": "Oklo to Explore Uranium Supply Deal With Lightbridge Through 2029 TradingView",
 "person_id": ""
 },
 {
@@ -1242,15 +1494,6 @@
 "date": "2026-12-17T14:27:20+00:00",
 "topic": "Fuel supply & markets",
 "summary": "Oklo, Lightbridge rise after extending MoU to explore nuclear fuel supply, recycling Seeking Alpha",
-"person_id": ""
-},
-{
-"title": "Ukraine raises alarm after suspected uranium found in Russian missiles - The Independent",
-"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ0Z5NjNpUnZrNDBsTWhVcloxbGJlNk9GMU4waEd1ODdGVnBUV3lYT3hycS0xZTBqOHF2RjJtaXNBb19TUk9wWllMSUhEVmoza1dKUVM3aVI5WWJ0cWFNc3doczlxcnNJZU9nRW55LUEtc1BldTVvUTdHQnN2VjRndDhTY1Myd2VfVkFxNy0ybjNrX0VTYjRkclI3Yw?oc=5",
-"source": "The Independent",
-"date": "2026-12-17T14:24:00+00:00",
-"topic": "Fuel supply & markets",
-"summary": "Ukraine raises alarm after suspected uranium found in Russian missiles The Independent",
 "person_id": ""
 },
 {
@@ -1371,15 +1614,6 @@
 "person_id": ""
 },
 {
-"title": "Oklo and Lightbridge Expand MOU to Explore Uranium Supply, Fuel Testing and Recycling Opportunities - Quiver Quantitative",
-"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRktmZHpBWGY4Y3Q4QU5BNzBXUnNqWmhKQUlpYlI5OUhpTFlSeXAzOWM0T1dvY29EVmp6enRNYy1vNjZ3ZFVjQ3JFWGRPY0hvdDlCdVRmaGJocldMWVB3My16Ny1kbVJ1U1pfWjFRY1AtM3J0cWI4MkM1SnBnbUd5RnpfQVhYZlZnSVBlLW9ZMFdYMmNLUzFUOUVRWGgwRzdoWVBIWHdLN3RBS0pnRDZRNm0wUmM2MHNMUXdLcG4teE1fOWdob2xXc0RDdUQ4VVU?oc=5",
-"source": "Quiver Quantitative",
-"date": "2026-12-17T12:41:00+00:00",
-"topic": "Reactors & projects",
-"summary": "Oklo and Lightbridge Expand MOU to Explore Uranium Supply, Fuel Testing and Recycling Opportunities Quiver Quantitative",
-"person_id": ""
-},
-{
 "title": "Lead melting begins at Newcleo's non-nuclear reactor demonstrator",
 "link": "https://www.world-nuclear-news.org/articles/lead-melting-begins-at-newcleos-non-nuclear-reactor-demonstrator",
 "source": "World Nuclear News",
@@ -1389,12 +1623,12 @@
 "person_id": ""
 },
 {
-"title": "Two Caldwell County nuclear projects selected for more than $14 million in state funding - Lockhart Post Register",
+"title": "Two Caldwell County nuclear projects selected for more than $14 million in state funding - Lockhart Post-Register",
 "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXczVGJQdWJSUEtVZHg1MVkwU2VwU0lMcHRaOHUtT2k4MnRKTmdLTEtKTHJPZFBoWmVkWk5MNzByYm5IQWc3YWdCVU1nZHhhSkZjS2RYanNWRURULTB6NlNfbGFzeUNQZjZ1UDhVdjRfRXpiOGNIY1EyN25TV1hlaTVRbHlWUzVkaFBBdUJBR20yUE5Wd2tuS2FUaWp5OEpIOTd3OGdhaTFCcVBKUGo5WXdEUk8?oc=5",
-"source": "Lockhart Post Register",
+"source": "Lockhart Post-Register",
 "date": "2026-12-17T12:00:01+00:00",
 "topic": "Fuel supply & markets",
-"summary": "Two Caldwell County nuclear projects selected for more than $14 million in state funding Lockhart Post Register",
+"summary": "Two Caldwell County nuclear projects selected for more than $14 million in state funding Lockhart Post-Register",
 "person_id": ""
 },
 {
@@ -1425,39 +1659,12 @@
 "person_id": ""
 },
 {
-"title": "Dreame Pulls Out of CES 2027 Amid Reported Financial Strain - Dosya Haber",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa0F3WnR5LTIyQlFrNjllM2Rzak9WdHNtYUNQTms2WDRzc1NwdDllaGViLWViTnc1ZUw2U0pCZW5qSjUyRHpsdXQ2aVU0Q0g0dlZzaTVDWUpHRUE5UGJnM04zVzRQTnVpZVlDMlppcGNWRWJaNzJSaGR1VVp6MFUwOG5leUJxVHB3c2hBTmJBVDZnaUNFckRfZEpibEg2ankxd0dlTw?oc=5",
-"source": "Dosya Haber",
-"date": "2026-12-17T08:00:00+00:00",
-"topic": "Senators in the news",
-"summary": "Dreame Pulls Out of CES 2027 Amid Reported Financial Strain Dosya Haber",
-"person_id": "sen-kennedy-la"
-},
-{
-"title": "Radiant Kaleidos Microreactor Achieves Criticality at Idaho National Lab - Construction Review",
-"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV0p3VGlEN2lMQllCcDN2U0R6ZXppU3BCNUFJalNvZzYzcmNtWFRrTVRwdENNU2htcl9UNVZSY0pKOFd0OVQ2TXRpSjJYYzBQNERpZ0s1TnZzWGQtQ3VZcHpCcVhxR214ZGpibDZHNWZONDA5a1VkNGxnS2lGNWZoTTBLTzZ3LVcwalFUc21hcVZVSFhzb3lwTm5ld2FBdWZyVmhNVTI4VnpFV2dTbF9r?oc=5",
-"source": "Construction Review",
-"date": "2026-12-17T07:40:24+00:00",
-"topic": "Reactors & projects",
-"summary": "Radiant Kaleidos Microreactor Achieves Criticality at Idaho National Lab Construction Review",
-"person_id": ""
-},
-{
 "title": "Can Lee and Trump break the deadlock in Korea-US security talks? - Hankyoreh : English Edition",
 "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNREQ4ak85TFhkT3hEUHVEOHJkR1BfSDAxQ3hLdHdYQ0hRVkRYallBcWNJZ3VZWE5ZbVNuN1BSVDlmNUkxTGM5ZUc2Zk5MV0NwaGhCQTI4MjJzRUFhQUM1dndLYjdOM2Q1Umczc0JHSzIxeFktQUkzemJGSTA2Wkl2NUZB?oc=5",
 "source": "Hankyoreh : English Edition",
 "date": "2026-12-17T06:29:00+00:00",
 "topic": "Enrichment & HALEU",
 "summary": "Can Lee and Trump break the deadlock in Korea-US security talks? Hankyoreh : English Edition",
-"person_id": ""
-},
-{
-"title": "X-energy and Tract Weigh Deploying Up to 1.92 GW of Small Nuclear Reactors for Western U.S. Data Centers - BigGo Finance",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40X1VfZnRGSUhYcmR5RU1hd3lHdk83OEoyNVp5YnIxSl8takF4Q0FMQS00VXFsaHFvRGVibmNuMTlubEd1Ml9xekp4RXhqNTVRNExwdWZXQi1KOFhDYnAyQW1BSXJ3RjRKLXVLOFNuZ05WVHJwUnc?oc=5",
-"source": "BigGo Finance",
-"date": "2026-12-17T03:35:00+00:00",
-"topic": "Reactors & projects",
-"summary": "X-energy and Tract Weigh Deploying Up to 1.92 GW of Small Nuclear Reactors for Western U.S. Data Centers BigGo Finance",
 "person_id": ""
 },
 {
@@ -1479,13 +1686,13 @@
 "person_id": "sen-mcconnell-ky"
 },
 {
-"title": "Senator McConnell speaks at his portrait unveiling: 'Honor of a lifetime' - KOTA Territory News",
-"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNENGN1kyM245NHZDX1lTd1U0WXRNR2hMQUlYd0s3a1FxeFgxQXVtUnRjRDYxemthZTVSZXRjUjAweElYUldoTHlKNHNJS2I3SGtsZW9ESF8tTUNUNkZVYmNJLXJWME5WM0pTekVqczRIazhKcm1qdVRuaUNJek1ERlhmNTgwRkNqajRoY00xV2JhSFVZTE5VNlNQTVQ1QmwtaTdjY1dn?oc=5",
-"source": "KOTA Territory News",
-"date": "2026-12-17T00:44:00+00:00",
+"title": "Sen. Kennedy Says He Might Take Drastic Measures If Only 'Goobers' Run For President - Yahoo News Singapore",
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrMkhNQ3NtOEtuTTROZmNzWktnQm5qX244MHdRY2Jxa1Y3YVZRdVB6Z1ZGODVrVlJxWnBuZUh2eG9QaTA0MDd1N0Y1TFFDeW5CcEd6bkVFREo1T2ZuTWFid1VDNjExaVRhbDNRU01vdU1kbkdpOUhJclFDUQ?oc=5",
+"source": "Yahoo News Singapore",
+"date": "2026-12-17T00:27:00+00:00",
 "topic": "Senators in the news",
-"summary": "Senator McConnell speaks at his portrait unveiling: 'Honor of a lifetime' KOTA Territory News",
-"person_id": "sen-mcconnell-ky"
+"summary": "Sen. Kennedy Says He Might Take Drastic Measures If Only 'Goobers' Run For President Yahoo News Singapore",
+"person_id": "sen-kennedy-la"
 },
 {
 "title": "Bush honors retiring Sen. McConnell at portrait unveiling - Reuters",
@@ -1513,15 +1720,6 @@
 "topic": "Senators in the news",
 "summary": "Bush honors retiring Sen. McConnell at portrait unveiling NewsBreak: Local News & Alerts",
 "person_id": "sen-mcconnell-ky"
-},
-{
-"title": "Savannah River Operations Office - Department of Energy (.gov)",
-"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YeHVpZHp3WEYwUlJLMHRLYkZIN2puM2M3Y3pmdVQxS0NiMlBfYWpJekliVXpSQmUyblEtQVVoR2RnVTJTZ1EwcGFDNTVnRGJWOUxhdTg5LU9xaHdWTXFyYnd5a1R3OW43b3ZJ?oc=5",
-"source": "Department of Energy (.gov)",
-"date": "2026-12-16T22:44:35+00:00",
-"topic": "DOE & policy",
-"summary": "Savannah River Operations Office Department of Energy (.gov)",
-"person_id": ""
 },
 {
 "title": "Radiant’s Kaleidos Microreactor Achieves Criticality at INL’s DOME, Advancing Toward Full-Power Demonstration - POWER Magazine",
@@ -1614,12 +1812,12 @@
 "person_id": ""
 },
 {
-"title": "New Mexico US Sen. Heinrich named chair of Senate’s Energy and Natural Resources Committee - Yahoo",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSDFjRFhOd1VXZ01uTzd4LU1pVkJOemN4UDgxZ0JMWU1HX1lBZlgwYnNiWDZEWGdBWnJzSEN4MWkzUXVLRlBmWnlDYnU5Q0haZ1U5bzhneWVpS25iUkFHekFObnpycGo4RmJ4TGg3SUdsQ1RDUGNxUWcwZDRHZVo5YTVvOE1yRW9VbXY4REtrbWFIZw?oc=5",
-"source": "Yahoo",
-"date": "2026-12-16T19:33:54+00:00",
+"title": "New Mexico US Sen. Heinrich named chair of Senate’s Energy and Natural Resources Committee - Source New Mexico",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeFo5MXRQMVlCdGZmTm5TUjZZUlVYNDlwTllROXZEbENmVl9fOGZoZHpwS2VDVkNma05YRFd3cmdiX0dKei10OWc5b1ZaSHBGMWthdnNsNzBSc1NJdDVKNWIzUlNrOThFWnZaZDBaLWx4M2ZZNEw0WUtWMEE3dGM2R2xSa2dWbHBHZDFPdlhJekMzaXVQMGJzUFRSeHQ2SGhPNUtFV2VXdjVRZUc1Z19HMFRyNFJ3bl84WW5GYnl3?oc=5",
+"source": "Source New Mexico",
+"date": "2026-12-16T19:34:36+00:00",
 "topic": "Senators in the news",
-"summary": "New Mexico US Sen. Heinrich named chair of Senate’s Energy and Natural Resources Committee Yahoo",
+"summary": "New Mexico US Sen. Heinrich named chair of Senate’s Energy and Natural Resources Committee Source New Mexico",
 "person_id": "sen-heinrich-nm"
 },
 {
@@ -1713,30 +1911,12 @@
 "person_id": ""
 },
 {
-"title": "Newcleo Plc stock price jumps today even after Nuclear energy startup market value plunges over 75 per cen - The Economic Times",
-"link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNNldKcHN0TUpYRU40ZGFMWDJwTUV1QzhxdVBMVHZCRTFsR01sSnJKQ0RmbTR5MFVObEdIT0VPelUycVNoc1BDMUxwUUhucUVsUjhub0F1Y0FqT2FSV0hNR29ZTTZqaDhlZkVSNkZnWVZ0aldpbzNic2RVazh4VjQyYkI5QWdQUGMxVW5iV0hneGRScEthekJ6Uk9jSGRkNnFmNWlUa2cxb045eU5BUHdXZ2JUSTJZLWdvaGpnVVFrdWlCTGZjbE9MRENlSWg5ZUtwcklMQ05XaURmajBRR1k3a3dhRXF5ZnBqbkhFSE5KTk5ja0NBMFl2WnBwajN5MkRwbHZhVGRncmNVZmQxMFIyX2FtMVBCRk1sTjVvZnlwWFpFaWFaeE54dNIBrgJBVV95cUxNS1diRmc2ajEybEYydm9Oby1oQUFicnFybW5GNm5PZHc0TmFXcGhObHlmV0ZzVW1BbGdRTmF5NTlTb0lBeG1UTlZUMEswdUkwNlRXU0hSajFnaUNOdUpleWJ1OHREOVp5TmtRd2h2V29STXFpSHIyazE1QmFJSEhnUVRxak9kRENYNjRBTFNZY1h2NXNRdlVkQkdmNERGanB2cDRZeTFILVMxQmdxYjFheExRVDNtZ2hPQTlONkxPOVBmTVJBNWp1M0Y2Y2JhcWx5M3Rqc0tTYWw5VzVsaVN6eENDVWt5dVhna0Z2OVpyaURXc0M4REZ2bDUtQy1GbXIxV3VzcDhDY09oVmhpbUpjcEFGLWg5cTEzWkhySTJSOHZqYm1ITUF3c1Rxck5Qdw?oc=5",
-"source": "The Economic Times",
-"date": "2026-12-16T14:41:21+00:00",
-"topic": "DOE & policy",
-"summary": "Newcleo Plc stock price jumps today even after Nuclear energy startup market value plunges over 75 per cen The Economic Times",
-"person_id": ""
-},
-{
 "title": "NNE Falls 14.4% in 1 Week: Is This a Buying Opportunity Now? - Nasdaq",
 "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMVI5VWpCeXFqRzh4S1ZYVGdwTUlqYzduUHVBZjBJdkF2alAwZG1BZElDaG9uT1pQdE90Si15NjI0RmlXeFc3UXF5QWpOOW9TU3kzOHhKcnlYb1B2aUlfUmZuQVFfQl9xUlhtM3lnSmQtNU5xc3piYVkwLVlveWo1MA?oc=5",
 "source": "Nasdaq",
 "date": "2026-12-16T14:34:00+00:00",
 "topic": "NRC & licensing",
 "summary": "NNE Falls 14.4% in 1 Week: Is This a Buying Opportunity Now? Nasdaq",
-"person_id": ""
-},
-{
-"title": "Laser-based uranium enrichment developer LIS Technologies prices IPO at $6, the midpoint of the range - Renaissance Capital",
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRHFxSGdPVWdFYjUwM2hxQU9kV0lWaWtQTVBZbmh3TkNqWXVvSkR0Q3V2eUNqaVFOWjViU042X1gyTG1GZGhjN05MMVltcWRFdUtteEVZRy1NVnF5ZmVXQU5jOHBfd2p4a2V3cFM1ajh5R0F4bTZJcHZucHpHd0ZrRXFSSmw0WXZxNEF5VkRza2JXUDUxTjRQNEdqZV8zZ3BmTUREVTNCN3VrMGFBRHJ1LTBMV3dDSEh2bi16bF9nUVBGVkpQN1FvcU5TQQ?oc=5",
-"source": "Renaissance Capital",
-"date": "2026-12-16T13:36:00+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "Laser-based uranium enrichment developer LIS Technologies prices IPO at $6, the midpoint of the range Renaissance Capital",
 "person_id": ""
 },
 {
@@ -1776,24 +1956,6 @@
 "person_id": ""
 },
 {
-"title": "X-energy Appoints Jim Ferland to Board of Directors - https://hrtoday.in/",
-"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOUlg3UkZBYnh3b3R3c1I3TDdPY1RUT0RuUkt1aENrZUFWUzI0cE5MQ3RGOElYd0Q0b20wS1NSWkZFWGtzMTZqb0ZUN3ozcktwdVIzYzAxOFJxamxwWUU5VGpfanZlS0htc2pqdVBEMmhXR3YtcEQ5TmtjUQ?oc=5",
-"source": "https://hrtoday.in/",
-"date": "2026-12-16T09:24:03+00:00",
-"topic": "Reactors & projects",
-"summary": "X-energy Appoints Jim Ferland to Board of Directors https://hrtoday.in/",
-"person_id": ""
-},
-{
-"title": "Triple-A secures full Dubai VARA license to expand stablecoin payment services - Crypto News",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYjgwSWlQYUlkN1RtV2NZTHl2TkZobUpWVlJjaVYtcnhCSkR2V3l5M0tyWG5INTFPNk9wQW9rMFRtUUk5VFpUeVBvOUw0VGRNdnJSbDFXekNPZkpDWlNhWkl1UzB3Y1d4UU9ENEU0djhmc1ltWkVSSG5GbGZ1SVoyOHNVTUFJZGVFRkcxYUM1SUZlZFhzYVRLOUw3MFkycVBJ?oc=5",
-"source": "Crypto News",
-"date": "2026-12-16T08:45:57+00:00",
-"topic": "NRC & licensing",
-"summary": "Triple-A secures full Dubai VARA license to expand stablecoin payment services Crypto News",
-"person_id": ""
-},
-{
 "title": "Nano Nuclear Targets 2027 Construction Start for Illinois Microreactor Project - Construction Review",
 "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM3ZYTC1jWUYxV0R6dllMMGJFSWVvOGhZRVJHeG9jandra21LM0VyS3VPaFpUZHR5bTFFblg2eTZIMk1iQ09TZUpzZDBZV05TYTdVSmRzVE5rZ0U3OHFLa3k0eDlXNUJ0N3Z3dkhxZm9uY1F6WWNNVV9DdTVvZFUwam5FNDFMTS1QQTE1RDBISnFIQ1VGaXh3NzZ4Nm9YcUNNRzV3V1daaUdRYzhjUEwxLVJ5Q2RuVE0?oc=5",
 "source": "Construction Review",
@@ -1821,6 +1983,15 @@
 "person_id": ""
 },
 {
+"title": "West Virginia Office of Energy releases comprehensive energy plan - The Intelligencer",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdUN6X2VsSlhIM19ERDh5TzBHSGxTQzZwbnN5SHI3OTdCZzE0aFlxTjhKRFlBTkJhYlZ6bU1RbzR4RUYyaDR3ZnFhelFZUXJ4aU9EOGpucWU5OE04Z1gwb3hPYWVxZDFKSFRpNHpiY0R0VEtXcHJ3cG8zQVBMTGFNWkVFRlhPNXBNRGh2YkdsRmNEQWNpNVVFdXBCelZoYm5ZQ081ZURHcHREYWhQTHNvWHhiS2xCX1Vubk5QUDh1aEtjWWZp?oc=5",
+"source": "The Intelligencer",
+"date": "2026-12-16T06:25:06+00:00",
+"topic": "DOE & policy",
+"summary": "West Virginia Office of Energy releases comprehensive energy plan The Intelligencer",
+"person_id": ""
+},
+{
 "title": "3 Russians Found Dead At Bangladesh Nuclear Plant, Over 50 Deaths Since 2018 - NDTV",
 "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObGh3M2ZkenVVaVZmenV3dVZuV2I3VW10bzRRUFVOSlFaOTBmSmhxNmdxWEtJX3Rrb291VkdQcFZZVXVzS1NydkZ4OUgya192UV9RZ3ZCOGxPdlMwbFFqRDFHQUFlWFZGbWlsYV9GNnMzNFowNVBjNWxBOVlkaUdMMnlkTmxWYmhxTzVqUFFpenNnWmZiVDVPODVST3RYMV9peUdXbjhFdll4bjR5b21oUEVyaEdobjV2YmxaM05LS1NXRFRUSHZQaENXRdIB0wFBVV95cUxNSm42VnZnaEgteXNmVm1XN2dqUzYyMlgwQWR4ZHFuRDdoZHlKUW53cDlxbmw0ZlBuV3g5QjN6dXZBamxqaXBfa3BGblFPenlJSlYxSW9qVWxuRG13djY1eFN6QlFSY1diSlhWSHl1MDB5TlhWR2RzVEFuY3laY04zb3NKaExtV0V4VC1pMUh5b2pjLUJsalRrd2ZBbnY0a2ZHZnpxellpQUdIRmVBb0pJRUdsa1Z3eFZ3azRLTGo5RTBrMXlWV1lWcU1SMHdBeEpuQm1B?oc=5",
 "source": "NDTV",
@@ -1830,21 +2001,30 @@
 "person_id": ""
 },
 {
-"title": "Nuclear Regulatory Commission approves small modular reactor at TVA’s Clinch River site - Daily Energy Insider",
-"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS1BhUndHb2ZjdGdRVERfbzd3ZWJRRGxua2NxMmVTRFN0bWlMOEtLSE4taDhlR0htc2V2VXhRU0gxV1RRNlYtUFhYNUlyVGxJVEhSVUR5aEd0VjcyVm5fMWMxN05zTE0zaHU0bHFfRUNUSUtvUG1wcTJ6Zm50ZC13RWRsbGJGUEllWGpmZE9Fd2trNDA0b1RveFVzcUxpc2RQOWIxcElucmtpZlVaN2YwUzg4azFiT2VZYy0zckZxRU9kdGQ4eHg0Rg?oc=5",
-"source": "Daily Energy Insider",
-"date": "2026-12-16T01:50:24+00:00",
-"topic": "NRC & licensing",
-"summary": "Nuclear Regulatory Commission approves small modular reactor at TVA’s Clinch River site Daily Energy Insider",
-"person_id": ""
-},
-{
 "title": "Fleet Nuclear, Hanwha Ocean target 2032 for shipyard-built nuclear plant - Dealroom",
 "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN3IySmhKSVNOQXVFS3BXYVN6dUhDRUZoalBRZ0EtSWlCRXBHSEw3N1hWWjQtSm9JWXZJUkxyOHZROXpVQml3NFY4YXhRSzRUakhKeXZRYnI5MVkwYi1YbW1yWmV3TDBFdGRPZ09qS2ppbDlQSl81RWdUeERLcWpBcDFweC1lLTdHVnhvcGJQWlFzdVVFSVBEalNxQThQa1FMQ1FTY1Z1akM?oc=5",
 "source": "Dealroom",
 "date": "2026-12-16T01:36:54+00:00",
 "topic": "Reactors & projects",
 "summary": "Fleet Nuclear, Hanwha Ocean target 2032 for shipyard-built nuclear plant Dealroom",
+"person_id": ""
+},
+{
+"title": "LIS Technologies prices US$18.6M IPO at US$6 a share ahead of Nasdaq debut - Mugglehead Investment Magazine",
+"link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XVU1zbk94czR5dEtTdzZXTDlfNm5ON0d0Q0dYU3JrUFQwT3plV2lLSzlXTll6VElOVEFpM2RQLTFCNmxMTEJEZ2t2TVlNeDZsY0dyMXBJSUxSajhOcXlhNV8xTlkyYTRtMjBB?oc=5",
+"source": "Mugglehead Investment Magazine",
+"date": "2026-12-16T00:43:00+00:00",
+"topic": "DOE & policy",
+"summary": "LIS Technologies prices US$18.6M IPO at US$6 a share ahead of Nasdaq debut Mugglehead Investment Magazine",
+"person_id": ""
+},
+{
+"title": "Centrus Energy Corp. Stock 12‑Month Price Target Cut to $145.74, Implies 104% Upside - TradingView",
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWGdLUTJTZml3RExBZ0pCWHAyaVN4Tmh4dmprUTBvSnpyZ1pfUzdrNURHdy1Pdzd1SEMwcnZJVklyTFQ4YnUyQU44WUxKeGJtUFJ1eXYyaFR1TmV3Tk82UU1aUjhUZTZFWnpXRk9RcFdTX1VnQmdIczBmdEZXajBmenFuNV9jVHlIWkpHbnB1WHlNa1NqNURDenFmM3ozVUZuV0lMYmxmWjRqUTg0bTRka1JIdmdEejZwOWpjSTFEbkgyOS1hdWE1VEdybXdmWEpEd2dtSDk0UUtTdw?oc=5",
+"source": "TradingView",
+"date": "2026-12-15T22:20:00+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "Centrus Energy Corp. Stock 12‑Month Price Target Cut to $145.74, Implies 104% Upside TradingView",
 "person_id": ""
 },
 {
@@ -1867,11 +2047,20 @@
 },
 {
 "title": "X-energy adds Jim Ferland, ex-Babcock & Wilcox CEO, to its board - StreetInsider",
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNXNwVndKbTM0RHJRVHUzZGZpdnJVMkx1Z09nQW9jYnBOX0VKVkd0V0twUWQ0aXJkTmxnWE9FdHc1WTdHYk4tS0VLVHRKOUJBTjlhdVJLZVZMTHlfVGFMbXVqcGZKTTFpXzlnSG4tRXVUb0kyN1ZWQWh4ZGc4MWY5bXB4ZnFmeVdXQ242OWRwb0FpWmtxTDZvVU9OOTV2UnZnMV9XaEFLX3dTM3Jva3piRl8wcjdlRllGQVVCNGlBX0p5bHV0aWZV?oc=5",
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd2VwZno5VXNoYzRHYzBNN0M0aG5ZNUtmXzNReHB2XzFqck5PRVlJME5PMktSRnlFR1pZanB1Y3R0dzdndWJodzVHbUd6Y1o1bU12RDkzVi1vUFhqaDBwdklRbXJlaHZPYzRLYVZEdTk2eHNlTlEzbHZveUFiODJBTzltOUZvNkJsRl9iUURXblU5Nms2TUNDdTZwWHhjcFNseWRhZmJKRlhXbjJVb2JoMFNwVGlCT2J6MW14LXJnRjV1b1FzNVVz?oc=5",
 "source": "StreetInsider",
 "date": "2026-12-15T21:33:38+00:00",
 "topic": "Reactors & projects",
 "summary": "X-energy adds Jim Ferland, ex-Babcock & Wilcox CEO, to its board StreetInsider",
+"person_id": ""
+},
+{
+"title": "In 1951, scientists on a wind-swept Idaho plain lit four light bulbs with a nuclear reactor, and then chalked their names on the wall - Earth.com",
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNelNjbHNSTkRaYUt5MHZHX3NOaG9WRV9uQU8tSkpIMDRhSWgwSTZvdmN2UTQtOE9GSFh0dGxqU0hyZnhfVnNyaWN5dFN1R3ItRXpPdkhxejNhMlNQTUVVdmlmcDRHMkozR0I0UExJZkFpRHJWa0MybllWcmFFbEdQT2N1Unl1RFE?oc=5",
+"source": "Earth.com",
+"date": "2026-12-15T20:26:33+00:00",
+"topic": "Reactors & projects",
+"summary": "In 1951, scientists on a wind-swept Idaho plain lit four light bulbs with a nuclear reactor, and then chalked their names on the wall Earth.com",
 "person_id": ""
 },
 {
@@ -1893,6 +2082,24 @@
 "person_id": ""
 },
 {
+"title": "Nuclear Reactor Safety Training and Workforce Development Program - Department of Energy (.gov)",
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMGdLZlhCeVFwYldxQVU4TmdvbjNtYkM4MXhnVmpNVFNlUjVtSG1iazIxOEJaQ21iOWEyMHFhNGxROUh6WUxGc3hFRTZjZVJabE10ZjFPX0NyR0hfMzlOT3FhWE9sekszNkg3LWQwOUUwd3hNVjd6aWJmcm81R1M1OTNuOV9CT3FZT1hSWW84X0M3S1RId0E?oc=5",
+"source": "Department of Energy (.gov)",
+"date": "2026-12-15T18:19:29+00:00",
+"topic": "DOE & policy",
+"summary": "Nuclear Reactor Safety Training and Workforce Development Program Department of Energy (.gov)",
+"person_id": ""
+},
+{
+"title": "Russia wants European dialogue to help resolve Ukraine war, says analyst - NewsBreak: Local News & Alerts",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUVZNZHdmeElpU1BFWVdyMmcyeXpzaFJQYzViTlNwZTB4dGFNMUdDQnJxWGVHNzZTMTlrSkhQSWNFWVpRX1pXem9KMUxPWmRrOEFOOVFDWEw2OEN4VkNtVkU5WmVBMEhreXo4ZUg0YVhtaGRUcThQMVNxX2gtSzgwNjFqNzRDWm1BdFZ0SnRJOUplT1VxUjhGekx0NmJfRkpXelJ2TDBXaFdBRUdVNE1YMGZaWjZuYnlpTnNSeV9qaENxYWlWeC1QZzVVUkk?oc=5",
+"source": "NewsBreak: Local News & Alerts",
+"date": "2026-12-15T18:11:29+00:00",
+"topic": "Senators in the news",
+"summary": "Russia wants European dialogue to help resolve Ukraine war, says analyst NewsBreak: Local News & Alerts",
+"person_id": "sen-kennedy-la"
+},
+{
 "title": "Orano Med Discontinues Phase 1/2a GRPR-Targeted Alpha Therapy Study in Solid Tumors - CancerNetwork",
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcG55U25hUzZOUlhPN1ZZeWF4UEE4TjNaalpIeVlxOV84RTEyem5OdkJUbjhtcm1LQTBXeTl5eHAweWJzYVdrYkJ4SVBFLXFXejExUTV1UDlLV1U0Z2hmTDl6UllwYUxzR1BvNWhPU2oxSV9EY1l6cVh3QTFLbVlETGhDTGxKbHVQQjVES0p5SkdpWlBIWk4zREl3NF9DWWFfcnBTVzdFNVZjLW8yYlFJQ0U2bkVzUERmcnc?oc=5",
 "source": "CancerNetwork",
@@ -1902,21 +2109,12 @@
 "person_id": ""
 },
 {
-"title": "Trump Administration Targets 47,000-Plus Federal Acres for AI Data Centers - Gadget Review",
-"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQ3c4T3dxRGdqLU91YXV3NUR6VWdSWW9JajJ3TV9wQktXSjdEREpiTTdPWGl2U0EzOUFuTGdxaUEwazl0RHJkNEd2WTV4U1ZYRmNpQWRkV1hSM3RHWlJSaDZWdFQ1MkdQamNoeC1FbmhlZ2xVcEZ5cXdaRy1YTlpEblN0THByYkpiaTlHLUUtVnJMZjNtSjNMdUxzWW05ekZLNFpzZw?oc=5",
-"source": "Gadget Review",
-"date": "2026-12-15T16:18:48+00:00",
-"topic": "DOE & policy",
-"summary": "Trump Administration Targets 47,000-Plus Federal Acres for AI Data Centers Gadget Review",
-"person_id": ""
-},
-{
-"title": "Westinghouse developing ‘PowerBlock’ 3D printed nuclear fuel - VoxelMatters",
-"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYklidVBiVHNUX05BWms1cFIyYVIyNGMzQjJjbzNZN3BubjZxbTQ5OTVCTlZqZlJOX3Q4U0V4dEhaLTRISjFkRTlwN1VYY2Z4UkRkMUx4SXpuU2hLLThIV1F0OFJzU2p4SURyUHdrdjMzS3hNV1FZRF9hc29GTkdvNnFNSFJFTXBKTDNwY21TV3VqUdIBlwFBVV95cUxONU1yeExaaVdBUnNHRHF3amJ4YzBPYzgzWG1aWGZmZlFCR0NHX3I2R0dxUGU4UXFJWjZmOHhuTGZuSGVKV3gwZ3AyUjlTbXBTTkczazZWSko2eFhOeDR4NXRSRzJiMUlYcVBYWE9UZHZjMFkxemdnSXVKTlFWRHQ5NldFaC1mbHA0NTZTTzAxYk9QR2ZzQkVv?oc=5",
-"source": "VoxelMatters",
-"date": "2026-12-15T16:17:33+00:00",
-"topic": "DOE & policy",
-"summary": "Westinghouse developing ‘PowerBlock’ 3D printed nuclear fuel VoxelMatters",
+"title": "Bangladesh, Russia hold 11th joint meeting to review Rooppur Nuclear Plant progress - The Financial Express",
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUG93SFhoVGpGaURWWUtiZjNIc0pNdGFFYVhaMTdqaWdmZU5HN1B2S2pNS20zWWYwbXRZaGVhVzVzeEh4bjhNVGpBZXh4Ti12VmplYXZhTlpqV1ZlQjJSd0RWeXRnMXhfN2EyeWFLZDFhOEt2RUJoYjZrZ19LZEQydGM3S05xeGh0MFpyVTVYQWJmUWpIaWx0eG1pMjFjUUVLVDY3OUhkZzFyVjhlVzFzMlQyUFhoVVE4XzVHbHRneG1jYUxn?oc=5",
+"source": "The Financial Express",
+"date": "2026-12-15T16:06:58+00:00",
+"topic": "Reactors & projects",
+"summary": "Bangladesh, Russia hold 11th joint meeting to review Rooppur Nuclear Plant progress The Financial Express",
 "person_id": ""
 },
 {
@@ -1974,15 +2172,6 @@
 "person_id": ""
 },
 {
-"title": "UBS Adjusts Price Target on Centrus Energy to $80 From $120, Keeps Neutral Rating - marketscreener.com",
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdVBPcFlDWnZ0bjRPTWNsWl9OZm1Ia29CMGkxTW9CWlZFQzhvRnhwZUVMbnpWUktUeXh3c0t1dGN0Z2JZLXdMb2s5ZDlUUlpOTWtIc2RSazdxN0tKakNHRzBwZUZLcWVNTTQ3VW5DUzY3SU8wNFN2MS11NU8wc2QtdF80TVNJMm10ajYycmRyZks4YzRTaFk4bGwtUEhMNnFYMVk2UHZBYlZLR2JVbWZXOGVNUmUxc2t4NFVGMUQ4cHIzdTZfWlZ1MGZ4MA?oc=5",
-"source": "marketscreener.com",
-"date": "2026-12-15T14:40:48+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "UBS Adjusts Price Target on Centrus Energy to $80 From $120, Keeps Neutral Rating marketscreener.com",
-"person_id": ""
-},
-{
 "title": "Equilibrion to lead UK study on nuclear-derived marine fuels",
 "link": "https://www.world-nuclear-news.org/articles/equilibrion-to-lead-uk-study-on-nuclear-derived-marine-fuels",
 "source": "World Nuclear News",
@@ -2019,30 +2208,12 @@
 "person_id": ""
 },
 {
-"title": "100 MW barge-mounted floating nuclear plant planned for US debut under new deal - Interesting Engineering",
-"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeUpMUzhYQjBYWllDVGxjUVhvaUF0NHAwMk1IX1VfMGRMVTk3ZGU5dDR4SmtDeHNEMWJpWXhqNXVfMjRjcWR5cHd4dzAxMWt0TGQ5anUza2loNW93em0tU1BRMjNBd1ROT0l0dU9GXzhlUmJfRVI0eXFNRVFmSko4Q0l5TGVzSlZ4bjhtdUFR?oc=5",
-"source": "Interesting Engineering",
-"date": "2026-12-15T13:58:00+00:00",
-"topic": "Reactors & projects",
-"summary": "100 MW barge-mounted floating nuclear plant planned for US debut under new deal Interesting Engineering",
-"person_id": ""
-},
-{
 "title": "UBS Maintains Centrus Energy(LEU.US) With Hold Rating, Cuts Target Price to $80 - Moomoo",
 "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbFFUek52bHVSUlAwenU3cm1JOXFqYlFKWnhfV2RjbUx1YjRsV0NMM2hKbUFxSm9RdEhIRkI1cmhxMXRNdmlTaF9mMWRqMUpuZ2ZXRlhCeUF0NHdldlVOcDRtZVJRTERUYW82azdjOVlacnhRVmpBNHVzbnd2QzlSRHEwUlhQeTRkOHAzZENtaVJJWXFwdE40UEl6OHBnMmZFVjJtZk5ZWE5idjA?oc=5",
 "source": "Moomoo",
 "date": "2026-12-15T13:34:00+00:00",
 "topic": "Enrichment & HALEU",
 "summary": "UBS Maintains Centrus Energy(LEU.US) With Hold Rating, Cuts Target Price to $80 Moomoo",
-"person_id": ""
-},
-{
-"title": "Rothschild & Co initiates coverage of Centrus Energy at Neutral, sets price target at $66.50 - TradingView",
-"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVnF3VVZ6OTdNTWlzRkdiVGNIZEJBMEJzYXdBbnhLSEt2T0lPbGxnTlo1d3hSR2dyRmxqTGg5bk96c2N5YWhrbmZlWVN1RFN3ek5SMEUyVmNzeWc3WEtkWDBEU19tYWtQTHhYM1pqaUFLYU9Xb080d0VRWE5PblNwOXEwYUI0M0JvUXVhT1RhVGRCZnM0U3JhOTBhUW1zUUk2ZnFHRHhrU2h6WXk2OFM1LU5JNVVRRGZCNERPV0tibGc5NndKQmp5cW1MbHlVb1hsQ014QmlULUVlazZKeDRmZmY5a2M?oc=5",
-"source": "TradingView",
-"date": "2026-12-15T13:01:58+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "Rothschild & Co initiates coverage of Centrus Energy at Neutral, sets price target at $66.50 TradingView",
 "person_id": ""
 },
 {
@@ -2073,24 +2244,6 @@
 "person_id": ""
 },
 {
-"title": "Centrus Energy's Tennessee Expansion Drives U.S. Manufacturing Supply Chain - Morningstar",
-"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRFpJMlJCX3VidS1YWjFmbnNfTEd3TGdxOFhuSkZQZ1p3Mm9QWFg2dUI5UWhUQW5WT0E3Q2lXdjRCdjN0VFNsbDNwV3p4cEhlbXRxR25zT2FvMllSWXA1U3NiWHdfcjR1OWY1U3FSV3RFYmtPRjlMTEZVMmR0YWtCcEE5UjFoSWVtUU5xS2N5MnZCcFEyUGpoa3hsTFg2cV9iSW0wNE8wS3paeDRKY0tMX3NZZ2d3X2hBTTB1MVpUSHd0ZjBDbjZiZWRUemc0Zw?oc=5",
-"source": "Morningstar",
-"date": "2026-12-15T12:00:00+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "Centrus Energy's Tennessee Expansion Drives U.S. Manufacturing Supply Chain Morningstar",
-"person_id": ""
-},
-{
-"title": "Japan-Ghana Exporters Association proposes vehicle conversion centres as alternative to import ban - MyJoyOnline",
-"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYzJOb3QzanVXYU1GcXNEVVp0Nm5KSEdQemVxQWRxU3prUG9WYnFySElqMDl1UnpISUN2V2NEbWptTXlkN0pZMm1zdlBPQXhTTEIwZV9FTWhwSXRHS3NjeTV5ckpMS2psTXpQVDM4emZ0QWFETl9KWkkwZXd1YmphV1ViWUNiWjdUTEVKR09TRjNic0N3Y1ZBczNabUtpSlN5YjBJZkJMRnBTNTlKNUxBSEY2eGViYWVfb0hoa0R2RWs5bWtqYVE?oc=5",
-"source": "MyJoyOnline",
-"date": "2026-12-15T10:52:30+00:00",
-"topic": "Fuel supply & markets",
-"summary": "Japan-Ghana Exporters Association proposes vehicle conversion centres as alternative to import ban MyJoyOnline",
-"person_id": ""
-},
-{
 "title": "New generation core developed for RITM-200 SMRs, says Rosatom",
 "link": "https://www.world-nuclear-news.org/articles/new-generation-core-developed-for-ritm-200-smrs-says-rosatom",
 "source": "World Nuclear News",
@@ -2118,6 +2271,15 @@
 "person_id": ""
 },
 {
+"title": "Centrus Energy's Tennessee Expansion Drives U.S. Manufacturing Supply Chain - Yahoo Finance",
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbndOdEw4bk01aWRIbTViYVN5WGRLWWc3bXVnbzVwblRKY0JuVG9Jc1Q0TzFRMW85emR3cGxlWjJIdm1peGF3SkcyQ2pRbUc5QzlaNjhYVjdOMEo0LWxxT3F6ejdKT3NCa1RoREJoYmR0T1BUSjIwODN1WDRtUmxxNUw4NDE2NWFDZ3cwbUx0U0JtMlhoUHBjemVHRHBqdFpk?oc=5",
+"source": "Yahoo Finance",
+"date": "2026-12-15T08:00:00+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "Centrus Energy's Tennessee Expansion Drives U.S. Manufacturing Supply Chain Yahoo Finance",
+"person_id": ""
+},
+{
 "title": "Orano Med Provides Half-Year Progress Report and Business Outlook - Yahoo Finance",
 "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRlRySElQeWt6WlZpZWt1SzdiTmh1YzU3R0trUzlvU2t3RGxHdm5WOUZsZ01RUUFQTmM1THBwUzA0Q2t0R2NfU1hjbGlkT0hoTVNhOHF5SWZDUThFa2hUS1dPV1dKbkZoMEZJM3IwS3FubnU2dG9LLVh2TS1yVjFSTEI5Q2syWTRkUDhuSHJSOFNWUDhvVGxsMA?oc=5",
 "source": "Yahoo Finance",
@@ -2136,15 +2298,6 @@
 "person_id": ""
 },
 {
-"title": "Oklo Slides 5% as Rothschild & Co Redburn Starts Coverage With a Sell Rating and a $12 Target. The Stock Is Now Down 76% This Year - The Globe and Mail",
-"link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPUVJIZU05LXZZUHRUZDJLOTJEMDhSZ2tua2hNZk1oLWNDRUl0OHlrb3pMY3Fvel9EWFdwZklvcFBMcThmam5DR0FjQS1UWjk3Ty1RT1NYMFplc19ha3VzVUFDUEFBdjg1MFlSb0xNWDhJMUF0Q005NXZZOWgwNEhPS3JRV25xNXJXMjNLWVlhYU9jdVJQV2ZDTFpYSlExajZxTG54cVkxYWFFaC1vc3ZOaXZLT0xKWlZVM0JWQmIyN3lxUUM1UTk4TDRlTWF5X3g5UHhuY0xsZXhmV2gzQTVWZnFrYnFvTkNqeXBwZ3FfUHl4NnlqQ3Npdlo2Qzd1RXEtUnhxdkhscjI5SDhHMThqN1pvNmgycWt1YVBSa1lHbFdTZFYxSXFCc25tbm5XWFMyRlE?oc=5",
-"source": "The Globe and Mail",
-"date": "2026-12-15T08:00:00+00:00",
-"topic": "Reactors & projects",
-"summary": "Oklo Slides 5% as Rothschild & Co Redburn Starts Coverage With a Sell Rating and a $12 Target. The Stock Is Now Down 76% This Year The Globe and Mail",
-"person_id": ""
-},
-{
 "title": "Oklahoma selected for nuclear innovation campus: What to know - News 9",
 "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMW5wZDVEbVE2U3d4dGdocGRZaml4YjRqSk12Y0hMdmVIWVlTSWlyb3ZnZXMzYVJPdGpDY2U1ZGVqd2ZWYlRPdnFrclYyLV9tT1F2VnQ0RENOVEtUaXdWeUVuN0xsSVJRdjdhVUVLV3EweUtNVUNEZW1XQU1tb3REdkRIQWs3QQ?oc=5",
 "source": "News 9",
@@ -2157,19 +2310,10 @@
 "title": "Standard Nuclear (NYSE:STDN) Shares Advance as Advanced Reactor Fuel Deliveries and Contract Backlog Expand - Kalkine",
 "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQklmMTYxaDZjVDVQQjRaSnpaSV9fSTV5ZzVFSmdLYzB3a0xmU0xMU0M3TzlFc2FNVjdIczA0cWh0WTYybFFyS2N1S0hzc3FBVW02Y01jVWtGcHNubkVqMTY3Y3lodU5HQ0lNemhtbGZsbzFSQko3UVZSQWhTMnhWWEVxMGlmX2xpVExVMzlLMUNWTEcwYjc0RGQ1dVEyOXVHNklPX1VEdkliaUFkSFMybDl0T0FiRmM1QjhDdEtRLTF0Skw5NzIzUEVqUWp1TzlzUzZsU0lR?oc=5",
 "source": "Kalkine",
-"date": "2026-12-15T07:12:00+00:00",
+"date": "2026-12-15T08:00:00+00:00",
 "topic": "Reactors & projects",
 "summary": "Standard Nuclear (NYSE:STDN) Shares Advance as Advanced Reactor Fuel Deliveries and Contract Backlog Expand Kalkine",
 "person_id": ""
-},
-{
-"title": "Melania Trump and IAEA unite to teach students worldwide about peaceful uses for nuclear technology - Breitbart",
-"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVy1zNFM2b3kxZUNuWTBYSGlkZHI1NU9kd3Q0MEpxUWEtU2JpSEZjU1N1bjA3Q0daMkFvVlhPeHpxZVZvLUZlZVJqSnVfcDZYa0dKYTF5OGdDM182UzN1U1FCaWVzQ3hQWDhsNlk1NWJCdWR1NXFubGtMTFg4X2lwRTdIOHdqRTk5VWpQVUJlcTlMN05LU2ctWTZzZlN3VU5rcXlnNEhEcndoekNzNWZiNDZKaFBpaGJkcmJJZXMxankydUpfOTVmZG5HOA?oc=5",
-"source": "Breitbart",
-"date": "2026-12-15T05:01:16+00:00",
-"topic": "Senators in the news",
-"summary": "Melania Trump and IAEA unite to teach students worldwide about peaceful uses for nuclear technology Breitbart",
-"person_id": "sen-capito-wv"
 },
 {
 "title": "Why Centrus Energy Fell 74% Even As Profit Rose - Simply Wall St",
@@ -2208,39 +2352,12 @@
 "person_id": ""
 },
 {
-"title": "Centrus Energy Dropped 32% in a Month, Even as It Was “Hitting the Gas.” Time to Sell, or Load Up? - TIKR.com",
-"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM2hjWDFkSXVDMTUxRWZKUUhyU1A0R1hSbHVXeEpTdGxPOVlERVI3R2dnXzVpNmdTb2RfcUJ1M29qQWdKZ3dRaEE4b1QzN0J2T2RIb3lOQ2tjdkd0eWhvR1FxQjlNeDZvYkZ5ZFB2OGFDYk5aeFpTMTNseXNRRDJkSWFwZHlDV0h3ZW1aZWVoeDJ5SXhpckZMbl9rSVI4S252Y2t5MTVmQ20yM3hQbWVjdWRHZEMtblo2?oc=5",
-"source": "TIKR.com",
-"date": "2026-12-14T21:44:49+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "Centrus Energy Dropped 32% in a Month, Even as It Was “Hitting the Gas.” Time to Sell, or Load Up? TIKR.com",
-"person_id": ""
-},
-{
-"title": "Hanwha Ocean, Fleet Nuclear Partner on Shipyard-Built Nuclear Plant - Engineering News-Record",
-"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObWhLaF9uaUdIYmZuX3JycHFzNXFDaU9pQ0pjSmdaRmc3Q3pHRFlrcEFzNWhKd2hrOHZ4UmdvUWYxNHFjZTNKaVJGSW5IYkltdEw4YmFaWUNxTWk5S2hGUjlUbHZwU2kwc1JpRlFqWkhvX1U0cjZkN25mSkdjazBtbmdMS2RDUmJ4V0kxVUFIQlZINE1DTWY2WGs5Y3lyNkV1X0xn?oc=5",
-"source": "Engineering News-Record",
-"date": "2026-12-14T21:24:31+00:00",
-"topic": "Reactors & projects",
-"summary": "Hanwha Ocean, Fleet Nuclear Partner on Shipyard-Built Nuclear Plant Engineering News-Record",
-"person_id": ""
-},
-{
-"title": "'Generational change' or 'sacrifice zone'? Utah weighs a nuclear future - KSL",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbkdnbTZyWGxOWVhKN2ZEVldjWFQ5ME00djFkR1NHcHZrdF9vb1F1NFl3b3VIeFFRcTVvanQ0Q3ZhYlBrdllQSTNwUUxxeTB3Tkx4T0FDSGY4SVdRU1U4aWdRUDB3LUd4MjJIOHBZVm93SlRlNkIzc1E0alpCVXJqaXBmZUpyM1Fodm9vRG1xYkwtTXM2V2g2U2l2azEzYWlpTkk5cGpIYw?oc=5",
-"source": "KSL",
-"date": "2026-12-14T17:35:13+00:00",
+"title": "American Nuclear Is Singing T for Texas, T for Tennessee - RealClearEnergy",
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSncwdjBCenpEWEpBWERfZXVxWk1xQy1IYXhQRGJ0TjUtenNvNldlUC05Y1ktUjZKbmwyYW8xSHdUSTJPaGhOdzFvWVJqNmF0cldmcmVpWTNEa1JXUG56VTBQSWI2dEVmMHAxTXFLbk95ZHhBenBtMml2bVRCQkU5b0QwWjRTR1MtQUlwV3RicDJTVTBiT19OWUViazFyclFGaTdGeTdCQW5ORHpkdHpSOFY4MGtheVhsSms3eEJn?oc=5",
+"source": "RealClearEnergy",
+"date": "2026-12-14T15:40:34+00:00",
 "topic": "DOE & policy",
-"summary": "'Generational change' or 'sacrifice zone'? Utah weighs a nuclear future KSL",
-"person_id": ""
-},
-{
-"title": "DOE seeks developers for AI and energy projects at Hanford - Tri-Cities Area Journal of Business",
-"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdUlmLW5rTzgxdnhFWjRUX01YcGhYZlEybHJYc0s3Y3ZXak5HN2R5WmZJVlVsT29JNS1uT1NHSEVPcHhqb0NyZnRNWjVGbjl3aUJrQnFhNkgwM2JnMklzMi1mTHJNcU1lSnljbW8ycFFYaUpac2d3cG9xRGZ4cGFNRHdZbE5RbXZadG0wag?oc=5",
-"source": "Tri-Cities Area Journal of Business",
-"date": "2026-12-14T16:30:00+00:00",
-"topic": "DOE & policy",
-"summary": "DOE seeks developers for AI and energy projects at Hanford Tri-Cities Area Journal of Business",
+"summary": "American Nuclear Is Singing T for Texas, T for Tennessee RealClearEnergy",
 "person_id": ""
 },
 {
@@ -2286,6 +2403,15 @@
 "date": "2026-12-14T13:20:02+00:00",
 "topic": "Reactors & projects",
 "summary": "Blue Energy's gas-to-nuclear project, Dow Chemical's Long Mott Generating Station and Fermi America's Project Matador Advanced Energy and Intelligence Campus have been allocated up to USD276 million of some USD345 million of grants in the first round of awards from the Texas Advanced Nuclear Develop",
+"person_id": ""
+},
+{
+"title": "Skyharbour Resources Ltd. (TSXV:SYH) and Orano Canada Complete 2026 Preston Lake Drilling, Outline 2027 Program - kalkine.ca",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVGxtZWU0OFJyaXZXVXpsOUlIc29qVXk0NkoxaFo4TVdSX09SRHlWdGNXaFF0Tlp1MXR1Y0JpZVNpaWtyeC1RbnMzaGtWOER2cnp6NlJIaVFVbXBtbTlXV1lkZnNXZnZkaWVuMktDLVU2VWNCRDRtRXZ0d1hveE5Ic3VGZHprSXRxZE84LTB1MDBnN1FfWkUyMjlyR0FNMXRRQ0RaNnhjU1B3VHh0QVpwby05cUpNYnVoYzlXSHFIemdwbDk5S2dlT2tHN3FqTEpfdmdB?oc=5",
+"source": "kalkine.ca",
+"date": "2026-12-14T12:58:00+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "Skyharbour Resources Ltd. (TSXV:SYH) and Orano Canada Complete 2026 Preston Lake Drilling, Outline 2027 Program kalkine.ca",
 "person_id": ""
 },
 {
@@ -2361,57 +2487,30 @@
 "person_id": ""
 },
 {
-"title": "Opinion/Op-Ed: Capito delivers on permitting reform: A victory for West Virginia and America - Senator Shelley Moore Capito (.gov)",
-"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZTBpQjA3b3pib3RLMy1ydVV0UGNqWGxXcm1uV0pQRlg4S0plV29ZbmRHQUhBWmQyVVZPNlowT21sMDhLUWRqUzZfeUNTeWFkbllXTE9nTGJkeGtneUhURzdtVTRUUzNObGFPX0NsbnhCTDdqVnR1MmJDb3RyQ2pGd1B2ekwwV3c5N0hSUGRlRHNzX1FjaXUtM2s2b1lxYzZRQXQ2bjVKeVFiY3dhUS1nNWMxc2hXX29nR0hMV1hLZEoxR1NMV1BNUjVkQmZCWlpFV0ZN?oc=5",
-"source": "Senator Shelley Moore Capito (.gov)",
-"date": "2026-12-14T08:00:00+00:00",
-"topic": "Senators in the news",
-"summary": "Opinion/Op-Ed: Capito delivers on permitting reform: A victory for West Virginia and America Senator Shelley Moore Capito (.gov)",
-"person_id": "sen-capito-wv"
-},
-{
-"title": "Binance Will Suspend MUUB Deposits, Withdrawals and Some Conversions - TOKENPOST",
-"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SUnA5QlI2WWhOMktHYXhmWG1hc1U5bzhRRkd3MDZkeHNxNDc1Y2ZWY092UThSTGRUdjlCdk42T3NZSFpVX2lGajNZUFVrLV8xZk16aXpsOGY?oc=5",
-"source": "TOKENPOST",
-"date": "2026-12-14T05:14:48+00:00",
-"topic": "Fuel supply & markets",
-"summary": "Binance Will Suspend MUUB Deposits, Withdrawals and Some Conversions TOKENPOST",
-"person_id": ""
-},
-{
-"title": "NANO Nuclear secures reactor capacity in the Netherlands to begin KRONOS MMR™ fuel qualification testing in 2027 - Energies Media",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6NGVhUmEyQXl4SXRTLVJXak1MRVpPanNrUjRIMFhIYS1Ra2lyRk9uWGtxNEw0TlhoZmdvYTFLY2NLR0sxdmJ6YTZlS1ZZMWdXTFhoYmNXSG1ORzMxa2NhajFPVjBuVzVkLVE?oc=5",
-"source": "Energies Media",
-"date": "2026-12-14T03:10:51+00:00",
-"topic": "Reactors & projects",
-"summary": "NANO Nuclear secures reactor capacity in the Netherlands to begin KRONOS MMR™ fuel qualification testing in 2027 Energies Media",
-"person_id": ""
-},
-{
-"title": "General Matter, local leaders discuss plans for Paducah manufacturing site - WPSD Local 6",
-"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUVZZelJfdVNhalFzUkkxcjlJemFLOVJwVlN1bzZBYUpYX09PSm8xTS03aFhxUVZWaXNac3NxTkpGZHJERnpab1RvSUtSam5pRTdHTkcxNlQyeE9KWlB6dWRLYkdUbjdGblAtLXkxblNEdHItNDNEeUF2OW1mTnQ4dU5QdEFtVDB6NlhJTFRpNGVVQ0lTNHJObEJQTk5fYUFVWUdkdlU1d0JYaF92LWU4WDVqOG5YTkVXaXpfSVlmbUw2Zzdwd0gzemlTZk02TGZjbFVFYV84OFoydVRNQjlLRmowQjAxZkMxeGZv?oc=5",
-"source": "WPSD Local 6",
-"date": "2026-12-14T03:01:29+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "General Matter, local leaders discuss plans for Paducah manufacturing site WPSD Local 6",
-"person_id": ""
-},
-{
-"title": "UCIL Jaduguda: India to Import 8,300 Tonnes of Uranium from Canada; What It Means for Jaduguda Mines - Udit Vani",
-"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNaGVfbGFLOF9GYmpnZGJock11YlQzWlZMQXNscWdnajBxNVc4RzZWUWdOWF8zdjA4YjA1aHBjR2tqWXo4WHNNVko5d1RTaEs4VzhFTjVLTnNVMGFwYnRXdXQ3bkRnc0lQdEtqcjlkZ2djcWZwWHN0REpwN2gtUjFLbFpWLUZ4XzRqS3YxV3k2SmZ0cU9iTk5mXy1GanEyTW11ZEVCQXNnczVlR2VYU2pFa3NTcnZ5bGQ4X1paZjY4YU4xTGZwRjZBNmp1WHJVclBqOVhRZnh30gHWAUFVX3lxTE1oZV9sYUs4X0ZiamdkYmhyTXViVDNaVkxBc2xxZ2dqMHE1VzhHNlZRZ05YXzN2MDhiMDVocGNHa2pZejhYc01WSjl3VFNoSzhXOEVONUtOc1UwYXBidFd1dDduRGdzSVB0S2pyOWRnZ2NxZnBYc3RESnA3aC1SMUtsWlYtRnhfNGpLdjFXeTZKZnRxT2JOTmZfLUZqcTJNbXVkRUJBc2dzNWVHZVhTakVrc1NydnlsZDhfWlpmNjhhTjFMZnBGNkE2anVYclVyUGo5WFFmeHc?oc=5",
-"source": "Udit Vani",
-"date": "2026-12-14T02:16:29+00:00",
-"topic": "Fuel supply & markets",
-"summary": "UCIL Jaduguda: India to Import 8,300 Tonnes of Uranium from Canada; What It Means for Jaduguda Mines Udit Vani",
-"person_id": ""
-},
-{
 "title": "Deep Fission and NRC reach settlement, securing 60-day docketing commitment and streamlined licensing path for underground SMR - Energies Media",
 "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0TnpweWdfcHJXM3dmOUZyUlctdUFwbzMtUTRydG8tRzNsQ2FHTllZd3ZDOVpnWkhLMm4yUzBkSGp1Q05WS2tLbTQwNjRfdWoxaHJqbE5qcmNTMlNTSUk4UThyckVYMlVSNERLQ2ZfZEt1SGM?oc=5",
 "source": "Energies Media",
 "date": "2026-12-13T15:15:21+00:00",
 "topic": "NRC & licensing",
 "summary": "Deep Fission and NRC reach settlement, securing 60-day docketing commitment and streamlined licensing path for underground SMR Energies Media",
+"person_id": ""
+},
+{
+"title": "Ukraine's Nuclear Fuel Plan Raises Uranium Supply Doubts - Военное дело",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdkhNQUtOS3JGRFdRMmNPck5Pa25lZVZOa2NkQ1MxUVc5WVJOeXdsNndPRm9oYmpwc3Q1Z0ZjRFgtWHE5alRoa2tlbTA1S0hoOUxsRWZpdUwzUHhyQnAyT2xIRUpicXNHaS15cXgtanRVZWJCWE5uY3JRUXB3bmhET3VPU0g5bUIzbVpXN1VEbEFVRzhXVmpzZDRQNGtoZw?oc=5",
+"source": "Военное дело",
+"date": "2026-12-13T11:17:04+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "Ukraine's Nuclear Fuel Plan Raises Uranium Supply Doubts Военное дело",
+"person_id": ""
+},
+{
+"title": "General Matter, local leaders discuss plans for Paducah manufacturing site - WPSD Local 6",
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUVZZelJfdVNhalFzUkkxcjlJemFLOVJwVlN1bzZBYUpYX09PSm8xTS03aFhxUVZWaXNac3NxTkpGZHJERnpab1RvSUtSam5pRTdHTkcxNlQyeE9KWlB6dWRLYkdUbjdGblAtLXkxblNEdHItNDNEeUF2OW1mTnQ4dU5QdEFtVDB6NlhJTFRpNGVVQ0lTNHJObEJQTk5fYUFVWUdkdlU1d0JYaF92LWU4WDVqOG5YTkVXaXpfSVlmbUw2Zzdwd0gzemlTZk02TGZjbFVFYV84OFoydVRNQjlLRmowQjAxZkMxeGZv?oc=5",
+"source": "WPSD Local 6",
+"date": "2026-12-13T08:00:00+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "General Matter, local leaders discuss plans for Paducah manufacturing site WPSD Local 6",
 "person_id": ""
 },
 {
@@ -2451,13 +2550,13 @@
 "person_id": ""
 },
 {
-"title": "Senator Kennedy Says Senate May Seek Rubio, Bessent Testimony Over Nvidia Chip Scandal: how 18 outlets framed it - NewsCord",
-"link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOR0k5aGFES2R5ZTltUWlvUWl5YWNDVHdleWh1cEI1VkRlUHM1eVVEOVM1Qjh0VzVvNUJ4RnJHQWY1R1RELTVvdVF6WHJlNkNqaVJNZGFSa0d6dmo2MUgxS0ZPX0pwTE9feEc2dDhsT3hwV21ULWpHUWpkZDhvdktoUkpHbnI5Mm51Y0ZKanBOeGwzOTNsc0NzcWNRdmN4R3RhcmFHVEx1MzBzQldHeWtEUlU1aUt1RS0xOGFRUUxUdUp6d3ljaFF1RWxmeDhWWEdBZzJ1cG9WOTBtRVNqQTlMS0FMUzlSRGRMdmlvNm9EMXYwaC12WjdFTnZfMA?oc=5",
-"source": "NewsCord",
+"title": "X Energy Advances Texas Nuclear Plant at Dow Chemical Site - cwibc.co.id",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54U28tc09MOXE2REx4OW1QVnEyR3loNmUwZG1uZkxBUVJvcjdTNFk1bERiMWNScERCXzU4LUh0eHlncG50azVjeHBsa1g4ODFVWFJ0TFZrRlRRMTNCUkRnaQ?oc=5",
+"source": "cwibc.co.id",
 "date": "2026-12-13T08:00:00+00:00",
-"topic": "Senators in the news",
-"summary": "Senator Kennedy Says Senate May Seek Rubio, Bessent Testimony Over Nvidia Chip Scandal: how 18 outlets framed it NewsCord",
-"person_id": "sen-kennedy-la"
+"topic": "Reactors & projects",
+"summary": "X Energy Advances Texas Nuclear Plant at Dow Chemical Site cwibc.co.id",
+"person_id": ""
 },
 {
 "title": "Hyundai Engineering & Construction Wins Additional Design Contract for Bulgaria Nuclear Plant - 조선일보",
@@ -2496,21 +2595,21 @@
 "person_id": ""
 },
 {
-"title": "X Energy Advances Texas Nuclear Plant at Dow Chemical Site - cwibc.co.id",
-"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54U28tc09MOXE2REx4OW1QVnEyR3loNmUwZG1uZkxBUVJvcjdTNFk1bERiMWNScERCXzU4LUh0eHlncG50azVjeHBsa1g4ODFVWFJ0TFZrRlRRMTNCUkRnaQ?oc=5",
-"source": "cwibc.co.id",
-"date": "2026-12-12T18:12:00+00:00",
-"topic": "Reactors & projects",
-"summary": "X Energy Advances Texas Nuclear Plant at Dow Chemical Site cwibc.co.id",
-"person_id": ""
-},
-{
 "title": "Duke Energy stock: NRC logs Brunswick license renewal filing - ad-hoc-news.de",
 "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOFJDTDBwV3lqYmZwMndXb0NKR2Qwb2dlR1RNSnNTbXZxRWlPaldXa0t0UEpVYTVmMGxUQlRuTXdlOENGa2pQS2xPM3ZrQnZVbUlnRzJZQVdVejhERFFfQkxqeDdTREI3X1ZRVUVwYmpUanRSLTE0YmEzOXF2R01jeGJxS1FpVlYzcnBTckRRbmJOM2JSdW1fNXNaVmhfaThTc09TdnFpTzJBNjNwM3hOOXNhRV9UdnFmTmRhVEFjMA?oc=5",
 "source": "ad-hoc-news.de",
 "date": "2026-12-12T10:17:19+00:00",
 "topic": "NRC & licensing",
 "summary": "Duke Energy stock: NRC logs Brunswick license renewal filing ad-hoc-news.de",
+"person_id": ""
+},
+{
+"title": "General Matter outlines vision for historic Paducah property; Company, local officials discuss railroad shop revival - The Paducah Sun",
+"link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQcmxENVVmWV8zbU1SYTg1OTFxYVpFM2NVMExCSkpRNzFQQmJCaGJUVUIzYzAycE9iQ1htWTRGcVlFRGNUdHBCenc4TFFJMG1yWTRYRzE2TFR5N1lFYmF1dVRWTzhrNWlUb3dSd1E1eHFFTWhMWUdjZ2wydzhEQUpLRjRfVFE2TFFiLVVraGlWQkk0ZTJwS0dieHExclc4bHVQd3hwZk5sZGZLWkZrU1ZPbVo4WWJ1SGFXZWZoQU1oOUxCQzVVcURCSTZrOE40VEE4M1BlQTh2ZXJ1RDJxVDlTSTdjOWRxd3JXRTZfdVpzN3FLUUV4bHhrY2I0ZndsbXNMY3htMU5mN2hJa2tnX1lHZ1dpell4TzhpQWozSWtpdjhaQQ?oc=5",
+"source": "The Paducah Sun",
+"date": "2026-12-12T08:00:00+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "General Matter outlines vision for historic Paducah property; Company, local officials discuss railroad shop revival The Paducah Sun",
 "person_id": ""
 },
 {
@@ -2550,6 +2649,15 @@
 "person_id": ""
 },
 {
+"title": "X-energy plans next-gen nuclear plant next to Dow facility in Texas - Crypto Briefing",
+"link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Bc1pFQ2UwOWd3NVRrdV90bm43bWtCX1JVT191WXFtaE9OS1c3SXNhSGo5MTR6ZTctVlQyX2I1ZEMyTVdGR0l0XzNRTVBVVnhIRlNLNnAzaUdZc1NVWVo2YlVrWnZiR253SGhBdA?oc=5",
+"source": "Crypto Briefing",
+"date": "2026-12-12T08:00:00+00:00",
+"topic": "Reactors & projects",
+"summary": "X-energy plans next-gen nuclear plant next to Dow facility in Texas Crypto Briefing",
+"person_id": ""
+},
+{
 "title": "Residents ask how Port Hope would handle growth from proposed Wesleyville nuclear plant - kawarthaNOW",
 "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSDZOVGVtSFdraTVrcWJfY056T1VXeEszT04weHFycjVma09nczJ4SV9MMXE2ME8zQ2dPVk5VckFPckxFQkhyNzNmSUNFSDR4WXpEbWdZRVpIbDRjdHVEUHFuN1EwLVp3QWQ4ZlM4U19JdmFFRzVpdS1PeGhkM0tKNkh0LWxDSE9iM2VLLTU0aFViLXJIODJHVFFIZFJVTEZ1UlF1cU5vNmc1WXE4VHZRRjFxMkUtVHQ5RjFPc3lPNnM?oc=5",
 "source": "kawarthaNOW",
@@ -2559,12 +2667,12 @@
 "person_id": ""
 },
 {
-"title": "General Matter outlines vision for historic Paducah property; Company, local officials discuss railroad shop revival - The Paducah Sun",
-"link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQcmxENVVmWV8zbU1SYTg1OTFxYVpFM2NVMExCSkpRNzFQQmJCaGJUVUIzYzAycE9iQ1htWTRGcVlFRGNUdHBCenc4TFFJMG1yWTRYRzE2TFR5N1lFYmF1dVRWTzhrNWlUb3dSd1E1eHFFTWhMWUdjZ2wydzhEQUpLRjRfVFE2TFFiLVVraGlWQkk0ZTJwS0dieHExclc4bHVQd3hwZk5sZGZLWkZrU1ZPbVo4WWJ1SGFXZWZoQU1oOUxCQzVVcURCSTZrOE40VEE4M1BlQTh2ZXJ1RDJxVDlTSTdjOWRxd3JXRTZfdVpzN3FLUUV4bHhrY2I0ZndsbXNMY3htMU5mN2hJa2tnX1lHZ1dpell4TzhpQWozSWtpdjhaQQ?oc=5",
-"source": "The Paducah Sun",
-"date": "2026-12-12T06:00:00+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "General Matter outlines vision for historic Paducah property; Company, local officials discuss railroad shop revival The Paducah Sun",
+"title": "New Federal Permitting Legislation Streamlines Nuclear Licensing - Morgan Lewis",
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFBuRmphTXNlTUVYVWxfcXhScFp1Z25nVFVqQXFUelVVcE80QkRwdkpvbV9oNFdUWTlrd1h4U2xZSEZ6SzZpZWlYczZQb3loTV9oekY4WGtiS19DdEhyWDI2U1N4TkstLWtTR09kclZFdTZSem1Md29wR0ptcU56SzBHa2xjbk1iZjF6RkN1YXphaDVSXzBwTWs4VXlndGx5R1BBV1VfN0U?oc=5",
+"source": "Morgan Lewis",
+"date": "2026-12-11T21:05:20+00:00",
+"topic": "NRC & licensing",
+"summary": "New Federal Permitting Legislation Streamlines Nuclear Licensing Morgan Lewis",
 "person_id": ""
 },
 {
@@ -2586,12 +2694,30 @@
 "person_id": ""
 },
 {
-"title": "3D-Printed Nuclear Fuel Gets a Virtual Test Track - Tomorrow's World Today",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWJQZ0g5R0JfOFhsdmM5d1dxNDJpb0p4bm4ybXV4dVY4N3N0UEUzN201LUlhRjFVM1NuS1p4bjRiS0JMTU1oOEVIWHlLTEtsMDJqVFpFbWY4cEFoRzdfSl9hWmx6ZFE0UzRRQV9IcDNXQi1SdzE2M2tkcWxmQ09YNGpDRmpxd3lGZ3FiQTFkcDNjaVdncGZ1Z3ZFazVEdw?oc=5",
-"source": "Tomorrow's World Today",
-"date": "2026-12-11T18:02:03+00:00",
+"title": "People in Nonproliferation: Victoria Vardanega - Department of Energy (.gov)",
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVjNjU0w3ZUtUVGVJT04yZGRkOTRwSHltLWMtcG9BdEM4YjBxcm1iMkdSbWE2bW9NVlJKVG53SUpITG01UVNVLXBVYjlXajgtdjVSM09HSHN2OUZBT3l1YV9nWGZwOWNLbWt3OTNGcG8tWWpDTnF4MjNES2VXSVoyWUFESzdNNXE4ZFJR?oc=5",
+"source": "Department of Energy (.gov)",
+"date": "2026-12-11T17:29:04+00:00",
 "topic": "DOE & policy",
-"summary": "3D-Printed Nuclear Fuel Gets a Virtual Test Track Tomorrow's World Today",
+"summary": "People in Nonproliferation: Victoria Vardanega Department of Energy (.gov)",
+"person_id": ""
+},
+{
+"title": "From Cold War to Cleanup: Idaho Storage Facility Prepares for Future Mission - Department of Energy (.gov)",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGZxWHM1ZXlIMVU0RlRxdXNLQ1JSWUdaMTRTRjJVNmNURnlMUURWYWl2dXAzUnNxcmc3RnFtTS1FYzdLbTdlcG9qV2dRdWhITlBTLXUxcnBjZ0hUQ21zWHhGX0lGTTF6SHgzd2NGT2pxMGQxUUo3RXJQVHhJQkFfcW43d1lYMGhacDE2SFdUUzMxdXc1SnhkQUlKRGxHbGs?oc=5",
+"source": "Department of Energy (.gov)",
+"date": "2026-12-11T17:29:04+00:00",
+"topic": "DOE & policy",
+"summary": "From Cold War to Cleanup: Idaho Storage Facility Prepares for Future Mission Department of Energy (.gov)",
+"person_id": ""
+},
+{
+"title": "Nicholas Balsmeier - Department of Energy (.gov)",
+"link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KdF9vcUlVcno1Z2xJMDU4Q2lNQXVyamRpY3IwVXdpRk1uc3loR0VhcWN1elhkTFJzaTlnZ0xuT2FxWmpnVDNPeFJlZWtjdWo1elhFWlB3UUJnUWRFTk9IbA?oc=5",
+"source": "Department of Energy (.gov)",
+"date": "2026-12-11T17:29:04+00:00",
+"topic": "DOE & policy",
+"summary": "Nicholas Balsmeier Department of Energy (.gov)",
 "person_id": ""
 },
 {
@@ -2655,6 +2781,15 @@
 "date": "2026-12-11T12:51:24+00:00",
 "topic": "Reactors & projects",
 "summary": "Tests that simulate the temperatures and pressures which the reactor systems will be subjected to during normal operation have been completed at unit 5 of the Lufeng nuclear power plant in China's Guangdong province, China General Nuclear has announced.",
+"person_id": ""
+},
+{
+"title": "Skyharbour Resources Ltd. (TSXV:SYH) and Orano finish 2026 Preston Lake drilling, outline larger 2027 plan - kalkine.ca",
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQS1sSFlkSGFzbWZXc0VwbGRjdXktM1haZjBOZFZ1X2hUYTFna0J2ZzBEQ1NDQjhETUlJRENqVExzNzJPYXhRbFV4TmlkenZGaEg4LU15NVhIZTRvNFNqVm90d3pvSEJ4OGl0N1FhM0JYazk1MG1XcVdPcmxXY2YtZFczRjVOZ2VMQXAwMncwNVVhdEhmX0JNTlZIODFkVjFGcE8zSFl1TjRWemtHd3VCYXpxeHRyc0dxN1psQWtqaDctWFZ3aXBJT2RaQmY?oc=5",
+"source": "kalkine.ca",
+"date": "2026-12-11T09:48:00+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "Skyharbour Resources Ltd. (TSXV:SYH) and Orano finish 2026 Preston Lake drilling, outline larger 2027 plan kalkine.ca",
 "person_id": ""
 },
 {
@@ -2730,15 +2865,6 @@
 "person_id": ""
 },
 {
-"title": "Oklo, Nvidia, and Los Alamos Are Teaming Up on Nuclear Fuel. Here's What It Means for Oklo Stock. - Nasdaq",
-"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUWFSX19odkIzMGNrQ2dBUHU0TzltSmNnMzRXRFJOdi1jeUFwUmZZLTU1U1pXQ1haTG1scWFrb05uU2UwaUF5eEVFME1LV1ZnRnJqUGFjTFdkQU5Hb1VUU1FIQ0pzWjRySjQ3RFFDcDhfdjJhdEhkZ3MwU3dib2gyWll4Snh6TXpjU3d0UkNmNE8yRHE1QlRCSGxBWUtNRDBjbHRvM3FsWFhZSTFReWlRaHV4OW8?oc=5",
-"source": "Nasdaq",
-"date": "2026-12-11T08:00:00+00:00",
-"topic": "Reactors & projects",
-"summary": "Oklo, Nvidia, and Los Alamos Are Teaming Up on Nuclear Fuel. Here's What It Means for Oklo Stock. Nasdaq",
-"person_id": ""
-},
-{
 "title": "Could nuclear waste become fuel? A Texas A&M team aims to find out - San Antonio Express-News",
 "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdEZSNFF6ZmFuSWRNSDdmY2xKeVR3QkZTcml1MFNDbU5BRzBncjNKRjBsN1hYaUY2dFQwVUY0bG1DMGtGTFhxeW50UlNrNldrOFhkcllmOVJMZUdBbl9Hd2Y5NExZdjdBZ2NzSDBDTU5RSlIwVXFJRXhsVnU1YWhHSml2TUNPRl9ZM1pqN1NqaHd0aWZVdFNTcg?oc=5",
 "source": "San Antonio Express-News",
@@ -2748,12 +2874,30 @@
 "person_id": ""
 },
 {
+"title": "Oklo, Nvidia, and Los Alamos Are Teaming Up on Nuclear Fuel. Here's What It Means for Oklo Stock. - Nasdaq",
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUWFSX19odkIzMGNrQ2dBUHU0TzltSmNnMzRXRFJOdi1jeUFwUmZZLTU1U1pXQ1haTG1scWFrb05uU2UwaUF5eEVFME1LV1ZnRnJqUGFjTFdkQU5Hb1VUU1FIQ0pzWjRySjQ3RFFDcDhfdjJhdEhkZ3MwU3dib2gyWll4Snh6TXpjU3d0UkNmNE8yRHE1QlRCSGxBWUtNRDBjbHRvM3FsWFhZSTFReWlRaHV4OW8?oc=5",
+"source": "Nasdaq",
+"date": "2026-12-11T08:00:00+00:00",
+"topic": "Reactors & projects",
+"summary": "Oklo, Nvidia, and Los Alamos Are Teaming Up on Nuclear Fuel. Here's What It Means for Oklo Stock. Nasdaq",
+"person_id": ""
+},
+{
 "title": "New systems, equipment support cleanup missions at DOE-EM sites - American Nuclear Society -- ANS",
 "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVXdscmpMLWVwZ2ZGdV9PUzE4WVcyQ2dSb0VjTUY5RDh2U2ppYzFSMXp0SF92SjZrX2E5Q05aTXZ6RkROV1V5UXVzU3B5TGlXUWVBbDdoRlVfUW9zTHdDQWt4dkZuX0Q3dDhGdjFNdlFiVThPZHlxQkZyemlFRmMxZ0tkWFBUa2Q5YkNFOW52bmJmMU5KVEN6XzZCbXNBNkFyQVkzWDZQSE9fSFg3NGRtaA?oc=5",
 "source": "American Nuclear Society -- ANS",
 "date": "2026-12-11T08:00:00+00:00",
 "topic": "DOE & policy",
 "summary": "New systems, equipment support cleanup missions at DOE-EM sites American Nuclear Society -- ANS",
+"person_id": ""
+},
+{
+"title": "3D-Printed Nuclear Fuel Gets a Virtual Test Track - Tomorrow’s World Today",
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbWJQZ0g5R0JfOFhsdmM5d1dxNDJpb0p4bm4ybXV4dVY4N3N0UEUzN201LUlhRjFVM1NuS1p4bjRiS0JMTU1oOEVIWHlLTEtsMDJqVFpFbWY4cEFoRzdfSl9hWmx6ZFE0UzRRQV9IcDNXQi1SdzE2M2tkcWxmQ09YNGpDRmpxd3lGZ3FiQTFkcDNjaVdncGZ1Z3ZFazVEdw?oc=5",
+"source": "Tomorrow’s World Today",
+"date": "2026-12-11T08:00:00+00:00",
+"topic": "DOE & policy",
+"summary": "3D-Printed Nuclear Fuel Gets a Virtual Test Track Tomorrow’s World Today",
 "person_id": ""
 },
 {
@@ -2781,6 +2925,15 @@
 "date": "2026-12-11T08:00:00+00:00",
 "topic": "DOE & policy",
 "summary": "Westinghouse’s 3D-printed nuclear fuel gets virtual test track from US supercomputers Interesting Engineering",
+"person_id": ""
+},
+{
+"title": "Oklo Has Lost 26% in a Month Despite Teaming Up With NVIDIA and Los Alamos to Speed Up Nuclear Fuel Development. What Will It Take to Get OKLO Stock Back to $25? - 24/7 Wall St.",
+"link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNZ2V2YUxTQ0xXbDhFaFJPWHVXQlpHV05YN05nMWlkbGk1c2habHFlTjZ2dGgtS3NRRzdzcnFLYVpKaUkzd09vUHZHQ3ZGSTNXd1VVRXFNbVhZMHBwdGJqWUJ3RFdXV3ozcXRkZmpOUzJETk03eEFrMXFfMWVKc1oxc0RmVVRIbEtIWU1lNElpVmlobXBkRWVBOUx3TG9SZm14X1l5SjZEakZjZHZZdjRkZ1NDc25RVS11MkJZejFxUzdmUnVvTUVZUW9JSUdLcjUtV2c0WFdTdE02N0R3VHQzLUtnRi1sTlJPUkdWcERPdzBkS0I3QWdSS21YaVFvY2VZLUtFQWRuc2NFNi1zb3p3SUdrNnF0cmo3b2ltUXd1RG9oRjRoMHlNVA?oc=5",
+"source": "24/7 Wall St.",
+"date": "2026-12-11T08:00:00+00:00",
+"topic": "Reactors & projects",
+"summary": "Oklo Has Lost 26% in a Month Despite Teaming Up With NVIDIA and Los Alamos to Speed Up Nuclear Fuel Development. What Will It Take to Get OKLO Stock Back to $25? 24/7 Wall St.",
 "person_id": ""
 },
 {
@@ -2901,15 +3054,6 @@
 "person_id": ""
 },
 {
-"title": "Goldman Sachs: Five Key Themes for Nuclear Energy in 2027; Preference for Uranium and Nuclear Fuel Supply Chains Over New Reactor Technologies; Maintains Bullish Outlook on UEC and STDN - 富途牛牛",
-"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSXJnMS12dzBheEZNa3RUQjJMZDdtV0ZVQW13RWFYOFBRVmY4dkxvZG9ER21SeGNYcjBQaXlvVVVyTkxNUlZvNDQ4ZUdBT1VSUzd6TFVMaEtfdkJQZmVCamo2V1lsSjdvZ05KVGZmUlM5T2ptemI4RW1ibm1NQ0xRLWlwZ3Zmd01rRGxvUy0weE1sMGVPeUhEZ0xMSUlyaGRs?oc=5",
-"source": "富途牛牛",
-"date": "2026-12-11T02:29:56+00:00",
-"topic": "Fuel supply & markets",
-"summary": "Goldman Sachs: Five Key Themes for Nuclear Energy in 2027; Preference for Uranium and Nuclear Fuel Supply Chains Over New Reactor Technologies; Maintains Bullish Outlook on UEC and STDN 富途牛牛",
-"person_id": ""
-},
-{
 "title": "Korea, U.S. agree to restart stalled talks on nuclear subs, enrichment - Korea JoongAng Daily",
 "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV1kxQlFPWHdqc2hGS2taLUpKZ3dUc0VjdUh5cDRtR2phclRGVlZWMENKVWlRR2RIbWhQNldYaWh4eXJJWjM1ajF5SzFQT0dFaDdxVF8yTHN5TmFLWjlsWWQ4ZUFQVkR3MDRpZW9MRlhDdFhZTGNLVVlzd1cwMUJfbkU0aEt3OEZoX1FVLWFJTlNla2pxRXo1bG9nMnVqaXl5U25kRlc1Nml5ak93d2NGWDUxWTBCT1U?oc=5",
 "source": "Korea JoongAng Daily",
@@ -2928,39 +3072,21 @@
 "person_id": ""
 },
 {
+"title": "Jackson County PERI Chapter to meet on Thursday, Dec. 17 - The Telegram News",
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmY2LTRKYkhGSGtPWWxHTDRwQm1IVGdLVGRsYi1PSzdrWnctYTRtVjZqdzd6Y1hxUWdMeGFwZE5DTXFlbUZqVFluS3JWYUw3MXkzMURlWUZGckttTHBEU1ptN3hqZjlFNlNHUXdRVUJtTUVtVGtDU0l3UmxBOUtWRDA2WFBKV0NIRGk0c0xOT0JaYktGRnlSWmJPclk?oc=5",
+"source": "The Telegram News",
+"date": "2026-12-11T00:11:25+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "Jackson County PERI Chapter to meet on Thursday, Dec. 17 The Telegram News",
+"person_id": ""
+},
+{
 "title": "Massive Kentucky nuclear project expands to $1.7 billion price tag - AOL.ca",
 "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbXFHTDlmaWpkVkVFM0JHdXRvM1QtWVgzX3BzVVdEOXFLTmpyRHIwbjN0SlN3Y0N4VkROTmpJdHE1Wmx1MVRsbVJ6eThKNGw1d1pWdXgyV0NHemdaRjZfcEo1N3c0OHVHeFY3cGhZSndUOE1tQ3NCek9CZVZCS2ZYSWJDT0tHX0o4LXBn?oc=5",
 "source": "AOL.ca",
 "date": "2026-12-10T22:08:58+00:00",
 "topic": "Enrichment & HALEU",
 "summary": "Massive Kentucky nuclear project expands to $1.7 billion price tag AOL.ca",
-"person_id": ""
-},
-{
-"title": "Argonne Partners on $8.8 Million Project to Advance Recycled Nuclear Fuel Technologies - Business Wire",
-"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNGhKbUlWWFg3V1MtRGNDbmNCRlptQmlsQVUwVGs3SG42U3VnVklfa2RVSkhSNkVER0xXSGpUa2w4ajJHV2dpRUlkcVhHRXZaY1VvM2g4UWk0cGdlOUFYTjFJN2pGaXQ3bTRRanVnc2V3RGd0VVRvQkxhRFQzTDY0cGVXRmlDWmJvamFPb0J1QkRUQVpNcWJ3dklNenliZ1QtMXhpLXk5eUotUGpUc2tSVXg4T01DYXlMT2pQQ1ctcEZyOVBOZnJQWXJ0Q1otQmxDNlV6UUxEdmwtbGVpQ3c?oc=5",
-"source": "Business Wire",
-"date": "2026-12-10T20:46:00+00:00",
-"topic": "DOE & policy",
-"summary": "Argonne Partners on $8.8 Million Project to Advance Recycled Nuclear Fuel Technologies Business Wire",
-"person_id": ""
-},
-{
-"title": "General Matter Announces New Manufacturing Facility in Paducah - WSON AM & FM",
-"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdnBHYW0yQnN1dllOSnRGVnotWHoyakozZTBXZkpUam1pV3ZhVjhad3c4UFRvUnVJU05hLWJBR1hlRVp1NnhrbklTcV9ST1lCdEtlb0RjWFdnc3RCYVRtbkhvbzFIUVBVVC1zLXhVQnVXTUxHTUZ4OEVMWUVNTUxrOXRJRXh0MlM0LTNteWEyUVV5R2pwU3JWUFB1ZTM?oc=5",
-"source": "WSON AM & FM",
-"date": "2026-12-10T20:35:03+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "General Matter Announces New Manufacturing Facility in Paducah WSON AM & FM",
-"person_id": ""
-},
-{
-"title": "SRS prime starts researching vendors to provide remote inspection of H-Canyon - ExchangeMonitor",
-"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa3JWOENLeVc5dkFMNHNwU2g2WEJMSzJUT3FtR0Vyb2FmSFU3SmZmakxGVTRMaWtEU3FhYm5qLTVkTkx2X2pHLVlhZnZXWmtXY1R2dVZlaUk3WC1CSlFTQlExaG9aLWQ3Zkc1UXVjQXVVd2NfMXFEdHNfck81ejZrNmdfRTZJSmprX3Q4SDhPSUpzTjRQeDFuUWE3Z1hBcWtEckQxSGVjNVVXMnB3aE1QVWEyS0pPWG5YUjNubjFNaw?oc=5",
-"source": "ExchangeMonitor",
-"date": "2026-12-10T19:59:10+00:00",
-"topic": "DOE & policy",
-"summary": "SRS prime starts researching vendors to provide remote inspection of H-Canyon ExchangeMonitor",
 "person_id": ""
 },
 {
@@ -3090,21 +3216,21 @@
 "person_id": ""
 },
 {
-"title": "General Matter to build $215.6 million manufacturing facility in Paducah, creating 450 jobs - Marshall County Daily.com",
-"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNVJJSWlfZ203REdRcjBKejhSc0JfdkxubjhUU180TUtRZ29NdXZlQmd6MDlBTFFsdjVXVGVjY0N6eHgwZkJ5RVBKUzB5TmdhUTVTdlp1a3pmeFZPS2djeTR1UllJd21wY194ZjhweHpYbF9JOTk3akp6ZkRYTjJhRTZKUTd1Qlh3MGcySU9FdmlhVThDeTg4aWFsMk9zWkI3ZXpJREF0N1l0dTNtZFQ3R3FTX0F6SS1Bck05akVpZXg5WG1mWXZNOVNwbm9LR0lsMVMw?oc=5",
-"source": "Marshall County Daily.com",
-"date": "2026-12-10T08:00:00+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "General Matter to build $215.6 million manufacturing facility in Paducah, creating 450 jobs Marshall County Daily.com",
-"person_id": ""
-},
-{
 "title": "Centrus Energy Corp. (LEU) Analyst/Investor Day - Slideshow (LEU) 2026-12-10 - Seeking Alpha",
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT1B4clN4UDdhM0poNlNtVE42S1dSY2hDTGJrUDQ5VjMzSDVKMDd5cjE1YWd2MzNtWGp4ZEFoVTlxWWluR19ZUl9kZl94R3ZFc3VTQ3o4UkNzT2o0VzJtQmIweHBJamRDWlNxeXpuMnlLTnMwYy1XTWNlaWJCS2xNVXYtNjBxaHRJeXZaT1BFd2FvQkdQOXQ3UFBsMA?oc=5",
 "source": "Seeking Alpha",
 "date": "2026-12-10T08:00:00+00:00",
 "topic": "Enrichment & HALEU",
 "summary": "Centrus Energy Corp. (LEU) Analyst/Investor Day - Slideshow (LEU) 2026-12-10 Seeking Alpha",
+"person_id": ""
+},
+{
+"title": "General Matter to build $215.6 million manufacturing facility in Paducah, creating 450 jobs - Marshall County Daily.com",
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNVJJSWlfZ203REdRcjBKejhSc0JfdkxubjhUU180TUtRZ29NdXZlQmd6MDlBTFFsdjVXVGVjY0N6eHgwZkJ5RVBKUzB5TmdhUTVTdlp1a3pmeFZPS2djeTR1UllJd21wY194ZjhweHpYbF9JOTk3akp6ZkRYTjJhRTZKUTd1Qlh3MGcySU9FdmlhVThDeTg4aWFsMk9zWkI3ZXpJREF0N1l0dTNtZFQ3R3FTX0F6SS1Bck05akVpZXg5WG1mWXZNOVNwbm9LR0lsMVMw?oc=5",
+"source": "Marshall County Daily.com",
+"date": "2026-12-10T08:00:00+00:00",
+"topic": "Enrichment & HALEU",
+"summary": "General Matter to build $215.6 million manufacturing facility in Paducah, creating 450 jobs Marshall County Daily.com",
 "person_id": ""
 },
 {
@@ -3243,15 +3369,6 @@
 "person_id": ""
 },
 {
-"title": "Saudi Nuclear Deal Can Start Dec 14 With No House Vote - https://houseofsaud.com/",
-"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oMmJNQUp5QS1ZNXdQdk8wMFY2VVhrYlRKLThoWUNtX0YtczdkUzdua0NwRmpTWFo5V2hZMGVhajZSSkk0N05yM3ZnTk1TWEdibHROUW15b0Z6WjBEUE43dTA1M3BQRFh3eWc?oc=5",
-"source": "https://houseofsaud.com/",
-"date": "2026-12-10T08:00:00+00:00",
-"topic": "DOE & policy",
-"summary": "Saudi Nuclear Deal Can Start Dec 14 With No House Vote https://houseofsaud.com/",
-"person_id": ""
-},
-{
 "title": "The AP1000 is ready. No one wants to go first after Vogtle. - Utility Dive",
 "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSkZHckR2S1hQYm03LVl6Ri1VNUxUQzNnU2V5NEMtTGI5QzUyWXV0VWRiMlEtMUdQRTZwTGxJNnQ0MDBQYkxXeldjZm9WWDNuRFZ1SF92bG90eVBNOVl2M0FrZi1mSWJPVVFJRkcyUW9FM0lNSjNNWFBWMkk3OHR3c2Y5MHhaRzZoZkFpTVVyQzFwclRvbFE?oc=5",
 "source": "Utility Dive",
@@ -3270,21 +3387,21 @@
 "person_id": ""
 },
 {
-"title": "Nuclearelectrica Seeks New US Partner for Doicești Small Modular Reactor Project - energynews.pro",
-"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2JNVDY1ZkVUS0g4N2hSS01rQzlwcV94Ukd1eklMZ0tCS3FhVWxaS0xrdi1Yc0NiQms4Mm9aTl9yeWRKRHNYY09obDVISUVOLWdjQnAtdV9lQVJ0eDRnTFpWOE5IV1pZZ1k5ZjJ3cmJQeC1VeDRwS0JlbjdUbzVKbUh3cmRHUE1Gb2x5cFRzSlVGakpIN3FCT2xlQ1RXWFQ5cW50b0JQNnhsQQ?oc=5",
-"source": "energynews.pro",
-"date": "2026-12-10T08:00:00+00:00",
-"topic": "Reactors & projects",
-"summary": "Nuclearelectrica Seeks New US Partner for Doicești Small Modular Reactor Project energynews.pro",
-"person_id": ""
-},
-{
 "title": "KHNP begins search for new contractor for Czech nuclear plant - Chosunbiz",
 "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdFA5Z0d6dGdLZXdyTXpXTGdNNGtUZlBWdXNOLUhxR0E1QkoxeHlVRFhzQXFxNXFQcXMyWjRXUC05RW1Dc1BEV0dBUTVwc0pLX1RVSUpZeDhaMXY3UV9QdE5YaTZENnhtUG4wdkwyck9Ca3NuWkRQcktyV3dOM3BUc3lR0gGWAUFVX3lxTFBoYUc2cHk4UUlmaWxqTzVKaGQwbC1QaVlKRlRUM1RhQjBHQjlvYUN5NE81SFhER2cxWHVrVXZFazVUamVLX2lySHpLTE9Za0VaNUkzU0IzOVVuRjRyLUdSdWFwOXE3ZWhCN3BjNWtRNURLMTZlb0lodm9JdVpIaUxCMHQyR1FvQ2dYRXZQR3hTN2RpQmY0Zw?oc=5",
 "source": "Chosunbiz",
 "date": "2026-12-10T08:00:00+00:00",
 "topic": "Reactors & projects",
 "summary": "KHNP begins search for new contractor for Czech nuclear plant Chosunbiz",
+"person_id": ""
+},
+{
+"title": "Rooppur's next test: running a nuclear plant, not just building one - Daily Voice Of Asia",
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUjA4c25QN0hVYy1hN1dRdERhX0xqYUM5UXdfTERLWE9HLTNEc0lGaHNLZThnQ3JWUVA1cW8yYTJVTy15UGx1LUhEWFJvdGJ0RXQ2X28wX29sTWFURVJMZFo1cklpaVZ2UXp6MzdOSWJqV0piTzIzN1NhNEtub2pEaVMyZUhkSG5Td3RKcFRrbXE5ZHNvUG9TRWNDOFZWNHJPcFE?oc=5",
+"source": "Daily Voice Of Asia",
+"date": "2026-12-10T08:00:00+00:00",
+"topic": "Reactors & projects",
+"summary": "Rooppur's next test: running a nuclear plant, not just building one Daily Voice Of Asia",
 "person_id": ""
 },
 {
@@ -3306,15 +3423,6 @@
 "person_id": ""
 },
 {
-"title": "U.S. Plans to Transform Former Mine into Uranium Processing Plant - Tomorrow's World Today",
-"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSHZFVl9UQld5YTZEVE81YVFGTlQ1MkpoRjVJeVU1SVFqMmdjMlM5ZmpLam82YWpCNVVfWWtGbklzN01sMEp5eFhpSGdEOE9ucjJHZWFMSUxxQWlFZVA5N2hhUzdLUUQ2dUIzUjltRkx5Mlh5U2FEVlZNbkg1cjNMdXM4SWtKVHBGaGZ0QmdCLS1aaFdQN0FSWHlzanR3b01RYWxLQTZOaHhiUkNVSUl0ZGFnVkxKUQ?oc=5",
-"source": "Tomorrow's World Today",
-"date": "2026-12-10T08:00:00+00:00",
-"topic": "Reactors & projects",
-"summary": "U.S. Plans to Transform Former Mine into Uranium Processing Plant Tomorrow's World Today",
-"person_id": ""
-},
-{
 "title": "Bybit Adds Abu Dhabi Office to Support UAE Crypto and TradFi Expansion - TradingView",
 "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLUZLUmw2OTRBcHVhajFjUC1sTVJqV214ZTlQdVJxbV9NTklPZ25ScWM3dV9yRW5ra3UzLUUzMDQtYm8zV0pZWndHdU9tTWZlMF83OTZEc1hRUXBxcHNTYk5sV2FFam1uMElDdFNQeGFEbDlmczUzNGJKaWhkSjBFaGVCNzBWUEtVOWh0SFZ2WDdfR3pjekFTOXR5TEJQS1l1c1pJVDFTX0JvTy1ka1pOLXNOZEhsbW1CWEh2UzJJY0VCYXo4N0x1bzczc05RQXFTUFE?oc=5",
 "source": "TradingView",
@@ -3324,12 +3432,12 @@
 "person_id": ""
 },
 {
-"title": "Rooppur's next test: running a nuclear plant, not just building one - Daily Voice Of Asia",
-"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUjA4c25QN0hVYy1hN1dRdERhX0xqYUM5UXdfTERLWE9HLTNEc0lGaHNLZThnQ3JWUVA1cW8yYTJVTy15UGx1LUhEWFJvdGJ0RXQ2X28wX29sTWFURVJMZFo1cklpaVZ2UXp6MzdOSWJqV0piTzIzN1NhNEtub2pEaVMyZUhkSG5Td3RKcFRrbXE5ZHNvUG9TRWNDOFZWNHJPcFE?oc=5",
-"source": "Daily Voice Of Asia",
-"date": "2026-12-10T07:35:17+00:00",
-"topic": "Reactors & projects",
-"summary": "Rooppur's next test: running a nuclear plant, not just building one Daily Voice Of Asia",
+"title": "This emerging ASX uranium company could jump almost 80%: Morgans - The Motley Fool Australia",
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUkV2dmRKQi1ybVRIRlh2aWNqY0Fadmc2a2dMR3dYWGNLX0xsakR0b042ek1tSGlkSVJkdUVLU0RpeGlLdWEyYzd5X0Fldnh1NGVwNVEtWWlUZ1h1SUFwbUFTT1hyUDEyQURvODlXWWMzZGI3VWFRTHBFa09GNEwzZkp6NDJ5czg1WGc3a1pJSzdESHlOVnpzQkpPRmpuMW8?oc=5",
+"source": "The Motley Fool Australia",
+"date": "2026-12-10T08:00:00+00:00",
+"topic": "Fuel supply & markets",
+"summary": "This emerging ASX uranium company could jump almost 80%: Morgans The Motley Fool Australia",
 "person_id": ""
 },
 {
@@ -3339,15 +3447,6 @@
 "date": "2026-12-10T00:06:00+00:00",
 "topic": "Enrichment & HALEU",
 "summary": "US seeks complete halt to Iran's uranium enrichment activities – Rubio Trend News Agency",
-"person_id": ""
-},
-{
-"title": "This emerging ASX uranium company could jump almost 80%: Morgans - The Motley Fool Australia",
-"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUkV2dmRKQi1ybVRIRlh2aWNqY0Fadmc2a2dMR3dYWGNLX0xsakR0b042ek1tSGlkSVJkdUVLU0RpeGlLdWEyYzd5X0Fldnh1NGVwNVEtWWlUZ1h1SUFwbUFTT1hyUDEyQURvODlXWWMzZGI3VWFRTHBFa09GNEwzZkp6NDJ5czg1WGc3a1pJSzdESHlOVnpzQkpPRmpuMW8?oc=5",
-"source": "The Motley Fool Australia",
-"date": "2026-12-09T22:40:27+00:00",
-"topic": "Fuel supply & markets",
-"summary": "This emerging ASX uranium company could jump almost 80%: Morgans The Motley Fool Australia",
 "person_id": ""
 },
 {
@@ -3432,174 +3531,12 @@
 "person_id": ""
 },
 {
-"title": "Construction of Kazakhstan’s 1st nuclear plant to start in summer 2027: Russian state corporation - Anadolu Ajansı",
-"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTlV3YjBfX2NjRVpiTnktMW1fZ0gwX0RvTmxUTVRHYUxhemg1N1lxYkozWHpTV0VFRS1tWGh1VFlhTGRYQ29QWVVxdTlSWXk0dDBJZ0FKcVRhZDlxM0tmSXdISGFyM3A4UUU0NHFuaWVJbE5DUFh3TG1zMDNmd04yeVhmNWFZQm9jcGtuSFp1N3c5UHVMLXctb282ck5qaTc2NFpWdXk1Rk5VXzBZNnV2OGVpR3MwejZlWElneU4xV3YydTRBU2Q4QnZIcXpCX0NzcjRn?oc=5",
-"source": "Anadolu Ajansı",
-"date": "2026-12-09T12:41:44+00:00",
-"topic": "Reactors & projects",
-"summary": "Construction of Kazakhstan’s 1st nuclear plant to start in summer 2027: Russian state corporation Anadolu Ajansı",
-"person_id": ""
-},
-{
 "title": "Nuclear Fuel Supply Chain Becomes a Strategic Priority for Utilities - kalkine.ca",
 "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObEltZVJULTlMVW9jemhyMXE2N1drYl9BTjI0Vm1aQjFFSzU2YW1Pa2pWUXVqQzhMelpnWWh2a0hUZHoyWm5UbmxYYmppRUp0Nkg2WjhPeS02N1I4RHVGdnM4eTEzM3hJWHNRamZCNkpXSTlnV2FtMHJwZENaSDdhRGpXRTZ1QlNnWDRING5Wa2E2eFNBT05EcHFyOFJsdmlHMTJObVo0WUw?oc=5",
 "source": "kalkine.ca",
 "date": "2026-12-09T12:38:00+00:00",
 "topic": "Fuel supply & markets",
 "summary": "Nuclear Fuel Supply Chain Becomes a Strategic Priority for Utilities kalkine.ca",
-"person_id": ""
-},
-{
-"title": "Construction firms team up for nuclear projects",
-"link": "https://www.world-nuclear-news.org/articles/construction-firms-team-up-for-nuclear-projects",
-"source": "World Nuclear News",
-"date": "2026-12-09T11:41:56+00:00",
-"topic": "Reactors & projects",
-"summary": "South Korea's Hyundai E&C, Germany's Hochtief and the USA's Turner Construction Company have signed a non-exclusive memorandum of understanding to establish a framework for strategic collaboration on nuclear energy opportunities in North America and Europe.",
-"person_id": ""
-},
-{
-"title": "Skyharbour and JV Partner Orano Canada Complete 2026 Exploration and Drilling Program and Outlines Significant 2027 Program at Preston Lake Uranium Project - Yahoo Finance",
-"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbXJUbDRudmdmYlNBblpTYVFuV1ZhUWc0OU8tN3NER1hYM0xmMUp6NHI2ZlJTdUVya3JyNkx5SWVuN0FNZXNHSC1yTkNqQ181ZUNUYzRNcEtjS19teVpmUlB0LWhpUzEzaTNfQ0VNTkdIeHR3SXRXR2tCR0tJR1k0Mjc0aDZicVVHM3V2SHVMUS1Tdko4LVE?oc=5",
-"source": "Yahoo Finance",
-"date": "2026-12-09T08:00:00+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "Skyharbour and JV Partner Orano Canada Complete 2026 Exploration and Drilling Program and Outlines Significant 2027 Program at Preston Lake Uranium Project Yahoo Finance",
-"person_id": ""
-},
-{
-"title": "Rubio reiterates US demand for zero uranium enrichment in Iran - Iran International",
-"link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LSEV1YnlncFBMUlEyZXYySjJINktXamtodDAwTW4yQ1JXemo1UFc1MHZSWEFuNm94VWdKeWJIZWtKWFpTa2xuR2ZRYWU3bEp0eGc?oc=5",
-"source": "Iran International",
-"date": "2026-12-09T08:00:00+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "Rubio reiterates US demand for zero uranium enrichment in Iran Iran International",
-"person_id": ""
-},
-{
-"title": "Radiation Protection Technician – Orano – La Hague - energynews.pro",
-"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zRlBxTkk5dnZ0dUNWbUxMYVNmb191enFoSmZDbDNWWTQyZU9ydEJ6WW9tRVdaWmltMmlJU2gxSF9hWHkyeEJvSGxpNEZfUXV4MFpZOWhwLUNMR09BbWYwTlQ3QXVCQjNyLVA5VUs0c1BlYVFOOVliMWI4X2xBV1E?oc=5",
-"source": "energynews.pro",
-"date": "2026-12-09T08:00:00+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "Radiation Protection Technician – Orano – La Hague energynews.pro",
-"person_id": ""
-},
-{
-"title": "Is Centrus Energy (LEU) Getting Too Pricey After Its 2026 Outlook Lift? - Simply Wall St",
-"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVC1LREtDSkVxU3kyemtXTWE4YWpEVDlTSmtTa3BBV1ZydlB3VGIwMll6N1dhdEZ0RDhCYXZlc01SeXBBQURJdExjUmZNU1FLem9KaXhGbGNDTWNZTmRpdUw3alpQWjNzZWVnWWRFY3pCN2trWTJ5UjVMaTJUZUNUcE9pSmZ0ejVEUDNyaEcycDZfOG40NVJqNlVMU0liZmQ2RzY3NHV2VTdCRWdkbExHMUZUblhvSDc4N2o3Rk5EbDh0amdHM2dB0gHMAUFVX3lxTE5zWlNMMEluN3F1NTc5ckMxV2tzOEs0NlNYTUJfWWd2NVAwcTA3aElNajlacGxOM21ocU9CeWJvd08yYWlULVpWYmZSNDFTd05rWHo5NlI3aEh4UGdjaHdrT2owRHZUZ0VPLVlkYVFCM1NIU3AyQzROSWo5YzVNTmxMWHliRXJ3THIzNXgya1p3MldvSEVJQ1pkZ0tRMWNzbUpRT2lSOXVpRnlzaHJQTDdJcVMwYTdKYWtYb21MZUxMT3BWcllqSWplQ0F1NA?oc=5",
-"source": "Simply Wall St",
-"date": "2026-12-09T08:00:00+00:00",
-"topic": "Enrichment & HALEU",
-"summary": "Is Centrus Energy (LEU) Getting Too Pricey After Its 2026 Outlook Lift? Simply Wall St",
-"person_id": ""
-},
-{
-"title": "Ohio plant races to make nuclear fuel at home 13 years early as Russia still supplies US reactors - Heartlander News",
-"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNXBLX3kzaXRCUHdkNzctRTJuZFAzMTIxNTExdHBDWEk2U0hWcGxQbnExYUVuNzRCT1R1ZE9wMDh5dnB2ZkhtMldkNVVLSHlNUHFza3gyTnBtUXNFYkVkZTY4ZlFvOTgwVjMxb0NHal9ScWVYVkpXNWE3SXR4bUxQWlREQ0djZW5JUjQxTG1FT0VtNVptYnFPeFo4Tmc3YzdHd2RpQkc3TnZoYWl2RFl5ZHA0T0JhQVNPaDNSdGd6NF9jR2ct?oc=5",
-"source": "Heartlander News",
-"date": "2026-12-09T08:00:00+00:00",
-"topic": "Reactors & projects",
-"summary": "Ohio plant races to make nuclear fuel at home 13 years early as Russia still supplies US reactors Heartlander News",
-"person_id": ""
-},
-{
-"title": "South Korea's SMR Licensing Race: Regulator and Developers Clash Over How Pre-Review Ties Into Formal Approval - BigGo Finance",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Xd2dDUWdvcXBBUEFCcXR5anpVOV9nQVpwQmNhdHBreS1EUk43Qmd2TFZMUGtIVXlHSFdqNXJ5ZUp6X0tYUEd1YV9HaG4yMll4LWVad0Z1elZLX3liUWt0bXJLXzB2MEdTdU9talJDeEtSc3FSSVE?oc=5",
-"source": "BigGo Finance",
-"date": "2026-12-09T08:00:00+00:00",
-"topic": "NRC & licensing",
-"summary": "South Korea's SMR Licensing Race: Regulator and Developers Clash Over How Pre-Review Ties Into Formal Approval BigGo Finance",
-"person_id": ""
-},
-{
-"title": "Powering the future: Celebrating 65 years of the Missouri S&T Nuclear Reactor - Missouri S&T",
-"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTjlya1BpdEZOeVdVY1l5Q0xXQ3lmZWV4aGFTTDVFRkM0ZUladXJmU3RyZUxHazNKN2ZRSDIzZTNJWVhMT1ZhOWFzZ1AxQ19MWTV1T1JKS2NWM01GUEZURDVDVVVuUjNnM2x2bWJOeTQzdFgtcHAxMWtvSHJYSWQ1U09pbExvdDFZTzFOaTFncm5TbzktSGtMdnFZNmEtRjdreVRVbjhCQQ?oc=5",
-"source": "Missouri S&T",
-"date": "2026-12-09T08:00:00+00:00",
-"topic": "Reactors & projects",
-"summary": "Powering the future: Celebrating 65 years of the Missouri S&T Nuclear Reactor Missouri S&T",
-"person_id": ""
-},
-{
-"title": "While America still has no place to bury its spent nuclear fuel, a sealed 215-pound steel canister just went down a steel-cased well drilled with oilfield rigs in Oklahoma and came back up, a dry run for putting reactor leftovers a mile under the ground the state dr - Autonocion.com",
-"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MTGMxM2R5VEhHcVdHektQWDBJd09pa1ZuTFUxYXNFc1pJWEFmTDR5dk95OVdkOGVicXNrODMyYmFJaUxrMzV1N1FvcXVPZTl6OGpkVVk5S0dxSGk2ZUFjdEZZTlFEUWVJSm9tSW5ZU3BQSDI3Tkln?oc=5",
-"source": "Autonocion.com",
-"date": "2026-12-09T08:00:00+00:00",
-"topic": "Reactors & projects",
-"summary": "While America still has no place to bury its spent nuclear fuel, a sealed 215-pound steel canister just went down a steel-cased well drilled with oilfield rigs in Oklahoma and came back up, a dry run for putting reactor leftovers a mile under the ground the state dr Autonocion.com",
-"person_id": ""
-},
-{
-"title": "Romania's Nuclearelectrica Just Dropped NuScale From Its Small Modular Reactor Project. The Stock Is Down 7%. Here's What It Means for a 65-Year-Old With $100,000 in NuScale - 24/7 Wall St.",
-"link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNUlU1eDE1eTl6Q1ozbUxkcjJQNDJfLWJESDA4Z2VBMVphSWgtdUtGSEt3aXlpdDlMYVh2TU5fYzBvUkZaRHN1UXFSblozOTlSRnBONkMtUVJRVmplRkNGNG9yWWxWRGpiM1JneFE1X1ZqWDllTXZuMGgwSGR6b3R5MEhLTW1PNEZQSjlDbi1sNUdiZVRQelUxMlZCTHd3V1hxb1pqa1FrLWYzT2FGWk5HSGYwY05ESTBYMXU5S3YyVGVEVGIydEdVVUw4cFpsSUNXR1JQbk0xZGd5SDdqRi0zQXJaVm9fS2EzUGFNWkF2UEtyZHg4REVXc1REcHF4STB2OHZyU0JlbTZWSGpUeUpFai15OTZ6S1Naa3l0SVhMU2dobkpBdVV2bTNKWEdfMkxmY3poOQ?oc=5",
-"source": "24/7 Wall St.",
-"date": "2026-12-09T08:00:00+00:00",
-"topic": "Reactors & projects",
-"summary": "Romania's Nuclearelectrica Just Dropped NuScale From Its Small Modular Reactor Project. The Stock Is Down 7%. Here's What It Means for a 65-Year-Old With $100,000 in NuScale 24/7 Wall St.",
-"person_id": ""
-},
-{
-"title": "Kazakhstan's Balkhash nuclear plant project advances as engineering surveys near completion - Qazinform",
-"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTUxaR3JBVHhFUTkxS2w4RHRXNW5taHRKdW5pTG0yQzctcC1xaVNvVlhVeXpSLThLUVVfQnJFX2FjalAzQi1vTmRMY2pnamRWNUg5MG1mVzJseEE4SjYyWnlSZFZvcnAxR0xsVnNvSjBVTnFzaHRqak1qb2pOTk9YeEVUVUhWb2tDV1g1SnNVZ3kxSnhFRHlld01VZXMza3JobEpGX2tMYWN2NnNDVVA4allGWkI1WnZhUmlXTHFzbUFLd9IBwgFBVV95cUxPWFJoRlY2QzBMV0d1aGtGbHNlcF9HcjVkczQxWXE0X1pHM25SdG9PajVNZ3g5WW9kcVFxUGdSMDVJcm01R1R6YmFxRjZHTVNpMVJzaFlPUWZObk1jRjA2U0hmOG1nVkpScXVXOWl1cE1ra3pMUWg5eDN2QzRHMlg1TFR3QnhFbF9DVDhDX0ZwVEVCUmJ4U3I1ZUJNQXU2RUM2U0pqZmozdTdaLVpWZDVOdWV0V3F6N0ZLcGdLQ2NqdURVZw?oc=5",
-"source": "Qazinform",
-"date": "2026-12-09T08:00:00+00:00",
-"topic": "Reactors & projects",
-"summary": "Kazakhstan's Balkhash nuclear plant project advances as engineering surveys near completion Qazinform",
-"person_id": ""
-},
-{
-"title": "U.S. imports from Russia were up 59% in October, with uranium and palladium leading the way - https://theins.press/en",
-"link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FMkFTYUZtTlZQZmUxbFVnZzItVUF3V0x2Y01TTnRGeFpYeWlMcC1wSWZKQWlxQldieHRwZGlJdUZWU053SU5jbHc3VQ?oc=5",
-"source": "https://theins.press/en",
-"date": "2026-12-09T08:00:00+00:00",
-"topic": "Fuel supply & markets",
-"summary": "U.S. imports from Russia were up 59% in October, with uranium and palladium leading the way https://theins.press/en",
-"person_id": ""
-},
-{
-"title": "Up to $345M awarded for 14 advanced nuclear projects across Texas - KABB",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMlB6T1NKMHpGQmk4YUk2Y1FuRGNSQzJ6dzBfYzE4MkFGT19vd0xvbzA4eHZWQmI5MnByTlM3QkVRMDVMeHBwbmxDQzhOVzRJeW85aGJpQUZJcHRQdE44emxXVWZBOWZRMHAxcG8xWmlfMkE5QlNqcU1udGRYTWNUNnR0a1E5TWdjaF9ndFpKZV9fODhTT3JFdGdGWFlTOEcwa0hRU3FPVURlRms?oc=5",
-"source": "KABB",
-"date": "2026-12-09T08:00:00+00:00",
-"topic": "Fuel supply & markets",
-"summary": "Up to $345M awarded for 14 advanced nuclear projects across Texas KABB",
-"person_id": ""
-},
-{
-"title": "Dow Could Weigh Preliminary Decision on Long Mott Nuclear Plant in 2027 - energynews.pro",
-"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSkhod05xbUw4anRzVi1uTElESWJRQy14b1lzZDNPM01mVG1nZnBzbTRrMldWRUNtQzBlOTVwRElZTkJiQ0YtMVVNU2x6YzlkUDdIcDZZSHdIMWU4MFo1cDRjUzRQOG05ZmFTaHpqYlVNWXY1aFEwNnNvU3JqeV9ZM2k2bDBBMDZmNXJNclJLemVQUlpIdGMydlhFb1lOUQ?oc=5",
-"source": "energynews.pro",
-"date": "2026-12-09T07:31:56+00:00",
-"topic": "Reactors & projects",
-"summary": "Dow Could Weigh Preliminary Decision on Long Mott Nuclear Plant in 2027 energynews.pro",
-"person_id": ""
-},
-{
-"title": "Korea Hydro & Nuclear Power Moves Up Czech Nuclear Plant Construction Bid Briefing to Dec. 10, Proceeding Separately From Daewoo E&C Agreement Termination - BigGo Finance",
-"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtNkNEdkgtbkZwalFod1JCcm4xS0RMYXQ1M3drUy00RHNSR1VXenUtb3A3OXltQ1ZUV25KQTkxYU1ZRTlGWE5mcnVZcjI1UUpGRnlKY21xMlpMMlFZdVpmQWJNSklxV3V2ZXozTlBqbUZRVGtKS3c?oc=5",
-"source": "BigGo Finance",
-"date": "2026-12-09T01:26:00+00:00",
-"topic": "Reactors & projects",
-"summary": "Korea Hydro & Nuclear Power Moves Up Czech Nuclear Plant Construction Bid Briefing to Dec. 10, Proceeding Separately From Daewoo E&C Agreement Termination BigGo Finance",
-"person_id": ""
-},
-{
-"title": "Hyundai E&C partners with Turner, Hochtief to pursue nuclear projects - Chosunbiz",
-"link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNVQ3a1RyUVhMZUQzZGh5dTN3MEVpNWhhUnphZnloZjJ2a1NYVmVYTFJncUZkdWEwdjN6eWhEa1NjWVo2REpHMnJxUHo4UGJBS05FYnhaX1p6ZzlnMFZOUkhBYnBqTFJDUHZvbUJ5bWxXN1dOYS1GMFlydzZOV1Y1Y2tlWF_SAZgBQVVfeXFMT3g2bzF4S2trdUpMYlU0d0hLMmN5MzhjdE9lSWo2VzVNZFAtUFFWOUVXT082bHdOOUs4Z3NJTHdpUDM5bkpYcWlMOUs0RFBXSThiYUdLSEJ5OGZxQ3BzV0hDT2ppZUtSY2wyOVduWjZqMDJWaW9Vcmx2Yjk1M3NTamRiZmNCc05JQ2NQa2RsaEh4aWY1NFh2ckk?oc=5",
-"source": "Chosunbiz",
-"date": "2026-12-09T01:12:00+00:00",
-"topic": "Reactors & projects",
-"summary": "Hyundai E&C partners with Turner, Hochtief to pursue nuclear projects Chosunbiz",
-"person_id": ""
-},
-{
-"title": "New treatment system to expand Portsmouth Site nuclear cleanup - Scioto Valley Guardian",
-"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYnJpZGZHN2NLbExkUF9sdzYzbWVKVWhQR216THJNRTNWc3BjaGUwOTVaMGtHZkFZd2djemhOUFlpZHA4clI4MmpfeUViYjRvc2RoRDdZUWt0RzBMaktWVzVmRG1JWllGNk5RQlJhSXAyX2JtenMtajdIN2M0bWlOWnZtSkFsMnNQNEdFTU40WlRCeVhnRHlTOXdQTEJfVEd6LXMtSmZGYnRPWHM?oc=5",
-"source": "Scioto Valley Guardian",
-"date": "2026-12-08T21:58:22+00:00",
-"topic": "DOE & policy",
-"summary": "New treatment system to expand Portsmouth Site nuclear cleanup Scioto Valley Guardian",
 "person_id": ""
 }
 ]
